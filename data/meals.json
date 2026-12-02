@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T23:31:44.031051",
+  "generated_at": "2026-12-02T05:28:54.897741",
   "source": "Trello 2 Week Meal Plan",
   "days": {
     "Monday": {
@@ -200,18 +200,18 @@
               "checklist": "Ingredients"
             },
             {
-              "original": "1 vegan egg substitute, (I use Bob’s Red Mill) or flax egg",
+              "original": "1 egg",
               "quantity": "1",
-              "name": "vegan egg substitute",
-              "notes": "(I use Bob’s Red Mill) or flax egg",
+              "name": "egg",
+              "notes": "",
               "checked": false,
               "checklist": "Ingredients"
             },
             {
-              "original": "1/4 cup vegan butter, melted (44g) or oil (highly recommend vegan butter for flavour)",
+              "original": "1/4 cup butter, melted",
               "quantity": "1/4 cup",
-              "name": "vegan butter",
-              "notes": "melted (44 g) or oil (highly recommend vegan butter for flavour)",
+              "name": "butter",
+              "notes": "melted",
               "checked": false,
               "checklist": "Ingredients"
             },
@@ -1015,16 +1015,16 @@
           "name": "🍚 Rice (Simple)",
           "ingredients": [
             {
-              "original": "4 cups rice (white/jasmine/basmati)",
-              "quantity": "4 cups",
+              "original": "5 cups rice (white/jasmine/basmati)",
+              "quantity": "5 cups",
               "name": "rice",
               "notes": "",
               "checked": false,
               "checklist": "Ingredients"
             },
             {
-              "original": "4 cups water",
-              "quantity": "4 cups",
+              "original": "10 cups water",
+              "quantity": "10 cups",
               "name": "water",
               "notes": "",
               "checked": false,
@@ -1202,16 +1202,16 @@
           "name": "🍚 Rice (Simple)",
           "ingredients": [
             {
-              "original": "4 cups rice (white/jasmine/basmati)",
-              "quantity": "4 cups",
+              "original": "5 cups rice (white/jasmine/basmati)",
+              "quantity": "5 cups",
               "name": "rice",
               "notes": "",
               "checked": false,
               "checklist": "Ingredients"
             },
             {
-              "original": "4 cups water",
-              "quantity": "4 cups",
+              "original": "10 cups water",
+              "quantity": "10 cups",
               "name": "water",
               "notes": "",
               "checked": false,
@@ -1943,8 +1943,8 @@
               "checklist": "Ingredients"
             },
             {
-              "original": "4 cups water",
-              "quantity": "4 cups",
+              "original": "10 cups water",
+              "quantity": "10 cups",
               "name": "water",
               "notes": "",
               "checked": false,

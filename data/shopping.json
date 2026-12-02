@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T23:31:44.031051",
+  "generated_at": "2026-12-02T05:28:54.897741",
   "week_days_included": [
     "Friday",
     "Monday",
@@ -10,10 +10,10 @@
   ],
   "stats": {
     "raw_ingredient_count": 129,
-    "unique_after_dedup": 65,
+    "unique_after_dedup": 64,
     "skipped_staples": 49,
     "routing_matched": 45,
-    "routing_unmatched": 20,
+    "routing_unmatched": 19,
     "multi_store": 4,
     "unresolved_variants": 0,
     "user_extras": 0
@@ -351,9 +351,18 @@
         "math_mode": "multiplied"
       },
       {
-        "canonical_name": "Eggs",
+        "canonical_name": "Egg",
         "norm": "egg",
         "occurrences": [
+          {
+            "day": "Monday",
+            "dish": "Healthy Corn Bread",
+            "qty_str": "1",
+            "qty_parsed": [
+              1.0,
+              ""
+            ]
+          },
           {
             "day": "Thursday",
             "dish": "Ramen with Braised Chicken",
@@ -372,24 +381,31 @@
         "matched_routing": true,
         "is_countable": true,
         "user_routed": false,
-        "use_count": 1,
+        "use_count": 2,
         "days": [
+          "Monday",
           "Thursday"
         ],
         "dishes": [
+          "Healthy Corn Bread",
           "Ramen with Braised Chicken"
         ],
         "dishes_with_days": [
+          "Healthy Corn Bread (Mon)",
           "Ramen with Braised Chicken (Thu)"
         ],
-        "trip": "Wed",
+        "trip": "Mon/Wed",
         "icon": "🥬",
         "per_trip": {
           "Mon": {
-            "uses": 0,
-            "days": [],
-            "dishes": [],
-            "qty_display": ""
+            "uses": 1,
+            "days": [
+              "Monday"
+            ],
+            "dishes": [
+              "Healthy Corn Bread"
+            ],
+            "qty_display": "1"
           },
           "Wed": {
             "uses": 1,
@@ -402,7 +418,7 @@
             "qty_display": "6"
           }
         },
-        "total_qty_display": "6",
+        "total_qty_display": "7",
         "math_mode": "multiplied"
       },
       {
@@ -2092,18 +2108,18 @@
           {
             "day": "Friday",
             "dish": "🍚 Rice (Simple)",
-            "qty_str": "4 cups",
+            "qty_str": "5 cups",
             "qty_parsed": [
-              4.0,
+              5.0,
               "cups"
             ]
           },
           {
             "day": "Weekend",
             "dish": "🍚 Rice (Simple)",
-            "qty_str": "4 cups",
+            "qty_str": "5 cups",
             "qty_parsed": [
-              4.0,
+              5.0,
               "cups"
             ]
           }
@@ -2139,7 +2155,7 @@
             "dishes": [
               "🍚 Rice (Simple)"
             ],
-            "qty_display": "8 cups"
+            "qty_display": "10 cups"
           },
           "Wed": {
             "uses": 0,
@@ -2148,7 +2164,7 @@
             "qty_display": ""
           }
         },
-        "total_qty_display": "8 cups",
+        "total_qty_display": "10 cups",
         "math_mode": "summed"
       },
       {
@@ -3670,59 +3686,6 @@
       "math_mode": "none"
     },
     {
-      "canonical_name": "Vegan egg substitute",
-      "norm": "vegan egg substitute",
-      "occurrences": [
-        {
-          "day": "Monday",
-          "dish": "Healthy Corn Bread",
-          "qty_str": "1",
-          "qty_parsed": [
-            1.0,
-            ""
-          ]
-        }
-      ],
-      "stores": [],
-      "category": "Unknown",
-      "type": "unknown",
-      "matched_routing": false,
-      "is_countable": true,
-      "user_routed": false,
-      "use_count": 1,
-      "days": [
-        "Monday"
-      ],
-      "dishes": [
-        "Healthy Corn Bread"
-      ],
-      "dishes_with_days": [
-        "Healthy Corn Bread (Mon)"
-      ],
-      "trip": "Mon",
-      "icon": "❓",
-      "per_trip": {
-        "Mon": {
-          "uses": 1,
-          "days": [
-            "Monday"
-          ],
-          "dishes": [
-            "Healthy Corn Bread"
-          ],
-          "qty_display": "1"
-        },
-        "Wed": {
-          "uses": 0,
-          "days": [],
-          "dishes": [],
-          "qty_display": ""
-        }
-      },
-      "total_qty_display": "1",
-      "math_mode": "multiplied"
-    },
-    {
       "canonical_name": "WT Chili mix",
       "norm": "wt chili mix",
       "occurrences": [
@@ -3843,9 +3806,9 @@
     {
       "day": "Monday",
       "dish": "Healthy Corn Bread",
-      "name": "vegan butter",
+      "name": "butter",
       "quantity": "1/4 cup",
-      "original": "1/4 cup vegan butter, melted (44g) or oil (highly recommend vegan butter for flavour)"
+      "original": "1/4 cup butter, melted"
     },
     {
       "day": "Monday",
@@ -4047,8 +4010,8 @@
       "day": "Friday",
       "dish": "🍚 Rice (Simple)",
       "name": "water",
-      "quantity": "4 cups",
-      "original": "4 cups water"
+      "quantity": "10 cups",
+      "original": "10 cups water"
     },
     {
       "day": "Weekend",
@@ -4117,8 +4080,8 @@
       "day": "Weekend",
       "dish": "🍚 Rice (Simple)",
       "name": "water",
-      "quantity": "4 cups",
-      "original": "4 cups water"
+      "quantity": "10 cups",
+      "original": "10 cups water"
     }
   ],
   "unresolved_variants": [],
