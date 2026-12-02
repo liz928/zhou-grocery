@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T05:28:54.897741",
+  "generated_at": "2026-12-02T08:29:12.573611",
   "week_days_included": [
     "Friday",
     "Monday",
@@ -12,9 +12,9 @@
     "raw_ingredient_count": 129,
     "unique_after_dedup": 64,
     "skipped_staples": 49,
-    "routing_matched": 45,
-    "routing_unmatched": 19,
-    "multi_store": 4,
+    "routing_matched": 63,
+    "routing_unmatched": 1,
+    "multi_store": 6,
     "unresolved_variants": 0,
     "user_extras": 0
   },
@@ -1009,6 +1009,116 @@
         "math_mode": "none"
       },
       {
+        "canonical_name": "Scallions",
+        "norm": "scallion",
+        "occurrences": [
+          {
+            "day": "Wednesday",
+            "dish": "Bún (chicken)",
+            "qty_str": "1/2 cup",
+            "qty_parsed": [
+              0.5,
+              "cup"
+            ]
+          }
+        ],
+        "stores": [
+          "Whole Foods"
+        ],
+        "category": "Produce-Vegetable",
+        "type": "fresh",
+        "matched_routing": true,
+        "is_countable": true,
+        "user_routed": false,
+        "use_count": 1,
+        "days": [
+          "Wednesday"
+        ],
+        "dishes": [
+          "Bún (chicken)"
+        ],
+        "dishes_with_days": [
+          "Bún (chicken) (Wed)"
+        ],
+        "trip": "Mon",
+        "icon": "🥬",
+        "per_trip": {
+          "Mon": {
+            "uses": 1,
+            "days": [
+              "Wednesday"
+            ],
+            "dishes": [
+              "Bún (chicken)"
+            ],
+            "qty_display": "0.5 cup"
+          },
+          "Wed": {
+            "uses": 0,
+            "days": [],
+            "dishes": [],
+            "qty_display": ""
+          }
+        },
+        "total_qty_display": "0.5 cup",
+        "math_mode": "summed"
+      },
+      {
+        "canonical_name": "Seedweed",
+        "norm": "seedweed",
+        "occurrences": [
+          {
+            "day": "Thursday",
+            "dish": "Ramen with Braised Chicken",
+            "qty_str": null,
+            "qty_parsed": [
+              null,
+              null
+            ]
+          }
+        ],
+        "stores": [
+          "Whole Foods"
+        ],
+        "category": "Snack",
+        "type": "shelf",
+        "matched_routing": true,
+        "is_countable": false,
+        "user_routed": false,
+        "use_count": 1,
+        "days": [
+          "Thursday"
+        ],
+        "dishes": [
+          "Ramen with Braised Chicken"
+        ],
+        "dishes_with_days": [
+          "Ramen with Braised Chicken (Thu)"
+        ],
+        "trip": "Mon",
+        "icon": "🥫",
+        "per_trip": {
+          "Mon": {
+            "uses": 1,
+            "days": [
+              "Thursday"
+            ],
+            "dishes": [
+              "Ramen with Braised Chicken"
+            ],
+            "qty_display": ""
+          },
+          "Wed": {
+            "uses": 0,
+            "days": [],
+            "dishes": [],
+            "qty_display": ""
+          }
+        },
+        "total_qty_display": "",
+        "math_mode": "none"
+      },
+      {
         "canonical_name": "Taco Shells",
         "norm": "taco shell",
         "occurrences": [
@@ -1057,6 +1167,61 @@
             "uses": 0,
             "days": [],
             "dishes": [],
+            "qty_display": ""
+          }
+        },
+        "total_qty_display": "",
+        "math_mode": "none"
+      },
+      {
+        "canonical_name": "Tofu and fried tofu strips",
+        "norm": "tofu and fried tofu strip",
+        "occurrences": [
+          {
+            "day": "Thursday",
+            "dish": "Ramen with Braised Chicken",
+            "qty_str": null,
+            "qty_parsed": [
+              null,
+              null
+            ]
+          }
+        ],
+        "stores": [
+          "Whole Foods"
+        ],
+        "category": "Dairy",
+        "type": "fresh",
+        "matched_routing": true,
+        "is_countable": false,
+        "user_routed": false,
+        "use_count": 1,
+        "days": [
+          "Thursday"
+        ],
+        "dishes": [
+          "Ramen with Braised Chicken"
+        ],
+        "dishes_with_days": [
+          "Ramen with Braised Chicken (Thu)"
+        ],
+        "trip": "Wed",
+        "icon": "🥬",
+        "per_trip": {
+          "Mon": {
+            "uses": 0,
+            "days": [],
+            "dishes": [],
+            "qty_display": ""
+          },
+          "Wed": {
+            "uses": 1,
+            "days": [
+              "Thursday"
+            ],
+            "dishes": [
+              "Ramen with Braised Chicken"
+            ],
             "qty_display": ""
           }
         },
@@ -1243,6 +1408,61 @@
         "math_mode": "none"
       },
       {
+        "canonical_name": "WT Chili mix",
+        "norm": "wt chili mix",
+        "occurrences": [
+          {
+            "day": "Monday",
+            "dish": "Chili",
+            "qty_str": "6",
+            "qty_parsed": [
+              6.0,
+              ""
+            ]
+          }
+        ],
+        "stores": [
+          "Whole Foods"
+        ],
+        "category": "Pantry",
+        "type": "fresh",
+        "matched_routing": true,
+        "is_countable": false,
+        "user_routed": false,
+        "use_count": 1,
+        "days": [
+          "Monday"
+        ],
+        "dishes": [
+          "Chili"
+        ],
+        "dishes_with_days": [
+          "Chili (Mon)"
+        ],
+        "trip": "Mon",
+        "icon": "🥬",
+        "per_trip": {
+          "Mon": {
+            "uses": 1,
+            "days": [
+              "Monday"
+            ],
+            "dishes": [
+              "Chili"
+            ],
+            "qty_display": "6"
+          },
+          "Wed": {
+            "uses": 0,
+            "days": [],
+            "dishes": [],
+            "qty_display": ""
+          }
+        },
+        "total_qty_display": "6",
+        "math_mode": "single"
+      },
+      {
         "canonical_name": "Onion",
         "norm": "yellow onion",
         "occurrences": [
@@ -1328,23 +1548,23 @@
         "math_mode": "mixed"
       }
     ],
-    "Sam’s Club": [
+    "Costco": [
       {
-        "canonical_name": "Black Olives",
-        "norm": "black olive",
+        "canonical_name": "Beef stock",
+        "norm": "beef stock",
         "occurrences": [
           {
-            "day": "Tuesday",
-            "dish": "Tacos",
-            "qty_str": "1 can",
+            "day": "Monday",
+            "dish": "Chili",
+            "qty_str": "20 oz",
             "qty_parsed": [
-              1.0,
-              "can"
+              20.0,
+              "oz"
             ]
           }
         ],
         "stores": [
-          "Sam’s Club"
+          "Costco"
         ],
         "category": "Pantry-Staple",
         "type": "shelf",
@@ -1353,13 +1573,13 @@
         "user_routed": false,
         "use_count": 1,
         "days": [
-          "Tuesday"
+          "Monday"
         ],
         "dishes": [
-          "Tacos"
+          "Chili"
         ],
         "dishes_with_days": [
-          "Tacos (Tue)"
+          "Chili (Mon)"
         ],
         "trip": "Mon",
         "icon": "🥫",
@@ -1367,12 +1587,12 @@
           "Mon": {
             "uses": 1,
             "days": [
-              "Tuesday"
+              "Monday"
             ],
             "dishes": [
-              "Tacos"
+              "Chili"
             ],
-            "qty_display": "1 can"
+            "qty_display": "20 oz"
           },
           "Wed": {
             "uses": 0,
@@ -1381,11 +1601,64 @@
             "qty_display": ""
           }
         },
-        "total_qty_display": "1 can",
+        "total_qty_display": "20 oz",
         "math_mode": "summed"
-      }
-    ],
-    "Costco": [
+      },
+      {
+        "canonical_name": "Braised Chicken",
+        "norm": "braised chicken",
+        "occurrences": [
+          {
+            "day": "Thursday",
+            "dish": "Ramen with Braised Chicken",
+            "qty_str": null,
+            "qty_parsed": [
+              null,
+              null
+            ]
+          }
+        ],
+        "stores": [
+          "Costco"
+        ],
+        "category": "Meat-Poultry",
+        "type": "meat",
+        "matched_routing": true,
+        "is_countable": false,
+        "user_routed": false,
+        "use_count": 1,
+        "days": [
+          "Thursday"
+        ],
+        "dishes": [
+          "Ramen with Braised Chicken"
+        ],
+        "dishes_with_days": [
+          "Ramen with Braised Chicken (Thu)"
+        ],
+        "trip": "Wed",
+        "icon": "🥩",
+        "per_trip": {
+          "Mon": {
+            "uses": 0,
+            "days": [],
+            "dishes": [],
+            "qty_display": ""
+          },
+          "Wed": {
+            "uses": 1,
+            "days": [
+              "Thursday"
+            ],
+            "dishes": [
+              "Ramen with Braised Chicken"
+            ],
+            "qty_display": ""
+          }
+        },
+        "total_qty_display": "",
+        "math_mode": "none"
+      },
       {
         "canonical_name": "Brussels sprouts",
         "norm": "brussel sprout",
@@ -1527,6 +1800,61 @@
         "math_mode": "summed"
       },
       {
+        "canonical_name": "Dark red kidney beans",
+        "norm": "dark red kidney bean",
+        "occurrences": [
+          {
+            "day": "Monday",
+            "dish": "Chili",
+            "qty_str": "1 can",
+            "qty_parsed": [
+              1.0,
+              "can"
+            ]
+          }
+        ],
+        "stores": [
+          "Costco"
+        ],
+        "category": "Pantry",
+        "type": "unknown",
+        "matched_routing": true,
+        "is_countable": false,
+        "user_routed": false,
+        "use_count": 1,
+        "days": [
+          "Monday"
+        ],
+        "dishes": [
+          "Chili"
+        ],
+        "dishes_with_days": [
+          "Chili (Mon)"
+        ],
+        "trip": "Mon",
+        "icon": "❓",
+        "per_trip": {
+          "Mon": {
+            "uses": 1,
+            "days": [
+              "Monday"
+            ],
+            "dishes": [
+              "Chili"
+            ],
+            "qty_display": "1 can"
+          },
+          "Wed": {
+            "uses": 0,
+            "days": [],
+            "dishes": [],
+            "qty_display": ""
+          }
+        },
+        "total_qty_display": "1 can",
+        "math_mode": "summed"
+      },
+      {
         "canonical_name": "Green Chili Salsa",
         "norm": "green chili salsa",
         "occurrences": [
@@ -1648,6 +1976,61 @@
           }
         },
         "total_qty_display": "4 lb",
+        "math_mode": "summed"
+      },
+      {
+        "canonical_name": "Light red kidney beans",
+        "norm": "light red kidney bean",
+        "occurrences": [
+          {
+            "day": "Monday",
+            "dish": "Chili",
+            "qty_str": "1 can",
+            "qty_parsed": [
+              1.0,
+              "can"
+            ]
+          }
+        ],
+        "stores": [
+          "Costco"
+        ],
+        "category": "Pantry",
+        "type": "unknown",
+        "matched_routing": true,
+        "is_countable": false,
+        "user_routed": false,
+        "use_count": 1,
+        "days": [
+          "Monday"
+        ],
+        "dishes": [
+          "Chili"
+        ],
+        "dishes_with_days": [
+          "Chili (Mon)"
+        ],
+        "trip": "Mon",
+        "icon": "❓",
+        "per_trip": {
+          "Mon": {
+            "uses": 1,
+            "days": [
+              "Monday"
+            ],
+            "dishes": [
+              "Chili"
+            ],
+            "qty_display": "1 can"
+          },
+          "Wed": {
+            "uses": 0,
+            "days": [],
+            "dishes": [],
+            "qty_display": ""
+          }
+        },
+        "total_qty_display": "1 can",
         "math_mode": "summed"
       },
       {
@@ -1816,6 +2199,63 @@
         "math_mode": "summed"
       }
     ],
+    "Sam’s Club": [
+      {
+        "canonical_name": "Black Olives",
+        "norm": "black olive",
+        "occurrences": [
+          {
+            "day": "Tuesday",
+            "dish": "Tacos",
+            "qty_str": "1 can",
+            "qty_parsed": [
+              1.0,
+              "can"
+            ]
+          }
+        ],
+        "stores": [
+          "Sam’s Club"
+        ],
+        "category": "Pantry-Staple",
+        "type": "shelf",
+        "matched_routing": true,
+        "is_countable": false,
+        "user_routed": false,
+        "use_count": 1,
+        "days": [
+          "Tuesday"
+        ],
+        "dishes": [
+          "Tacos"
+        ],
+        "dishes_with_days": [
+          "Tacos (Tue)"
+        ],
+        "trip": "Mon",
+        "icon": "🥫",
+        "per_trip": {
+          "Mon": {
+            "uses": 1,
+            "days": [
+              "Tuesday"
+            ],
+            "dishes": [
+              "Tacos"
+            ],
+            "qty_display": "1 can"
+          },
+          "Wed": {
+            "uses": 0,
+            "days": [],
+            "dishes": [],
+            "qty_display": ""
+          }
+        },
+        "total_qty_display": "1 can",
+        "math_mode": "summed"
+      }
+    ],
     "888 Market / Pan Asia": [
       {
         "canonical_name": "Coconut cream",
@@ -1873,6 +2313,116 @@
         "math_mode": "summed"
       },
       {
+        "canonical_name": "Daikon radish",
+        "norm": "daikon radish",
+        "occurrences": [
+          {
+            "day": "Wednesday",
+            "dish": "Pickled Daikon and Carrots",
+            "qty_str": "3",
+            "qty_parsed": [
+              3.0,
+              ""
+            ]
+          }
+        ],
+        "stores": [
+          "888 Market / Pan Asia"
+        ],
+        "category": "Produce-Vegetable",
+        "type": "fresh",
+        "matched_routing": true,
+        "is_countable": false,
+        "user_routed": false,
+        "use_count": 1,
+        "days": [
+          "Wednesday"
+        ],
+        "dishes": [
+          "Pickled Daikon and Carrots"
+        ],
+        "dishes_with_days": [
+          "Pickled Daikon and Carrots (Wed)"
+        ],
+        "trip": "Mon",
+        "icon": "🥬",
+        "per_trip": {
+          "Mon": {
+            "uses": 1,
+            "days": [
+              "Wednesday"
+            ],
+            "dishes": [
+              "Pickled Daikon and Carrots"
+            ],
+            "qty_display": "3"
+          },
+          "Wed": {
+            "uses": 0,
+            "days": [],
+            "dishes": [],
+            "qty_display": ""
+          }
+        },
+        "total_qty_display": "3",
+        "math_mode": "single"
+      },
+      {
+        "canonical_name": "Fish cakes",
+        "norm": "fish cake",
+        "occurrences": [
+          {
+            "day": "Thursday",
+            "dish": "Ramen with Braised Chicken",
+            "qty_str": null,
+            "qty_parsed": [
+              null,
+              null
+            ]
+          }
+        ],
+        "stores": [
+          "888 Market / Pan Asia"
+        ],
+        "category": "Frozen",
+        "type": "meat",
+        "matched_routing": true,
+        "is_countable": false,
+        "user_routed": false,
+        "use_count": 1,
+        "days": [
+          "Thursday"
+        ],
+        "dishes": [
+          "Ramen with Braised Chicken"
+        ],
+        "dishes_with_days": [
+          "Ramen with Braised Chicken (Thu)"
+        ],
+        "trip": "Wed",
+        "icon": "🥩",
+        "per_trip": {
+          "Mon": {
+            "uses": 0,
+            "days": [],
+            "dishes": [],
+            "qty_display": ""
+          },
+          "Wed": {
+            "uses": 1,
+            "days": [
+              "Thursday"
+            ],
+            "dishes": [
+              "Ramen with Braised Chicken"
+            ],
+            "qty_display": ""
+          }
+        },
+        "total_qty_display": "",
+        "math_mode": "none"
+      },
+      {
         "canonical_name": "Lemon grass",
         "norm": "lemongrass",
         "occurrences": [
@@ -1926,6 +2476,116 @@
         },
         "total_qty_display": "2",
         "math_mode": "multiplied"
+      },
+      {
+        "canonical_name": "Marinated soy eggs",
+        "norm": "marinated soy egg",
+        "occurrences": [
+          {
+            "day": "Thursday",
+            "dish": "Ramen with Braised Chicken",
+            "qty_str": null,
+            "qty_parsed": [
+              null,
+              null
+            ]
+          }
+        ],
+        "stores": [
+          "888 Market / Pan Asia"
+        ],
+        "category": "Pantry",
+        "type": "unknown",
+        "matched_routing": true,
+        "is_countable": true,
+        "user_routed": false,
+        "use_count": 1,
+        "days": [
+          "Thursday"
+        ],
+        "dishes": [
+          "Ramen with Braised Chicken"
+        ],
+        "dishes_with_days": [
+          "Ramen with Braised Chicken (Thu)"
+        ],
+        "trip": "Wed",
+        "icon": "❓",
+        "per_trip": {
+          "Mon": {
+            "uses": 0,
+            "days": [],
+            "dishes": [],
+            "qty_display": ""
+          },
+          "Wed": {
+            "uses": 1,
+            "days": [
+              "Thursday"
+            ],
+            "dishes": [
+              "Ramen with Braised Chicken"
+            ],
+            "qty_display": "1"
+          }
+        },
+        "total_qty_display": "1",
+        "math_mode": "multiplied"
+      },
+      {
+        "canonical_name": "Mint leaves",
+        "norm": "mint leaf",
+        "occurrences": [
+          {
+            "day": "Wednesday",
+            "dish": "Bún (chicken)",
+            "qty_str": "1 cup",
+            "qty_parsed": [
+              1.0,
+              "cup"
+            ]
+          }
+        ],
+        "stores": [
+          "888 Market / Pan Asia"
+        ],
+        "category": "Produce-Herb",
+        "type": "fresh",
+        "matched_routing": true,
+        "is_countable": false,
+        "user_routed": false,
+        "use_count": 1,
+        "days": [
+          "Wednesday"
+        ],
+        "dishes": [
+          "Bún (chicken)"
+        ],
+        "dishes_with_days": [
+          "Bún (chicken) (Wed)"
+        ],
+        "trip": "Mon",
+        "icon": "🥬",
+        "per_trip": {
+          "Mon": {
+            "uses": 1,
+            "days": [
+              "Wednesday"
+            ],
+            "dishes": [
+              "Bún (chicken)"
+            ],
+            "qty_display": "1 cup"
+          },
+          "Wed": {
+            "uses": 0,
+            "days": [],
+            "dishes": [],
+            "qty_display": ""
+          }
+        },
+        "total_qty_display": "1 cup",
+        "math_mode": "summed"
       },
       {
         "canonical_name": "Mirin",
@@ -2102,6 +2762,61 @@
         "math_mode": "summed"
       },
       {
+        "canonical_name": "Red beans",
+        "norm": "red bean",
+        "occurrences": [
+          {
+            "day": "Monday",
+            "dish": "Chili",
+            "qty_str": "2 can",
+            "qty_parsed": [
+              2.0,
+              "can"
+            ]
+          }
+        ],
+        "stores": [
+          "888 Market / Pan Asia"
+        ],
+        "category": "Pantry",
+        "type": "unknown",
+        "matched_routing": true,
+        "is_countable": false,
+        "user_routed": false,
+        "use_count": 1,
+        "days": [
+          "Monday"
+        ],
+        "dishes": [
+          "Chili"
+        ],
+        "dishes_with_days": [
+          "Chili (Mon)"
+        ],
+        "trip": "Mon",
+        "icon": "❓",
+        "per_trip": {
+          "Mon": {
+            "uses": 1,
+            "days": [
+              "Monday"
+            ],
+            "dishes": [
+              "Chili"
+            ],
+            "qty_display": "2 can"
+          },
+          "Wed": {
+            "uses": 0,
+            "days": [],
+            "dishes": [],
+            "qty_display": ""
+          }
+        },
+        "total_qty_display": "2 can",
+        "math_mode": "summed"
+      },
+      {
         "canonical_name": "Rice",
         "norm": "rice",
         "occurrences": [
@@ -2168,6 +2883,61 @@
         "math_mode": "summed"
       },
       {
+        "canonical_name": "Sake",
+        "norm": "sake",
+        "occurrences": [
+          {
+            "day": "Thursday",
+            "dish": "Ramen with Braised Chicken",
+            "qty_str": "1/2 cup",
+            "qty_parsed": [
+              0.5,
+              "cup"
+            ]
+          }
+        ],
+        "stores": [
+          "888 Market / Pan Asia"
+        ],
+        "category": "Pantry",
+        "type": "unknown",
+        "matched_routing": true,
+        "is_countable": false,
+        "user_routed": false,
+        "use_count": 1,
+        "days": [
+          "Thursday"
+        ],
+        "dishes": [
+          "Ramen with Braised Chicken"
+        ],
+        "dishes_with_days": [
+          "Ramen with Braised Chicken (Thu)"
+        ],
+        "trip": "Wed",
+        "icon": "❓",
+        "per_trip": {
+          "Mon": {
+            "uses": 0,
+            "days": [],
+            "dishes": [],
+            "qty_display": ""
+          },
+          "Wed": {
+            "uses": 1,
+            "days": [
+              "Thursday"
+            ],
+            "dishes": [
+              "Ramen with Braised Chicken"
+            ],
+            "qty_display": "0.5 cup"
+          }
+        },
+        "total_qty_display": "0.5 cup",
+        "math_mode": "summed"
+      },
+      {
         "canonical_name": "Shrimp Rolls",
         "norm": "shrimp roll",
         "occurrences": [
@@ -2221,6 +2991,61 @@
         },
         "total_qty_display": "25-30",
         "math_mode": "single"
+      },
+      {
+        "canonical_name": "Soy sauce-based marinade/soup base",
+        "norm": "soy sauce-based marinade soup base",
+        "occurrences": [
+          {
+            "day": "Thursday",
+            "dish": "Ramen with Braised Chicken",
+            "qty_str": null,
+            "qty_parsed": [
+              null,
+              null
+            ]
+          }
+        ],
+        "stores": [
+          "888 Market / Pan Asia"
+        ],
+        "category": "Pantry-Staple",
+        "type": "shelf",
+        "matched_routing": true,
+        "is_countable": false,
+        "user_routed": false,
+        "use_count": 1,
+        "days": [
+          "Thursday"
+        ],
+        "dishes": [
+          "Ramen with Braised Chicken"
+        ],
+        "dishes_with_days": [
+          "Ramen with Braised Chicken (Thu)"
+        ],
+        "trip": "Mon",
+        "icon": "🥫",
+        "per_trip": {
+          "Mon": {
+            "uses": 1,
+            "days": [
+              "Thursday"
+            ],
+            "dishes": [
+              "Ramen with Braised Chicken"
+            ],
+            "qty_display": ""
+          },
+          "Wed": {
+            "uses": 0,
+            "days": [],
+            "dishes": [],
+            "qty_display": ""
+          }
+        },
+        "total_qty_display": "",
+        "math_mode": "none"
       },
       {
         "canonical_name": "Thai basil leaves",
@@ -2390,6 +3215,61 @@
     ],
     "Walmart": [
       {
+        "canonical_name": "Distilled vinegar",
+        "norm": "distilled vinegar",
+        "occurrences": [
+          {
+            "day": "Wednesday",
+            "dish": "Pickled Daikon and Carrots",
+            "qty_str": "2 C",
+            "qty_parsed": [
+              2.0,
+              "c"
+            ]
+          }
+        ],
+        "stores": [
+          "Walmart"
+        ],
+        "category": "Pantry",
+        "type": "unknown",
+        "matched_routing": true,
+        "is_countable": false,
+        "user_routed": false,
+        "use_count": 1,
+        "days": [
+          "Wednesday"
+        ],
+        "dishes": [
+          "Pickled Daikon and Carrots"
+        ],
+        "dishes_with_days": [
+          "Pickled Daikon and Carrots (Wed)"
+        ],
+        "trip": "Mon",
+        "icon": "❓",
+        "per_trip": {
+          "Mon": {
+            "uses": 1,
+            "days": [
+              "Wednesday"
+            ],
+            "dishes": [
+              "Pickled Daikon and Carrots"
+            ],
+            "qty_display": "2 C"
+          },
+          "Wed": {
+            "uses": 0,
+            "days": [],
+            "dishes": [],
+            "qty_display": ""
+          }
+        },
+        "total_qty_display": "2 C",
+        "math_mode": "single"
+      },
+      {
         "canonical_name": "Mi Rancho Organic Yellow Corn Tortilla",
         "norm": "mi rancho yellow corn tortilla",
         "occurrences": [
@@ -2504,6 +3384,62 @@
     ]
   },
   "multi_store": [
+    {
+      "canonical_name": "Canned diced tomatoes",
+      "norm": "canned tomato",
+      "occurrences": [
+        {
+          "day": "Weekend",
+          "dish": "Veggie Curry + Protein choice",
+          "qty_str": "400 ml",
+          "qty_parsed": [
+            400.0,
+            "ml"
+          ]
+        }
+      ],
+      "stores": [
+        "Costco",
+        "Whole Foods"
+      ],
+      "category": "Pantry-Staple",
+      "type": "fresh",
+      "matched_routing": true,
+      "is_countable": true,
+      "user_routed": false,
+      "use_count": 1,
+      "days": [
+        "Weekend"
+      ],
+      "dishes": [
+        "Veggie Curry + Protein choice"
+      ],
+      "dishes_with_days": [
+        "Veggie Curry + Protein choice (Sat)"
+      ],
+      "trip": "Wed",
+      "icon": "🥬",
+      "per_trip": {
+        "Mon": {
+          "uses": 0,
+          "days": [],
+          "dishes": [],
+          "qty_display": ""
+        },
+        "Wed": {
+          "uses": 1,
+          "days": [
+            "Weekend"
+          ],
+          "dishes": [
+            "Veggie Curry + Protein choice"
+          ],
+          "qty_display": "400 ml"
+        }
+      },
+      "total_qty_display": "400 ml",
+      "math_mode": "summed"
+    },
     {
       "canonical_name": "Carrots",
       "norm": "carrot",
@@ -2673,6 +3609,62 @@
       "math_mode": "summed"
     },
     {
+      "canonical_name": "Leafy greens",
+      "norm": "leafy green",
+      "occurrences": [
+        {
+          "day": "Thursday",
+          "dish": "Ramen with Braised Chicken",
+          "qty_str": null,
+          "qty_parsed": [
+            null,
+            null
+          ]
+        }
+      ],
+      "stores": [
+        "Costco",
+        "Whole Foods"
+      ],
+      "category": "Produce-Leafy",
+      "type": "fresh",
+      "matched_routing": true,
+      "is_countable": false,
+      "user_routed": false,
+      "use_count": 1,
+      "days": [
+        "Thursday"
+      ],
+      "dishes": [
+        "Ramen with Braised Chicken"
+      ],
+      "dishes_with_days": [
+        "Ramen with Braised Chicken (Thu)"
+      ],
+      "trip": "Wed",
+      "icon": "🥬",
+      "per_trip": {
+        "Mon": {
+          "uses": 0,
+          "days": [],
+          "dishes": [],
+          "qty_display": ""
+        },
+        "Wed": {
+          "uses": 1,
+          "days": [
+            "Thursday"
+          ],
+          "dishes": [
+            "Ramen with Braised Chicken"
+          ],
+          "qty_display": ""
+        }
+      },
+      "total_qty_display": "",
+      "math_mode": "none"
+    },
+    {
       "canonical_name": "Sour Cream",
       "norm": "sour cream",
       "occurrences": [
@@ -2732,589 +3724,6 @@
   ],
   "no_store_match": [
     {
-      "canonical_name": "Beef stock",
-      "norm": "beef stock",
-      "occurrences": [
-        {
-          "day": "Monday",
-          "dish": "Chili",
-          "qty_str": "20 oz",
-          "qty_parsed": [
-            20.0,
-            "oz"
-          ]
-        }
-      ],
-      "stores": [],
-      "category": "Unknown",
-      "type": "unknown",
-      "matched_routing": false,
-      "is_countable": false,
-      "user_routed": false,
-      "use_count": 1,
-      "days": [
-        "Monday"
-      ],
-      "dishes": [
-        "Chili"
-      ],
-      "dishes_with_days": [
-        "Chili (Mon)"
-      ],
-      "trip": "Mon",
-      "icon": "❓",
-      "per_trip": {
-        "Mon": {
-          "uses": 1,
-          "days": [
-            "Monday"
-          ],
-          "dishes": [
-            "Chili"
-          ],
-          "qty_display": "20 oz"
-        },
-        "Wed": {
-          "uses": 0,
-          "days": [],
-          "dishes": [],
-          "qty_display": ""
-        }
-      },
-      "total_qty_display": "20 oz",
-      "math_mode": "summed"
-    },
-    {
-      "canonical_name": "Braised Chicken",
-      "norm": "braised chicken",
-      "occurrences": [
-        {
-          "day": "Thursday",
-          "dish": "Ramen with Braised Chicken",
-          "qty_str": null,
-          "qty_parsed": [
-            null,
-            null
-          ]
-        }
-      ],
-      "stores": [],
-      "category": "Unknown",
-      "type": "meat",
-      "matched_routing": false,
-      "is_countable": false,
-      "user_routed": false,
-      "use_count": 1,
-      "days": [
-        "Thursday"
-      ],
-      "dishes": [
-        "Ramen with Braised Chicken"
-      ],
-      "dishes_with_days": [
-        "Ramen with Braised Chicken (Thu)"
-      ],
-      "trip": "Wed",
-      "icon": "🥩",
-      "per_trip": {
-        "Mon": {
-          "uses": 0,
-          "days": [],
-          "dishes": [],
-          "qty_display": ""
-        },
-        "Wed": {
-          "uses": 1,
-          "days": [
-            "Thursday"
-          ],
-          "dishes": [
-            "Ramen with Braised Chicken"
-          ],
-          "qty_display": ""
-        }
-      },
-      "total_qty_display": "",
-      "math_mode": "none"
-    },
-    {
-      "canonical_name": "Canned diced tomatoes",
-      "norm": "canned tomato",
-      "occurrences": [
-        {
-          "day": "Weekend",
-          "dish": "Veggie Curry + Protein choice",
-          "qty_str": "400 ml",
-          "qty_parsed": [
-            400.0,
-            "ml"
-          ]
-        }
-      ],
-      "stores": [],
-      "category": "Unknown",
-      "type": "fresh",
-      "matched_routing": false,
-      "is_countable": true,
-      "user_routed": false,
-      "use_count": 1,
-      "days": [
-        "Weekend"
-      ],
-      "dishes": [
-        "Veggie Curry + Protein choice"
-      ],
-      "dishes_with_days": [
-        "Veggie Curry + Protein choice (Sat)"
-      ],
-      "trip": "Wed",
-      "icon": "🥬",
-      "per_trip": {
-        "Mon": {
-          "uses": 0,
-          "days": [],
-          "dishes": [],
-          "qty_display": ""
-        },
-        "Wed": {
-          "uses": 1,
-          "days": [
-            "Weekend"
-          ],
-          "dishes": [
-            "Veggie Curry + Protein choice"
-          ],
-          "qty_display": "400 ml"
-        }
-      },
-      "total_qty_display": "400 ml",
-      "math_mode": "summed"
-    },
-    {
-      "canonical_name": "Daikon radish",
-      "norm": "daikon radish",
-      "occurrences": [
-        {
-          "day": "Wednesday",
-          "dish": "Pickled Daikon and Carrots",
-          "qty_str": "3",
-          "qty_parsed": [
-            3.0,
-            ""
-          ]
-        }
-      ],
-      "stores": [],
-      "category": "Unknown",
-      "type": "unknown",
-      "matched_routing": false,
-      "is_countable": false,
-      "user_routed": false,
-      "use_count": 1,
-      "days": [
-        "Wednesday"
-      ],
-      "dishes": [
-        "Pickled Daikon and Carrots"
-      ],
-      "dishes_with_days": [
-        "Pickled Daikon and Carrots (Wed)"
-      ],
-      "trip": "Mon",
-      "icon": "❓",
-      "per_trip": {
-        "Mon": {
-          "uses": 1,
-          "days": [
-            "Wednesday"
-          ],
-          "dishes": [
-            "Pickled Daikon and Carrots"
-          ],
-          "qty_display": "3"
-        },
-        "Wed": {
-          "uses": 0,
-          "days": [],
-          "dishes": [],
-          "qty_display": ""
-        }
-      },
-      "total_qty_display": "3",
-      "math_mode": "single"
-    },
-    {
-      "canonical_name": "Dark red kidney beans",
-      "norm": "dark red kidney bean",
-      "occurrences": [
-        {
-          "day": "Monday",
-          "dish": "Chili",
-          "qty_str": "1 can",
-          "qty_parsed": [
-            1.0,
-            "can"
-          ]
-        }
-      ],
-      "stores": [],
-      "category": "Unknown",
-      "type": "unknown",
-      "matched_routing": false,
-      "is_countable": false,
-      "user_routed": false,
-      "use_count": 1,
-      "days": [
-        "Monday"
-      ],
-      "dishes": [
-        "Chili"
-      ],
-      "dishes_with_days": [
-        "Chili (Mon)"
-      ],
-      "trip": "Mon",
-      "icon": "❓",
-      "per_trip": {
-        "Mon": {
-          "uses": 1,
-          "days": [
-            "Monday"
-          ],
-          "dishes": [
-            "Chili"
-          ],
-          "qty_display": "1 can"
-        },
-        "Wed": {
-          "uses": 0,
-          "days": [],
-          "dishes": [],
-          "qty_display": ""
-        }
-      },
-      "total_qty_display": "1 can",
-      "math_mode": "summed"
-    },
-    {
-      "canonical_name": "Distilled vinegar",
-      "norm": "distilled vinegar",
-      "occurrences": [
-        {
-          "day": "Wednesday",
-          "dish": "Pickled Daikon and Carrots",
-          "qty_str": "2 C",
-          "qty_parsed": [
-            2.0,
-            "c"
-          ]
-        }
-      ],
-      "stores": [],
-      "category": "Unknown",
-      "type": "unknown",
-      "matched_routing": false,
-      "is_countable": false,
-      "user_routed": false,
-      "use_count": 1,
-      "days": [
-        "Wednesday"
-      ],
-      "dishes": [
-        "Pickled Daikon and Carrots"
-      ],
-      "dishes_with_days": [
-        "Pickled Daikon and Carrots (Wed)"
-      ],
-      "trip": "Mon",
-      "icon": "❓",
-      "per_trip": {
-        "Mon": {
-          "uses": 1,
-          "days": [
-            "Wednesday"
-          ],
-          "dishes": [
-            "Pickled Daikon and Carrots"
-          ],
-          "qty_display": "2 C"
-        },
-        "Wed": {
-          "uses": 0,
-          "days": [],
-          "dishes": [],
-          "qty_display": ""
-        }
-      },
-      "total_qty_display": "2 C",
-      "math_mode": "single"
-    },
-    {
-      "canonical_name": "Fish cakes",
-      "norm": "fish cake",
-      "occurrences": [
-        {
-          "day": "Thursday",
-          "dish": "Ramen with Braised Chicken",
-          "qty_str": null,
-          "qty_parsed": [
-            null,
-            null
-          ]
-        }
-      ],
-      "stores": [],
-      "category": "Unknown",
-      "type": "meat",
-      "matched_routing": false,
-      "is_countable": false,
-      "user_routed": false,
-      "use_count": 1,
-      "days": [
-        "Thursday"
-      ],
-      "dishes": [
-        "Ramen with Braised Chicken"
-      ],
-      "dishes_with_days": [
-        "Ramen with Braised Chicken (Thu)"
-      ],
-      "trip": "Wed",
-      "icon": "🥩",
-      "per_trip": {
-        "Mon": {
-          "uses": 0,
-          "days": [],
-          "dishes": [],
-          "qty_display": ""
-        },
-        "Wed": {
-          "uses": 1,
-          "days": [
-            "Thursday"
-          ],
-          "dishes": [
-            "Ramen with Braised Chicken"
-          ],
-          "qty_display": ""
-        }
-      },
-      "total_qty_display": "",
-      "math_mode": "none"
-    },
-    {
-      "canonical_name": "Leafy greens",
-      "norm": "leafy green",
-      "occurrences": [
-        {
-          "day": "Thursday",
-          "dish": "Ramen with Braised Chicken",
-          "qty_str": null,
-          "qty_parsed": [
-            null,
-            null
-          ]
-        }
-      ],
-      "stores": [],
-      "category": "Unknown",
-      "type": "unknown",
-      "matched_routing": false,
-      "is_countable": false,
-      "user_routed": false,
-      "use_count": 1,
-      "days": [
-        "Thursday"
-      ],
-      "dishes": [
-        "Ramen with Braised Chicken"
-      ],
-      "dishes_with_days": [
-        "Ramen with Braised Chicken (Thu)"
-      ],
-      "trip": "Wed",
-      "icon": "❓",
-      "per_trip": {
-        "Mon": {
-          "uses": 0,
-          "days": [],
-          "dishes": [],
-          "qty_display": ""
-        },
-        "Wed": {
-          "uses": 1,
-          "days": [
-            "Thursday"
-          ],
-          "dishes": [
-            "Ramen with Braised Chicken"
-          ],
-          "qty_display": ""
-        }
-      },
-      "total_qty_display": "",
-      "math_mode": "none"
-    },
-    {
-      "canonical_name": "Light red kidney beans",
-      "norm": "light red kidney bean",
-      "occurrences": [
-        {
-          "day": "Monday",
-          "dish": "Chili",
-          "qty_str": "1 can",
-          "qty_parsed": [
-            1.0,
-            "can"
-          ]
-        }
-      ],
-      "stores": [],
-      "category": "Unknown",
-      "type": "unknown",
-      "matched_routing": false,
-      "is_countable": false,
-      "user_routed": false,
-      "use_count": 1,
-      "days": [
-        "Monday"
-      ],
-      "dishes": [
-        "Chili"
-      ],
-      "dishes_with_days": [
-        "Chili (Mon)"
-      ],
-      "trip": "Mon",
-      "icon": "❓",
-      "per_trip": {
-        "Mon": {
-          "uses": 1,
-          "days": [
-            "Monday"
-          ],
-          "dishes": [
-            "Chili"
-          ],
-          "qty_display": "1 can"
-        },
-        "Wed": {
-          "uses": 0,
-          "days": [],
-          "dishes": [],
-          "qty_display": ""
-        }
-      },
-      "total_qty_display": "1 can",
-      "math_mode": "summed"
-    },
-    {
-      "canonical_name": "Marinated soy eggs",
-      "norm": "marinated soy egg",
-      "occurrences": [
-        {
-          "day": "Thursday",
-          "dish": "Ramen with Braised Chicken",
-          "qty_str": null,
-          "qty_parsed": [
-            null,
-            null
-          ]
-        }
-      ],
-      "stores": [],
-      "category": "Unknown",
-      "type": "unknown",
-      "matched_routing": false,
-      "is_countable": true,
-      "user_routed": false,
-      "use_count": 1,
-      "days": [
-        "Thursday"
-      ],
-      "dishes": [
-        "Ramen with Braised Chicken"
-      ],
-      "dishes_with_days": [
-        "Ramen with Braised Chicken (Thu)"
-      ],
-      "trip": "Wed",
-      "icon": "❓",
-      "per_trip": {
-        "Mon": {
-          "uses": 0,
-          "days": [],
-          "dishes": [],
-          "qty_display": ""
-        },
-        "Wed": {
-          "uses": 1,
-          "days": [
-            "Thursday"
-          ],
-          "dishes": [
-            "Ramen with Braised Chicken"
-          ],
-          "qty_display": "1"
-        }
-      },
-      "total_qty_display": "1",
-      "math_mode": "multiplied"
-    },
-    {
-      "canonical_name": "Mint leaves",
-      "norm": "mint leaf",
-      "occurrences": [
-        {
-          "day": "Wednesday",
-          "dish": "Bún (chicken)",
-          "qty_str": "1 cup",
-          "qty_parsed": [
-            1.0,
-            "cup"
-          ]
-        }
-      ],
-      "stores": [],
-      "category": "Unknown",
-      "type": "fresh",
-      "matched_routing": false,
-      "is_countable": false,
-      "user_routed": false,
-      "use_count": 1,
-      "days": [
-        "Wednesday"
-      ],
-      "dishes": [
-        "Bún (chicken)"
-      ],
-      "dishes_with_days": [
-        "Bún (chicken) (Wed)"
-      ],
-      "trip": "Mon",
-      "icon": "🥬",
-      "per_trip": {
-        "Mon": {
-          "uses": 1,
-          "days": [
-            "Wednesday"
-          ],
-          "dishes": [
-            "Bún (chicken)"
-          ],
-          "qty_display": "1 cup"
-        },
-        "Wed": {
-          "uses": 0,
-          "days": [],
-          "dishes": [],
-          "qty_display": ""
-        }
-      },
-      "total_qty_display": "1 cup",
-      "math_mode": "summed"
-    },
-    {
       "canonical_name": "Oil",
       "norm": "oil",
       "occurrences": [
@@ -3365,377 +3774,6 @@
         }
       },
       "total_qty_display": "2",
-      "math_mode": "single"
-    },
-    {
-      "canonical_name": "Red beans",
-      "norm": "red bean",
-      "occurrences": [
-        {
-          "day": "Monday",
-          "dish": "Chili",
-          "qty_str": "2 can",
-          "qty_parsed": [
-            2.0,
-            "can"
-          ]
-        }
-      ],
-      "stores": [],
-      "category": "Unknown",
-      "type": "unknown",
-      "matched_routing": false,
-      "is_countable": false,
-      "user_routed": false,
-      "use_count": 1,
-      "days": [
-        "Monday"
-      ],
-      "dishes": [
-        "Chili"
-      ],
-      "dishes_with_days": [
-        "Chili (Mon)"
-      ],
-      "trip": "Mon",
-      "icon": "❓",
-      "per_trip": {
-        "Mon": {
-          "uses": 1,
-          "days": [
-            "Monday"
-          ],
-          "dishes": [
-            "Chili"
-          ],
-          "qty_display": "2 can"
-        },
-        "Wed": {
-          "uses": 0,
-          "days": [],
-          "dishes": [],
-          "qty_display": ""
-        }
-      },
-      "total_qty_display": "2 can",
-      "math_mode": "summed"
-    },
-    {
-      "canonical_name": "Sake",
-      "norm": "sake",
-      "occurrences": [
-        {
-          "day": "Thursday",
-          "dish": "Ramen with Braised Chicken",
-          "qty_str": "1/2 cup",
-          "qty_parsed": [
-            0.5,
-            "cup"
-          ]
-        }
-      ],
-      "stores": [],
-      "category": "Unknown",
-      "type": "unknown",
-      "matched_routing": false,
-      "is_countable": false,
-      "user_routed": false,
-      "use_count": 1,
-      "days": [
-        "Thursday"
-      ],
-      "dishes": [
-        "Ramen with Braised Chicken"
-      ],
-      "dishes_with_days": [
-        "Ramen with Braised Chicken (Thu)"
-      ],
-      "trip": "Wed",
-      "icon": "❓",
-      "per_trip": {
-        "Mon": {
-          "uses": 0,
-          "days": [],
-          "dishes": [],
-          "qty_display": ""
-        },
-        "Wed": {
-          "uses": 1,
-          "days": [
-            "Thursday"
-          ],
-          "dishes": [
-            "Ramen with Braised Chicken"
-          ],
-          "qty_display": "0.5 cup"
-        }
-      },
-      "total_qty_display": "0.5 cup",
-      "math_mode": "summed"
-    },
-    {
-      "canonical_name": "Scallions",
-      "norm": "scallion",
-      "occurrences": [
-        {
-          "day": "Wednesday",
-          "dish": "Bún (chicken)",
-          "qty_str": "1/2 cup",
-          "qty_parsed": [
-            0.5,
-            "cup"
-          ]
-        }
-      ],
-      "stores": [],
-      "category": "Unknown",
-      "type": "fresh",
-      "matched_routing": false,
-      "is_countable": true,
-      "user_routed": false,
-      "use_count": 1,
-      "days": [
-        "Wednesday"
-      ],
-      "dishes": [
-        "Bún (chicken)"
-      ],
-      "dishes_with_days": [
-        "Bún (chicken) (Wed)"
-      ],
-      "trip": "Mon",
-      "icon": "🥬",
-      "per_trip": {
-        "Mon": {
-          "uses": 1,
-          "days": [
-            "Wednesday"
-          ],
-          "dishes": [
-            "Bún (chicken)"
-          ],
-          "qty_display": "0.5 cup"
-        },
-        "Wed": {
-          "uses": 0,
-          "days": [],
-          "dishes": [],
-          "qty_display": ""
-        }
-      },
-      "total_qty_display": "0.5 cup",
-      "math_mode": "summed"
-    },
-    {
-      "canonical_name": "Seedweed",
-      "norm": "seedweed",
-      "occurrences": [
-        {
-          "day": "Thursday",
-          "dish": "Ramen with Braised Chicken",
-          "qty_str": null,
-          "qty_parsed": [
-            null,
-            null
-          ]
-        }
-      ],
-      "stores": [],
-      "category": "Unknown",
-      "type": "unknown",
-      "matched_routing": false,
-      "is_countable": false,
-      "user_routed": false,
-      "use_count": 1,
-      "days": [
-        "Thursday"
-      ],
-      "dishes": [
-        "Ramen with Braised Chicken"
-      ],
-      "dishes_with_days": [
-        "Ramen with Braised Chicken (Thu)"
-      ],
-      "trip": "Wed",
-      "icon": "❓",
-      "per_trip": {
-        "Mon": {
-          "uses": 0,
-          "days": [],
-          "dishes": [],
-          "qty_display": ""
-        },
-        "Wed": {
-          "uses": 1,
-          "days": [
-            "Thursday"
-          ],
-          "dishes": [
-            "Ramen with Braised Chicken"
-          ],
-          "qty_display": ""
-        }
-      },
-      "total_qty_display": "",
-      "math_mode": "none"
-    },
-    {
-      "canonical_name": "Soy sauce-based marinade/soup base",
-      "norm": "soy sauce-based marinade soup base",
-      "occurrences": [
-        {
-          "day": "Thursday",
-          "dish": "Ramen with Braised Chicken",
-          "qty_str": null,
-          "qty_parsed": [
-            null,
-            null
-          ]
-        }
-      ],
-      "stores": [],
-      "category": "Unknown",
-      "type": "unknown",
-      "matched_routing": false,
-      "is_countable": false,
-      "user_routed": false,
-      "use_count": 1,
-      "days": [
-        "Thursday"
-      ],
-      "dishes": [
-        "Ramen with Braised Chicken"
-      ],
-      "dishes_with_days": [
-        "Ramen with Braised Chicken (Thu)"
-      ],
-      "trip": "Wed",
-      "icon": "❓",
-      "per_trip": {
-        "Mon": {
-          "uses": 0,
-          "days": [],
-          "dishes": [],
-          "qty_display": ""
-        },
-        "Wed": {
-          "uses": 1,
-          "days": [
-            "Thursday"
-          ],
-          "dishes": [
-            "Ramen with Braised Chicken"
-          ],
-          "qty_display": ""
-        }
-      },
-      "total_qty_display": "",
-      "math_mode": "none"
-    },
-    {
-      "canonical_name": "Tofu and fried tofu strips",
-      "norm": "tofu and fried tofu strip",
-      "occurrences": [
-        {
-          "day": "Thursday",
-          "dish": "Ramen with Braised Chicken",
-          "qty_str": null,
-          "qty_parsed": [
-            null,
-            null
-          ]
-        }
-      ],
-      "stores": [],
-      "category": "Unknown",
-      "type": "unknown",
-      "matched_routing": false,
-      "is_countable": false,
-      "user_routed": false,
-      "use_count": 1,
-      "days": [
-        "Thursday"
-      ],
-      "dishes": [
-        "Ramen with Braised Chicken"
-      ],
-      "dishes_with_days": [
-        "Ramen with Braised Chicken (Thu)"
-      ],
-      "trip": "Wed",
-      "icon": "❓",
-      "per_trip": {
-        "Mon": {
-          "uses": 0,
-          "days": [],
-          "dishes": [],
-          "qty_display": ""
-        },
-        "Wed": {
-          "uses": 1,
-          "days": [
-            "Thursday"
-          ],
-          "dishes": [
-            "Ramen with Braised Chicken"
-          ],
-          "qty_display": ""
-        }
-      },
-      "total_qty_display": "",
-      "math_mode": "none"
-    },
-    {
-      "canonical_name": "WT Chili mix",
-      "norm": "wt chili mix",
-      "occurrences": [
-        {
-          "day": "Monday",
-          "dish": "Chili",
-          "qty_str": "6",
-          "qty_parsed": [
-            6.0,
-            ""
-          ]
-        }
-      ],
-      "stores": [],
-      "category": "Unknown",
-      "type": "fresh",
-      "matched_routing": false,
-      "is_countable": false,
-      "user_routed": false,
-      "use_count": 1,
-      "days": [
-        "Monday"
-      ],
-      "dishes": [
-        "Chili"
-      ],
-      "dishes_with_days": [
-        "Chili (Mon)"
-      ],
-      "trip": "Mon",
-      "icon": "🥬",
-      "per_trip": {
-        "Mon": {
-          "uses": 1,
-          "days": [
-            "Monday"
-          ],
-          "dishes": [
-            "Chili"
-          ],
-          "qty_display": "6"
-        },
-        "Wed": {
-          "uses": 0,
-          "days": [],
-          "dishes": [],
-          "qty_display": ""
-        }
-      },
-      "total_qty_display": "6",
       "math_mode": "single"
     }
   ],
