@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T08:29:12.573611",
+  "generated_at": "2026-12-07T05:00:04.885904",
   "week_days_included": [
     "Friday",
     "Monday",
@@ -9,10 +9,10 @@
     "Weekend"
   ],
   "stats": {
-    "raw_ingredient_count": 129,
-    "unique_after_dedup": 64,
-    "skipped_staples": 49,
-    "routing_matched": 63,
+    "raw_ingredient_count": 133,
+    "unique_after_dedup": 63,
+    "skipped_staples": 54,
+    "routing_matched": 62,
     "routing_unmatched": 1,
     "multi_store": 6,
     "unresolved_variants": 0,
@@ -660,15 +660,6 @@
               2.0,
               ""
             ]
-          },
-          {
-            "day": "Friday",
-            "dish": "Miso Salmon",
-            "qty_str": "2-4",
-            "qty_parsed": [
-              3.0,
-              ""
-            ]
           }
         ],
         "stores": [
@@ -679,17 +670,14 @@
         "matched_routing": true,
         "is_countable": true,
         "user_routed": true,
-        "use_count": 3,
+        "use_count": 2,
         "days": [
-          "Thursday",
-          "Friday"
+          "Thursday"
         ],
         "dishes": [
-          "Miso Salmon",
           "Ramen with Braised Chicken"
         ],
         "dishes_with_days": [
-          "Miso Salmon (Fri)",
           "Ramen with Braised Chicken (Thu)"
         ],
         "trip": "Wed",
@@ -702,19 +690,17 @@
             "qty_display": ""
           },
           "Wed": {
-            "uses": 3,
+            "uses": 2,
             "days": [
-              "Thursday",
-              "Friday"
+              "Thursday"
             ],
             "dishes": [
-              "Miso Salmon",
               "Ramen with Braised Chicken"
             ],
-            "qty_display": "6"
+            "qty_display": "3"
           }
         },
-        "total_qty_display": "6",
+        "total_qty_display": "3",
         "math_mode": "multiplied"
       },
       {
@@ -771,61 +757,6 @@
         },
         "total_qty_display": "1/8 c",
         "math_mode": "single"
-      },
-      {
-        "canonical_name": "Miso sauce",
-        "norm": "miso sauce",
-        "occurrences": [
-          {
-            "day": "Friday",
-            "dish": "Miso Salmon",
-            "qty_str": null,
-            "qty_parsed": [
-              null,
-              null
-            ]
-          }
-        ],
-        "stores": [
-          "Whole Foods"
-        ],
-        "category": "Unknown",
-        "type": "unknown",
-        "matched_routing": true,
-        "is_countable": false,
-        "user_routed": true,
-        "use_count": 1,
-        "days": [
-          "Friday"
-        ],
-        "dishes": [
-          "Miso Salmon"
-        ],
-        "dishes_with_days": [
-          "Miso Salmon (Fri)"
-        ],
-        "trip": "Wed",
-        "icon": "❓",
-        "per_trip": {
-          "Mon": {
-            "uses": 0,
-            "days": [],
-            "dishes": [],
-            "qty_display": ""
-          },
-          "Wed": {
-            "uses": 1,
-            "days": [
-              "Friday"
-            ],
-            "dishes": [
-              "Miso Salmon"
-            ],
-            "qty_display": ""
-          }
-        },
-        "total_qty_display": "",
-        "math_mode": "none"
       },
       {
         "canonical_name": "Sweet potato",
@@ -1406,6 +1337,61 @@
         },
         "total_qty_display": "",
         "math_mode": "none"
+      },
+      {
+        "canonical_name": "White miso paste",
+        "norm": "white miso paste",
+        "occurrences": [
+          {
+            "day": "Friday",
+            "dish": "Miso Salmon",
+            "qty_str": "2",
+            "qty_parsed": [
+              2.0,
+              ""
+            ]
+          }
+        ],
+        "stores": [
+          "Whole Foods"
+        ],
+        "category": "Dairy",
+        "type": "fresh",
+        "matched_routing": true,
+        "is_countable": false,
+        "user_routed": false,
+        "use_count": 1,
+        "days": [
+          "Friday"
+        ],
+        "dishes": [
+          "Miso Salmon"
+        ],
+        "dishes_with_days": [
+          "Miso Salmon (Fri)"
+        ],
+        "trip": "Wed",
+        "icon": "🥬",
+        "per_trip": {
+          "Mon": {
+            "uses": 0,
+            "days": [],
+            "dishes": [],
+            "qty_display": ""
+          },
+          "Wed": {
+            "uses": 1,
+            "days": [
+              "Friday"
+            ],
+            "dishes": [
+              "Miso Salmon"
+            ],
+            "qty_display": "2"
+          }
+        },
+        "total_qty_display": "2",
+        "math_mode": "single"
       },
       {
         "canonical_name": "WT Chili mix",
@@ -2089,61 +2075,6 @@
         "math_mode": "summed"
       },
       {
-        "canonical_name": "Salmon",
-        "norm": "salmon",
-        "occurrences": [
-          {
-            "day": "Friday",
-            "dish": "Miso Salmon",
-            "qty_str": null,
-            "qty_parsed": [
-              null,
-              null
-            ]
-          }
-        ],
-        "stores": [
-          "Costco"
-        ],
-        "category": "Meat-Seafood",
-        "type": "meat",
-        "matched_routing": true,
-        "is_countable": false,
-        "user_routed": false,
-        "use_count": 1,
-        "days": [
-          "Friday"
-        ],
-        "dishes": [
-          "Miso Salmon"
-        ],
-        "dishes_with_days": [
-          "Miso Salmon (Fri)"
-        ],
-        "trip": "Wed",
-        "icon": "🥩",
-        "per_trip": {
-          "Mon": {
-            "uses": 0,
-            "days": [],
-            "dishes": [],
-            "qty_display": ""
-          },
-          "Wed": {
-            "uses": 1,
-            "days": [
-              "Friday"
-            ],
-            "dishes": [
-              "Miso Salmon"
-            ],
-            "qty_display": ""
-          }
-        },
-        "total_qty_display": "",
-        "math_mode": "none"
-      },
-      {
         "canonical_name": "Spinach",
         "norm": "spinach",
         "occurrences": [
@@ -2608,6 +2539,15 @@
               0.5,
               "cup"
             ]
+          },
+          {
+            "day": "Friday",
+            "dish": "Miso Salmon",
+            "qty_str": "1",
+            "qty_parsed": [
+              1.0,
+              ""
+            ]
           }
         ],
         "stores": [
@@ -2618,14 +2558,17 @@
         "matched_routing": true,
         "is_countable": false,
         "user_routed": false,
-        "use_count": 2,
+        "use_count": 3,
         "days": [
-          "Thursday"
+          "Thursday",
+          "Friday"
         ],
         "dishes": [
+          "Miso Salmon",
           "Ramen with Braised Chicken"
         ],
         "dishes_with_days": [
+          "Miso Salmon (Fri)",
           "Ramen with Braised Chicken (Thu)"
         ],
         "trip": "Wed",
@@ -2638,17 +2581,19 @@
             "qty_display": ""
           },
           "Wed": {
-            "uses": 2,
+            "uses": 3,
             "days": [
-              "Thursday"
+              "Thursday",
+              "Friday"
             ],
             "dishes": [
+              "Miso Salmon",
               "Ramen with Braised Chicken"
             ],
-            "qty_display": "1 cup"
+            "qty_display": "2 cup"
           }
         },
-        "total_qty_display": "1 cup",
+        "total_qty_display": "2 cup",
         "math_mode": "summed"
       },
       {
@@ -4022,6 +3967,41 @@
       "name": "rice vinegar (optional",
       "quantity": "1/2 tsp",
       "original": "1/2 tsp rice vinegar (optional, helps peel eggs easier)"
+    },
+    {
+      "day": "Friday",
+      "dish": "Miso Salmon",
+      "name": "Tbs honey",
+      "quantity": "1",
+      "original": "1 Tbs honey (or maple syrup for a vegan option)"
+    },
+    {
+      "day": "Friday",
+      "dish": "Miso Salmon",
+      "name": "Tbs soy sauce",
+      "quantity": "1",
+      "original": "1 Tbs soy sauce (or tamari for gluten-free)"
+    },
+    {
+      "day": "Friday",
+      "dish": "Miso Salmon",
+      "name": "sesame oil (optional",
+      "quantity": "1 tsp",
+      "original": "1 tsp sesame oil (optional, for added depth)"
+    },
+    {
+      "day": "Friday",
+      "dish": "Miso Salmon",
+      "name": "rice vinegar (optional",
+      "quantity": "1 tsp",
+      "original": "1 tsp rice vinegar (optional, for a bit of tang)"
+    },
+    {
+      "day": "Friday",
+      "dish": "Miso Salmon",
+      "name": "Tbs water",
+      "quantity": "1.5",
+      "original": "1.5 Tbs water (to adjust consistency)"
     },
     {
       "day": "Friday",

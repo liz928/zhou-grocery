@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T08:29:12.573611",
+  "generated_at": "2026-12-07T05:00:04.885904",
   "source": "Trello 2 Week Meal Plan",
   "days": {
     "Monday": {
@@ -352,7 +352,7 @@
               "quantity": "2 lbs",
               "name": "chicken breast",
               "notes": "",
-              "checked": false,
+              "checked": true,
               "checklist": "Ingredients - Chicken Marinade"
             },
             {
@@ -360,7 +360,7 @@
               "quantity": "1/8 C",
               "name": "sugar",
               "notes": "",
-              "checked": false,
+              "checked": true,
               "checklist": "Ingredients - Chicken Marinade"
             },
             {
@@ -368,7 +368,7 @@
               "quantity": "1/4 C",
               "name": "fish sauce",
               "notes": "",
-              "checked": false,
+              "checked": true,
               "checklist": "Ingredients - Chicken Marinade"
             },
             {
@@ -376,7 +376,7 @@
               "quantity": "1",
               "name": "Tbs honey",
               "notes": "",
-              "checked": false,
+              "checked": true,
               "checklist": "Ingredients - Chicken Marinade"
             },
             {
@@ -384,7 +384,7 @@
               "quantity": "1",
               "name": "Tbs dark soy sauce",
               "notes": "",
-              "checked": false,
+              "checked": true,
               "checklist": "Ingredients - Chicken Marinade"
             },
             {
@@ -392,7 +392,7 @@
               "quantity": "2",
               "name": "Tbs EVOO",
               "notes": "",
-              "checked": false,
+              "checked": true,
               "checklist": "Ingredients - Chicken Marinade"
             },
             {
@@ -400,7 +400,7 @@
               "quantity": "1 tsp",
               "name": "five spice",
               "notes": "",
-              "checked": false,
+              "checked": true,
               "checklist": "Ingredients - Chicken Marinade"
             },
             {
@@ -408,7 +408,7 @@
               "quantity": "1",
               "name": "Tbs garlic powder",
               "notes": "",
-              "checked": false,
+              "checked": true,
               "checklist": "Ingredients - Chicken Marinade"
             },
             {
@@ -416,7 +416,7 @@
               "quantity": "2",
               "name": "Tbs minced lemon grass",
               "notes": "",
-              "checked": false,
+              "checked": true,
               "checklist": "Ingredients - Chicken Marinade"
             },
             {
@@ -867,101 +867,66 @@
         {
           "card_id": "67298f7a4f2945b1da3e081b",
           "name": "Miso Salmon",
-          "ingredients": [],
-          "is_multi_variant": true,
-          "variants": [
+          "ingredients": [
             {
-              "name": "Checklist",
-              "ingredients": [
-                {
-                  "original": "Salmon (light)",
-                  "quantity": null,
-                  "name": "Salmon",
-                  "notes": "",
-                  "checked": false,
-                  "checklist": "Checklist"
-                },
-                {
-                  "original": "Miso sauce (below)",
-                  "quantity": null,
-                  "name": "Miso sauce",
-                  "notes": "",
-                  "checked": false,
-                  "checklist": "Checklist"
-                },
-                {
-                  "original": "2 -4 Green onion, chopped",
-                  "quantity": "2-4",
-                  "name": "Green onion",
-                  "notes": "chopped",
-                  "checked": false,
-                  "checklist": "Checklist"
-                }
-              ]
+              "original": "2 Tbs white miso paste (Shiro miso is ideal for a milder, sweeter flavor)",
+              "quantity": "2",
+              "name": "Tbs white miso paste (Shiro miso is ideal for a milder",
+              "notes": "sweeter flavor)",
+              "checked": true,
+              "checklist": "Miso Glaze"
             },
             {
-              "name": "Miso Glaze",
-              "ingredients": [
-                {
-                  "original": "2 Tbs white miso paste (Shiro miso is ideal for a milder, sweeter flavor)",
-                  "quantity": "2",
-                  "name": "Tbs white miso paste (Shiro miso is ideal for a milder",
-                  "notes": "sweeter flavor)",
-                  "checked": false,
-                  "checklist": "Miso Glaze"
-                },
-                {
-                  "original": "1 Tbs honey (or maple syrup for a vegan option)",
-                  "quantity": "1",
-                  "name": "Tbs honey",
-                  "notes": "",
-                  "checked": false,
-                  "checklist": "Miso Glaze"
-                },
-                {
-                  "original": "1 Tbs mirin (Japanese sweet rice wine; substitute with a mix of water and sugar if unavailable)",
-                  "quantity": "1",
-                  "name": "Tbs mirin",
-                  "notes": "",
-                  "checked": false,
-                  "checklist": "Miso Glaze"
-                },
-                {
-                  "original": "1 Tbs soy sauce (or tamari for gluten-free)",
-                  "quantity": "1",
-                  "name": "Tbs soy sauce",
-                  "notes": "",
-                  "checked": false,
-                  "checklist": "Miso Glaze"
-                },
-                {
-                  "original": "1 tsp sesame oil (optional, for added depth)",
-                  "quantity": "1 tsp",
-                  "name": "sesame oil (optional",
-                  "notes": "for added depth)",
-                  "checked": false,
-                  "checklist": "Miso Glaze"
-                },
-                {
-                  "original": "1 tsp rice vinegar (optional, for a bit of tang)",
-                  "quantity": "1 tsp",
-                  "name": "rice vinegar (optional",
-                  "notes": "for a bit of tang)",
-                  "checked": false,
-                  "checklist": "Miso Glaze"
-                },
-                {
-                  "original": "1.5 Tbs water (to adjust consistency)",
-                  "quantity": "1.5",
-                  "name": "Tbs water",
-                  "notes": "",
-                  "checked": false,
-                  "checklist": "Miso Glaze"
-                }
-              ]
+              "original": "1 Tbs honey (or maple syrup for a vegan option)",
+              "quantity": "1",
+              "name": "Tbs honey",
+              "notes": "",
+              "checked": true,
+              "checklist": "Miso Glaze"
+            },
+            {
+              "original": "1 Tbs mirin (Japanese sweet rice wine; substitute with a mix of water and sugar if unavailable)",
+              "quantity": "1",
+              "name": "Tbs mirin",
+              "notes": "",
+              "checked": true,
+              "checklist": "Miso Glaze"
+            },
+            {
+              "original": "1 Tbs soy sauce (or tamari for gluten-free)",
+              "quantity": "1",
+              "name": "Tbs soy sauce",
+              "notes": "",
+              "checked": true,
+              "checklist": "Miso Glaze"
+            },
+            {
+              "original": "1 tsp sesame oil (optional, for added depth)",
+              "quantity": "1 tsp",
+              "name": "sesame oil (optional",
+              "notes": "for added depth)",
+              "checked": true,
+              "checklist": "Miso Glaze"
+            },
+            {
+              "original": "1 tsp rice vinegar (optional, for a bit of tang)",
+              "quantity": "1 tsp",
+              "name": "rice vinegar (optional",
+              "notes": "for a bit of tang)",
+              "checked": true,
+              "checklist": "Miso Glaze"
+            },
+            {
+              "original": "1.5 Tbs water (to adjust consistency)",
+              "quantity": "1.5",
+              "name": "Tbs water",
+              "notes": "",
+              "checked": true,
+              "checklist": "Miso Glaze"
             }
           ],
-          "paired_ingredients": []
+          "is_multi_variant": false,
+          "picked_variant": "Miso Glaze"
         },
         {
           "card_id": "66426af88297ce2c55520d6f",
@@ -1421,93 +1386,69 @@
     "Next Tuesday": {
       "dishes": [
         {
-          "card_id": "67932521ddf7155679785abd",
-          "name": "Egg Roll in a Bowl",
+          "card_id": "663672fa0d71184a7d37e10c",
+          "name": "Smoked Burgers",
           "ingredients": [
             {
-              "original": "2 Tbs olive oil",
-              "quantity": "2",
-              "name": "Tbs olive oil",
+              "original": "8 ground beef patties (pre-formed)",
+              "quantity": "8",
+              "name": "ground beef patties",
               "notes": "",
               "checked": false,
               "checklist": "Ingredients"
             },
             {
-              "original": "1 yellow onion",
-              "quantity": "1",
-              "name": "yellow onion",
+              "original": "8 burger buns",
+              "quantity": "8",
+              "name": "burger buns",
               "notes": "",
               "checked": false,
               "checklist": "Ingredients"
             },
             {
-              "original": "6 stalks green onion",
-              "quantity": "6 stalks",
-              "name": "green onion",
-              "notes": "",
-              "checked": false,
-              "checklist": "Ingredients"
-            },
-            {
-              "original": "4 garlic cloves",
-              "quantity": "4",
-              "name": "garlic cloves",
-              "notes": "",
-              "checked": false,
-              "checklist": "Ingredients"
-            },
-            {
-              "original": "1 Tbs ginger, peeled and grated",
-              "quantity": "1",
-              "name": "Tbs ginger",
-              "notes": "peeled and grated",
-              "checked": false,
-              "checklist": "Ingredients"
-            },
-            {
-              "original": "1 lb ground beef",
-              "quantity": "1 lb",
-              "name": "ground beef",
-              "notes": "",
-              "checked": false,
-              "checklist": "Ingredients"
-            },
-            {
-              "original": "1 small green cabbage, shredded",
-              "quantity": "1",
-              "name": "small green cabbage",
-              "notes": "shredded",
-              "checked": false,
-              "checklist": "Ingredients"
-            },
-            {
-              "original": "4 carrots (grated)",
-              "quantity": "4",
-              "name": "carrots",
-              "notes": "",
-              "checked": false,
-              "checklist": "Ingredients"
-            },
-            {
-              "original": "Glass noodles, organic sweet potato (Costco)",
+              "original": "Lettuce leaves",
               "quantity": null,
-              "name": "Glass noodles",
-              "notes": "organic sweet potato (Costco)",
+              "name": "Lettuce leaves",
+              "notes": "",
               "checked": false,
               "checklist": "Ingredients"
             },
             {
-              "original": "1/2 small purple cabbage, shredded",
-              "quantity": "1/2",
-              "name": "small purple cabbage",
-              "notes": "shredded",
+              "original": "Tomato, sliced",
+              "quantity": null,
+              "name": "Tomato",
+              "notes": "sliced",
               "checked": false,
               "checklist": "Ingredients"
             },
             {
-              "original": "2 packs Kevin's teriyaki sauce (Costco)",
-              "quantity": "2",
-              "name": "packs Kevin's teriyaki sauce",
+              "original": "Onion, sliced and grilled",
+              "quantity": null,
+              "name": "Onion",
+              "notes": "sliced and grilled",
+              "checked": false,
+              "checklist": "Ingredients"
+            },
+            {
+              "original": "Gouda cheese slices",
+              "quantity": null,
+              "name": "Gouda cheese slices",
+              "notes": "",
+              "checked": false,
+              "checklist": "Ingredients"
+            },
+            {
+              "original": "Pickles, sliced",
+              "quantity": null,
+              "name": "Pickles",
+              "notes": "sliced",
+              "checked": false,
+              "checklist": "Ingredients"
+            },
+            {
+              "original": "Ketchup (or your favorite condiments)",
+              "quantity": null,
+              "name": "Ketchup",
               "notes": "",
               "checked": false,
               "checklist": "Ingredients"
@@ -1759,199 +1700,174 @@
     "Next Thursday": {
       "dishes": [
         {
-          "card_id": "691636fdbe9b8ede9d9c4a36",
-          "name": "Chicken Fajitas",
+          "card_id": "67932521ddf7155679785abd",
+          "name": "Egg Roll in a Bowl",
           "ingredients": [
-            {
-              "original": "1 tsp chili powder",
-              "quantity": "1 tsp",
-              "name": "chili powder",
-              "notes": "",
-              "checked": false,
-              "checklist": "Ingredients - Fajitas Seasoning"
-            },
-            {
-              "original": "1 tsp ground cumin",
-              "quantity": "1 tsp",
-              "name": "ground cumin",
-              "notes": "",
-              "checked": false,
-              "checklist": "Ingredients - Fajitas Seasoning"
-            },
-            {
-              "original": "1 tsp smoked paprika",
-              "quantity": "1 tsp",
-              "name": "smoked paprika",
-              "notes": "",
-              "checked": false,
-              "checklist": "Ingredients - Fajitas Seasoning"
-            },
-            {
-              "original": "1 tsp dried oregano",
-              "quantity": "1 tsp",
-              "name": "dried oregano",
-              "notes": "",
-              "checked": false,
-              "checklist": "Ingredients - Fajitas Seasoning"
-            },
-            {
-              "original": "1/2 tsp garlic powder",
-              "quantity": "1/2 tsp",
-              "name": "garlic powder",
-              "notes": "",
-              "checked": false,
-              "checklist": "Ingredients - Fajitas Seasoning"
-            },
-            {
-              "original": "1/2 tsp ground black pepper",
-              "quantity": "1/2 tsp",
-              "name": "ground black pepper",
-              "notes": "",
-              "checked": false,
-              "checklist": "Ingredients - Fajitas Seasoning"
-            },
-            {
-              "original": "1 1/2 tsp fine sea salt",
-              "quantity": "1 1/2 tsp",
-              "name": "fine sea salt",
-              "notes": "",
-              "checked": false,
-              "checklist": "Ingredients - Fajitas Seasoning"
-            },
-            {
-              "original": "2 red onion , sliced",
-              "quantity": "2",
-              "name": "red onion",
-              "notes": "sliced",
-              "checked": false,
-              "checklist": "Ingredients - Fajita Ingredients"
-            },
-            {
-              "original": "6 bell peppers (any color) , seeds removed and sliced",
-              "quantity": "6",
-              "name": "bell peppers",
-              "notes": "seeds removed and sliced",
-              "checked": false,
-              "checklist": "Ingredients - Fajita Ingredients"
-            },
-            {
-              "original": "1.25 to 1.5 pounds boneless skinless chicken thighs",
-              "quantity": "1.25",
-              "name": "to 1.5 pounds boneless skinless chicken thighs",
-              "notes": "",
-              "checked": false,
-              "checklist": "Ingredients - Fajita Ingredients"
-            },
             {
               "original": "2 Tbs olive oil",
               "quantity": "2",
               "name": "Tbs olive oil",
               "notes": "",
               "checked": false,
-              "checklist": "Ingredients - Fajita Ingredients"
+              "checklist": "Ingredients"
             },
             {
-              "original": "tortillas or cooked rice",
-              "quantity": null,
-              "name": "tortillas",
-              "notes": "cooked rice",
-              "checked": false,
-              "checklist": "Ingredients - For Serving"
-            },
-            {
-              "original": "lime wedges",
-              "quantity": null,
-              "name": "lime wedges",
-              "notes": "",
-              "checked": false,
-              "checklist": "Ingredients - For Serving"
-            },
-            {
-              "original": "fresh cilantro",
-              "quantity": null,
-              "name": "fresh cilantro",
-              "notes": "",
-              "checked": false,
-              "checklist": "Ingredients - For Serving"
-            },
-            {
-              "original": "Black olives",
-              "quantity": null,
-              "name": "Black olives",
-              "notes": "",
-              "checked": false,
-              "checklist": "Ingredients - For Serving"
-            },
-            {
-              "original": "Cilantro",
-              "quantity": null,
-              "name": "Cilantro",
-              "notes": "",
-              "checked": false,
-              "checklist": "Ingredients - For Serving"
-            },
-            {
-              "original": "Salsa",
-              "quantity": null,
-              "name": "Salsa",
-              "notes": "",
-              "checked": false,
-              "checklist": "Ingredients - For Serving"
-            },
-            {
-              "original": "Avocado Pesto",
-              "quantity": null,
-              "name": "Avocado Pesto",
-              "notes": "",
-              "checked": false,
-              "checklist": "Ingredients - For Serving"
-            },
-            {
-              "original": "Tomato",
-              "quantity": null,
-              "name": "Tomato",
-              "notes": "",
-              "checked": false,
-              "checklist": "Ingredients - For Serving"
-            },
-            {
-              "original": "Avocados",
-              "quantity": null,
-              "name": "Avocados",
-              "notes": "",
-              "checked": false,
-              "checklist": "Ingredients - For Serving"
-            }
-          ],
-          "is_multi_variant": false,
-          "combined_components": [
-            "Ingredients - Fajitas Seasoning",
-            "Ingredients - Fajita Ingredients",
-            "Ingredients - For Serving"
-          ]
-        },
-        {
-          "card_id": "6b04b741af624a7e6c1fa30e",
-          "name": "🍚 Rice (Simple)",
-          "ingredients": [
-            {
-              "original": "5 cups rice (white/jasmine/basmati)",
-              "quantity": "5 cups",
-              "name": "rice",
+              "original": "1 yellow onion",
+              "quantity": "1",
+              "name": "yellow onion",
               "notes": "",
               "checked": false,
               "checklist": "Ingredients"
             },
             {
-              "original": "10 cups water",
-              "quantity": "10 cups",
-              "name": "water",
+              "original": "6 stalks green onion",
+              "quantity": "6 stalks",
+              "name": "green onion",
+              "notes": "",
+              "checked": false,
+              "checklist": "Ingredients"
+            },
+            {
+              "original": "4 garlic cloves",
+              "quantity": "4",
+              "name": "garlic cloves",
+              "notes": "",
+              "checked": false,
+              "checklist": "Ingredients"
+            },
+            {
+              "original": "1 Tbs ginger, peeled and grated",
+              "quantity": "1",
+              "name": "Tbs ginger",
+              "notes": "peeled and grated",
+              "checked": false,
+              "checklist": "Ingredients"
+            },
+            {
+              "original": "1 lb ground beef",
+              "quantity": "1 lb",
+              "name": "ground beef",
+              "notes": "",
+              "checked": false,
+              "checklist": "Ingredients"
+            },
+            {
+              "original": "1 small green cabbage, shredded",
+              "quantity": "1",
+              "name": "small green cabbage",
+              "notes": "shredded",
+              "checked": false,
+              "checklist": "Ingredients"
+            },
+            {
+              "original": "4 carrots (grated)",
+              "quantity": "4",
+              "name": "carrots",
+              "notes": "",
+              "checked": false,
+              "checklist": "Ingredients"
+            },
+            {
+              "original": "Glass noodles, organic sweet potato (Costco)",
+              "quantity": null,
+              "name": "Glass noodles",
+              "notes": "organic sweet potato (Costco)",
+              "checked": false,
+              "checklist": "Ingredients"
+            },
+            {
+              "original": "1/2 small purple cabbage, shredded",
+              "quantity": "1/2",
+              "name": "small purple cabbage",
+              "notes": "shredded",
+              "checked": false,
+              "checklist": "Ingredients"
+            },
+            {
+              "original": "2 packs Kevin's teriyaki sauce (Costco)",
+              "quantity": "2",
+              "name": "packs Kevin's teriyaki sauce",
               "notes": "",
               "checked": false,
               "checklist": "Ingredients"
             }
           ],
           "is_multi_variant": false
+        },
+        {
+          "card_id": "69268ee4daa745fa17efe602",
+          "name": "Scallion Pancakes",
+          "ingredients": [
+            {
+              "original": "4 Tbs light soy sauce",
+              "quantity": "4",
+              "name": "Tbs light soy sauce",
+              "notes": "",
+              "checked": false,
+              "checklist": "Ingredients - Pancake Dipping Sauce"
+            },
+            {
+              "original": "2 Tbs Chinese vinegar",
+              "quantity": "2",
+              "name": "Tbs Chinese vinegar",
+              "notes": "",
+              "checked": false,
+              "checklist": "Ingredients - Pancake Dipping Sauce"
+            },
+            {
+              "original": "4 cloves garlic, pressed",
+              "quantity": "4 cloves",
+              "name": "garlic",
+              "notes": "pressed",
+              "checked": false,
+              "checklist": "Ingredients - Pancake Dipping Sauce"
+            },
+            {
+              "original": "1 tsp sesame oil",
+              "quantity": "1 tsp",
+              "name": "sesame oil",
+              "notes": "",
+              "checked": false,
+              "checklist": "Ingredients - Pancake Dipping Sauce"
+            },
+            {
+              "original": "1 Tbs sugar (taste first, can add up to 1.5 more)",
+              "quantity": "1",
+              "name": "Tbs sugar (taste first",
+              "notes": "can add up to 1.5 more)",
+              "checked": false,
+              "checklist": "Ingredients - Pancake Dipping Sauce"
+            },
+            {
+              "original": "1 Tbs water",
+              "quantity": "1",
+              "name": "Tbs water",
+              "notes": "",
+              "checked": false,
+              "checklist": "Ingredients - Pancake Dipping Sauce"
+            },
+            {
+              "original": "1 green onion, green part only",
+              "quantity": "1",
+              "name": "green onion",
+              "notes": "green part only",
+              "checked": false,
+              "checklist": "Ingredients - Pancake Dipping Sauce"
+            },
+            {
+              "original": "2 packages scallion pancakes (10 ct each)",
+              "quantity": "2",
+              "name": "packages scallion pancakes",
+              "notes": "",
+              "checked": false,
+              "checklist": "Ingredients"
+            }
+          ],
+          "is_multi_variant": false,
+          "combined_components": [
+            "Ingredients - Pancake Dipping Sauce",
+            "Ingredients"
+          ]
         }
       ],
       "dish_count": 2
