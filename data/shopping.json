@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T16:28:56.741560",
+  "generated_at": "2026-12-08T16:59:06.102030",
   "week_days_included": [
     "Friday",
     "Monday",
@@ -12,14 +12,69 @@
     "raw_ingredient_count": 106,
     "unique_after_dedup": 55,
     "skipped_staples": 38,
-    "routing_matched": 48,
-    "routing_unmatched": 7,
+    "routing_matched": 54,
+    "routing_unmatched": 1,
     "multi_store": 4,
     "unresolved_variants": 0,
     "user_extras": 0
   },
   "by_store": {
     "Whole Foods": [
+      {
+        "canonical_name": "All purpose rub",
+        "norm": "all purpose rub",
+        "occurrences": [
+          {
+            "day": "Monday",
+            "dish": "Vegetable Beef Soup",
+            "qty_str": "1",
+            "qty_parsed": [
+              1.0,
+              ""
+            ]
+          }
+        ],
+        "stores": [
+          "Whole Foods"
+        ],
+        "category": "Pantry",
+        "type": "unknown",
+        "matched_routing": true,
+        "is_countable": false,
+        "user_routed": false,
+        "use_count": 1,
+        "days": [
+          "Monday"
+        ],
+        "dishes": [
+          "Vegetable Beef Soup"
+        ],
+        "dishes_with_days": [
+          "Vegetable Beef Soup (Mon)"
+        ],
+        "trip": "Mon",
+        "icon": "❓",
+        "per_trip": {
+          "Mon": {
+            "uses": 1,
+            "days": [
+              "Monday"
+            ],
+            "dishes": [
+              "Vegetable Beef Soup"
+            ],
+            "qty_display": "1"
+          },
+          "Wed": {
+            "uses": 0,
+            "days": [],
+            "dishes": [],
+            "qty_display": ""
+          }
+        },
+        "total_qty_display": "1",
+        "math_mode": "single"
+      },
       {
         "canonical_name": "Avocado",
         "norm": "avocado",
@@ -1020,6 +1075,61 @@
         "math_mode": "none"
       },
       {
+        "canonical_name": "Loaf sturdy bread",
+        "norm": "loaf sturdy bread",
+        "occurrences": [
+          {
+            "day": "Monday",
+            "dish": "Loaf - Garlic bread",
+            "qty_str": "1",
+            "qty_parsed": [
+              1.0,
+              ""
+            ]
+          }
+        ],
+        "stores": [
+          "Whole Foods"
+        ],
+        "category": "Bakery",
+        "type": "fresh",
+        "matched_routing": true,
+        "is_countable": false,
+        "user_routed": false,
+        "use_count": 1,
+        "days": [
+          "Monday"
+        ],
+        "dishes": [
+          "Loaf - Garlic bread"
+        ],
+        "dishes_with_days": [
+          "Loaf - Garlic bread (Mon)"
+        ],
+        "trip": "Mon",
+        "icon": "🥬",
+        "per_trip": {
+          "Mon": {
+            "uses": 1,
+            "days": [
+              "Monday"
+            ],
+            "dishes": [
+              "Loaf - Garlic bread"
+            ],
+            "qty_display": "1"
+          },
+          "Wed": {
+            "uses": 0,
+            "days": [],
+            "dishes": [],
+            "qty_display": ""
+          }
+        },
+        "total_qty_display": "1",
+        "math_mode": "single"
+      },
+      {
         "canonical_name": "Parsley",
         "norm": "parsley",
         "occurrences": [
@@ -1234,6 +1344,61 @@
         ],
         "trip": "Mon",
         "icon": "🥬",
+        "per_trip": {
+          "Mon": {
+            "uses": 1,
+            "days": [
+              "Wednesday"
+            ],
+            "dishes": [
+              "Sweet potatoes"
+            ],
+            "qty_display": ""
+          },
+          "Wed": {
+            "uses": 0,
+            "days": [],
+            "dishes": [],
+            "qty_display": ""
+          }
+        },
+        "total_qty_display": "",
+        "math_mode": "none"
+      },
+      {
+        "canonical_name": "Ranchers rub",
+        "norm": "rancher rub",
+        "occurrences": [
+          {
+            "day": "Wednesday",
+            "dish": "Sweet potatoes",
+            "qty_str": null,
+            "qty_parsed": [
+              null,
+              null
+            ]
+          }
+        ],
+        "stores": [
+          "Whole Foods"
+        ],
+        "category": "Pantry",
+        "type": "unknown",
+        "matched_routing": true,
+        "is_countable": false,
+        "user_routed": false,
+        "use_count": 1,
+        "days": [
+          "Wednesday"
+        ],
+        "dishes": [
+          "Sweet potatoes"
+        ],
+        "dishes_with_days": [
+          "Sweet potatoes (Wed)"
+        ],
+        "trip": "Mon",
+        "icon": "❓",
         "per_trip": {
           "Mon": {
             "uses": 1,
@@ -1948,6 +2113,61 @@
         "math_mode": "multiplied"
       },
       {
+        "canonical_name": "Box bone broth",
+        "norm": "box bone broth",
+        "occurrences": [
+          {
+            "day": "Monday",
+            "dish": "Vegetable Beef Soup",
+            "qty_str": "1",
+            "qty_parsed": [
+              1.0,
+              ""
+            ]
+          }
+        ],
+        "stores": [
+          "Costco"
+        ],
+        "category": "Pantry-Staple",
+        "type": "shelf",
+        "matched_routing": true,
+        "is_countable": false,
+        "user_routed": false,
+        "use_count": 1,
+        "days": [
+          "Monday"
+        ],
+        "dishes": [
+          "Vegetable Beef Soup"
+        ],
+        "dishes_with_days": [
+          "Vegetable Beef Soup (Mon)"
+        ],
+        "trip": "Mon",
+        "icon": "🥫",
+        "per_trip": {
+          "Mon": {
+            "uses": 1,
+            "days": [
+              "Monday"
+            ],
+            "dishes": [
+              "Vegetable Beef Soup"
+            ],
+            "qty_display": "1"
+          },
+          "Wed": {
+            "uses": 0,
+            "days": [],
+            "dishes": [],
+            "qty_display": ""
+          }
+        },
+        "total_qty_display": "1",
+        "math_mode": "single"
+      },
+      {
         "canonical_name": "Chicken Breast",
         "norm": "chicken breast",
         "occurrences": [
@@ -2166,6 +2386,61 @@
         },
         "total_qty_display": "1.5 cups",
         "math_mode": "summed"
+      },
+      {
+        "canonical_name": "Regular sweet potatoes",
+        "norm": "regular potato",
+        "occurrences": [
+          {
+            "day": "Wednesday",
+            "dish": "Sweet potatoes",
+            "qty_str": null,
+            "qty_parsed": [
+              null,
+              null
+            ]
+          }
+        ],
+        "stores": [
+          "Costco"
+        ],
+        "category": "Produce-Vegetable",
+        "type": "fresh",
+        "matched_routing": true,
+        "is_countable": false,
+        "user_routed": false,
+        "use_count": 1,
+        "days": [
+          "Wednesday"
+        ],
+        "dishes": [
+          "Sweet potatoes"
+        ],
+        "dishes_with_days": [
+          "Sweet potatoes (Wed)"
+        ],
+        "trip": "Mon",
+        "icon": "🥬",
+        "per_trip": {
+          "Mon": {
+            "uses": 1,
+            "days": [
+              "Wednesday"
+            ],
+            "dishes": [
+              "Sweet potatoes"
+            ],
+            "qty_display": ""
+          },
+          "Wed": {
+            "uses": 0,
+            "days": [],
+            "dishes": [],
+            "qty_display": ""
+          }
+        },
+        "total_qty_display": "",
+        "math_mode": "none"
       },
       {
         "canonical_name": "Salmon fillets",
@@ -2445,6 +2720,61 @@
         },
         "total_qty_display": "1",
         "math_mode": "single"
+      },
+      {
+        "canonical_name": "Glass noodles",
+        "norm": "glass noodle",
+        "occurrences": [
+          {
+            "day": "Thursday",
+            "dish": "Egg Roll in a Bowl",
+            "qty_str": null,
+            "qty_parsed": [
+              null,
+              null
+            ]
+          }
+        ],
+        "stores": [
+          "888 Market / Pan Asia"
+        ],
+        "category": "Pantry",
+        "type": "unknown",
+        "matched_routing": true,
+        "is_countable": false,
+        "user_routed": false,
+        "use_count": 1,
+        "days": [
+          "Thursday"
+        ],
+        "dishes": [
+          "Egg Roll in a Bowl"
+        ],
+        "dishes_with_days": [
+          "Egg Roll in a Bowl (Thu)"
+        ],
+        "trip": "Wed",
+        "icon": "❓",
+        "per_trip": {
+          "Mon": {
+            "uses": 0,
+            "days": [],
+            "dishes": [],
+            "qty_display": ""
+          },
+          "Wed": {
+            "uses": 1,
+            "days": [
+              "Thursday"
+            ],
+            "dishes": [
+              "Egg Roll in a Bowl"
+            ],
+            "qty_display": ""
+          }
+        },
+        "total_qty_display": "",
+        "math_mode": "none"
       },
       {
         "canonical_name": "Scallion pancakes",
@@ -2857,59 +3187,6 @@
   ],
   "no_store_match": [
     {
-      "canonical_name": "All purpose rub",
-      "norm": "all purpose rub",
-      "occurrences": [
-        {
-          "day": "Monday",
-          "dish": "Vegetable Beef Soup",
-          "qty_str": "1",
-          "qty_parsed": [
-            1.0,
-            ""
-          ]
-        }
-      ],
-      "stores": [],
-      "category": "Unknown",
-      "type": "unknown",
-      "matched_routing": false,
-      "is_countable": false,
-      "user_routed": false,
-      "use_count": 1,
-      "days": [
-        "Monday"
-      ],
-      "dishes": [
-        "Vegetable Beef Soup"
-      ],
-      "dishes_with_days": [
-        "Vegetable Beef Soup (Mon)"
-      ],
-      "trip": "Mon",
-      "icon": "❓",
-      "per_trip": {
-        "Mon": {
-          "uses": 1,
-          "days": [
-            "Monday"
-          ],
-          "dishes": [
-            "Vegetable Beef Soup"
-          ],
-          "qty_display": "1"
-        },
-        "Wed": {
-          "uses": 0,
-          "days": [],
-          "dishes": [],
-          "qty_display": ""
-        }
-      },
-      "total_qty_display": "1",
-      "math_mode": "single"
-    },
-    {
       "canonical_name": "Barley1 can diced tomato",
       "norm": "barley1 tomato",
       "occurrences": [
@@ -2961,271 +3238,6 @@
       },
       "total_qty_display": "1",
       "math_mode": "multiplied"
-    },
-    {
-      "canonical_name": "Box bone broth",
-      "norm": "box bone broth",
-      "occurrences": [
-        {
-          "day": "Monday",
-          "dish": "Vegetable Beef Soup",
-          "qty_str": "1",
-          "qty_parsed": [
-            1.0,
-            ""
-          ]
-        }
-      ],
-      "stores": [],
-      "category": "Unknown",
-      "type": "unknown",
-      "matched_routing": false,
-      "is_countable": false,
-      "user_routed": false,
-      "use_count": 1,
-      "days": [
-        "Monday"
-      ],
-      "dishes": [
-        "Vegetable Beef Soup"
-      ],
-      "dishes_with_days": [
-        "Vegetable Beef Soup (Mon)"
-      ],
-      "trip": "Mon",
-      "icon": "❓",
-      "per_trip": {
-        "Mon": {
-          "uses": 1,
-          "days": [
-            "Monday"
-          ],
-          "dishes": [
-            "Vegetable Beef Soup"
-          ],
-          "qty_display": "1"
-        },
-        "Wed": {
-          "uses": 0,
-          "days": [],
-          "dishes": [],
-          "qty_display": ""
-        }
-      },
-      "total_qty_display": "1",
-      "math_mode": "single"
-    },
-    {
-      "canonical_name": "Glass noodles",
-      "norm": "glass noodle",
-      "occurrences": [
-        {
-          "day": "Thursday",
-          "dish": "Egg Roll in a Bowl",
-          "qty_str": null,
-          "qty_parsed": [
-            null,
-            null
-          ]
-        }
-      ],
-      "stores": [],
-      "category": "Unknown",
-      "type": "unknown",
-      "matched_routing": false,
-      "is_countable": false,
-      "user_routed": false,
-      "use_count": 1,
-      "days": [
-        "Thursday"
-      ],
-      "dishes": [
-        "Egg Roll in a Bowl"
-      ],
-      "dishes_with_days": [
-        "Egg Roll in a Bowl (Thu)"
-      ],
-      "trip": "Wed",
-      "icon": "❓",
-      "per_trip": {
-        "Mon": {
-          "uses": 0,
-          "days": [],
-          "dishes": [],
-          "qty_display": ""
-        },
-        "Wed": {
-          "uses": 1,
-          "days": [
-            "Thursday"
-          ],
-          "dishes": [
-            "Egg Roll in a Bowl"
-          ],
-          "qty_display": ""
-        }
-      },
-      "total_qty_display": "",
-      "math_mode": "none"
-    },
-    {
-      "canonical_name": "Loaf sturdy bread",
-      "norm": "loaf sturdy bread",
-      "occurrences": [
-        {
-          "day": "Monday",
-          "dish": "Loaf - Garlic bread",
-          "qty_str": "1",
-          "qty_parsed": [
-            1.0,
-            ""
-          ]
-        }
-      ],
-      "stores": [],
-      "category": "Unknown",
-      "type": "fresh",
-      "matched_routing": false,
-      "is_countable": false,
-      "user_routed": false,
-      "use_count": 1,
-      "days": [
-        "Monday"
-      ],
-      "dishes": [
-        "Loaf - Garlic bread"
-      ],
-      "dishes_with_days": [
-        "Loaf - Garlic bread (Mon)"
-      ],
-      "trip": "Mon",
-      "icon": "🥬",
-      "per_trip": {
-        "Mon": {
-          "uses": 1,
-          "days": [
-            "Monday"
-          ],
-          "dishes": [
-            "Loaf - Garlic bread"
-          ],
-          "qty_display": "1"
-        },
-        "Wed": {
-          "uses": 0,
-          "days": [],
-          "dishes": [],
-          "qty_display": ""
-        }
-      },
-      "total_qty_display": "1",
-      "math_mode": "single"
-    },
-    {
-      "canonical_name": "Ranchers rub",
-      "norm": "rancher rub",
-      "occurrences": [
-        {
-          "day": "Wednesday",
-          "dish": "Sweet potatoes",
-          "qty_str": null,
-          "qty_parsed": [
-            null,
-            null
-          ]
-        }
-      ],
-      "stores": [],
-      "category": "Unknown",
-      "type": "unknown",
-      "matched_routing": false,
-      "is_countable": false,
-      "user_routed": false,
-      "use_count": 1,
-      "days": [
-        "Wednesday"
-      ],
-      "dishes": [
-        "Sweet potatoes"
-      ],
-      "dishes_with_days": [
-        "Sweet potatoes (Wed)"
-      ],
-      "trip": "Mon",
-      "icon": "❓",
-      "per_trip": {
-        "Mon": {
-          "uses": 1,
-          "days": [
-            "Wednesday"
-          ],
-          "dishes": [
-            "Sweet potatoes"
-          ],
-          "qty_display": ""
-        },
-        "Wed": {
-          "uses": 0,
-          "days": [],
-          "dishes": [],
-          "qty_display": ""
-        }
-      },
-      "total_qty_display": "",
-      "math_mode": "none"
-    },
-    {
-      "canonical_name": "Regular sweet potatoes",
-      "norm": "regular potato",
-      "occurrences": [
-        {
-          "day": "Wednesday",
-          "dish": "Sweet potatoes",
-          "qty_str": null,
-          "qty_parsed": [
-            null,
-            null
-          ]
-        }
-      ],
-      "stores": [],
-      "category": "Unknown",
-      "type": "unknown",
-      "matched_routing": false,
-      "is_countable": false,
-      "user_routed": false,
-      "use_count": 1,
-      "days": [
-        "Wednesday"
-      ],
-      "dishes": [
-        "Sweet potatoes"
-      ],
-      "dishes_with_days": [
-        "Sweet potatoes (Wed)"
-      ],
-      "trip": "Mon",
-      "icon": "❓",
-      "per_trip": {
-        "Mon": {
-          "uses": 1,
-          "days": [
-            "Wednesday"
-          ],
-          "dishes": [
-            "Sweet potatoes"
-          ],
-          "qty_display": ""
-        },
-        "Wed": {
-          "uses": 0,
-          "days": [],
-          "dishes": [],
-          "qty_display": ""
-        }
-      },
-      "total_qty_display": "",
-      "math_mode": "none"
     }
   ],
   "skipped_staples": [
