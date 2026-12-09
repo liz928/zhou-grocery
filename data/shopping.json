@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T16:59:06.102030",
+  "generated_at": "2026-12-09T09:13:00.476203",
   "week_days_included": [
     "Friday",
     "Monday",
@@ -9,72 +9,17 @@
     "Weekend"
   ],
   "stats": {
-    "raw_ingredient_count": 106,
-    "unique_after_dedup": 55,
-    "skipped_staples": 38,
-    "routing_matched": 54,
-    "routing_unmatched": 1,
-    "multi_store": 4,
+    "raw_ingredient_count": 76,
+    "unique_after_dedup": 37,
+    "skipped_staples": 31,
+    "routing_matched": 37,
+    "routing_unmatched": 0,
+    "multi_store": 2,
     "unresolved_variants": 0,
     "user_extras": 0
   },
   "by_store": {
     "Whole Foods": [
-      {
-        "canonical_name": "All purpose rub",
-        "norm": "all purpose rub",
-        "occurrences": [
-          {
-            "day": "Monday",
-            "dish": "Vegetable Beef Soup",
-            "qty_str": "1",
-            "qty_parsed": [
-              1.0,
-              ""
-            ]
-          }
-        ],
-        "stores": [
-          "Whole Foods"
-        ],
-        "category": "Pantry",
-        "type": "unknown",
-        "matched_routing": true,
-        "is_countable": false,
-        "user_routed": false,
-        "use_count": 1,
-        "days": [
-          "Monday"
-        ],
-        "dishes": [
-          "Vegetable Beef Soup"
-        ],
-        "dishes_with_days": [
-          "Vegetable Beef Soup (Mon)"
-        ],
-        "trip": "Mon",
-        "icon": "❓",
-        "per_trip": {
-          "Mon": {
-            "uses": 1,
-            "days": [
-              "Monday"
-            ],
-            "dishes": [
-              "Vegetable Beef Soup"
-            ],
-            "qty_display": "1"
-          },
-          "Wed": {
-            "uses": 0,
-            "days": [],
-            "dishes": [],
-            "qty_display": ""
-          }
-        },
-        "total_qty_display": "1",
-        "math_mode": "single"
-      },
       {
         "canonical_name": "Avocado",
         "norm": "avocado",
@@ -296,18 +241,9 @@
         "math_mode": "multiplied"
       },
       {
-        "canonical_name": "Garlic cloves",
+        "canonical_name": "Garlic",
         "norm": "garlic",
         "occurrences": [
-          {
-            "day": "Monday",
-            "dish": "Loaf - Garlic bread",
-            "qty_str": "3-4",
-            "qty_parsed": [
-              3.5,
-              ""
-            ]
-          },
           {
             "day": "Wednesday",
             "dish": "Chicken Skewers - Grilled or Baked",
@@ -378,11 +314,10 @@
         "category": "Unknown",
         "type": "fresh",
         "matched_routing": true,
-        "is_countable": true,
+        "is_countable": false,
         "user_routed": true,
-        "use_count": 8,
+        "use_count": 7,
         "days": [
-          "Monday",
           "Wednesday",
           "Thursday",
           "Friday",
@@ -392,7 +327,6 @@
           "Chicken Skewers - Grilled or Baked",
           "Egg Roll in a Bowl",
           "Gai lan",
-          "Loaf - Garlic bread",
           "Mediterranean Bowl with Lemon-Herb Chicken",
           "Scallion Pancakes",
           "🐟 Sheet-Pan Salmon + Roasted Veggies"
@@ -401,7 +335,6 @@
           "Chicken Skewers - Grilled or Baked (Wed)",
           "Egg Roll in a Bowl (Thu)",
           "Gai lan (Wed)",
-          "Loaf - Garlic bread (Mon)",
           "Mediterranean Bowl with Lemon-Herb Chicken (Sat)",
           "Scallion Pancakes (Thu)",
           "🐟 Sheet-Pan Salmon + Roasted Veggies (Fri)"
@@ -410,17 +343,15 @@
         "icon": "🥬",
         "per_trip": {
           "Mon": {
-            "uses": 3,
+            "uses": 2,
             "days": [
-              "Monday",
               "Wednesday"
             ],
             "dishes": [
               "Chicken Skewers - Grilled or Baked",
-              "Gai lan",
-              "Loaf - Garlic bread"
+              "Gai lan"
             ],
-            "qty_display": "8.5 cloves"
+            "qty_display": "5 cloves"
           },
           "Wed": {
             "uses": 5,
@@ -438,173 +369,8 @@
             "qty_display": "4 + 4 cloves + 3 + 1"
           }
         },
-        "total_qty_display": "3-4 + 3 cloves + 2 cloves + 4 + 4 cloves + 3 + 1",
+        "total_qty_display": "3 cloves + 2 cloves + 4 + 4 cloves + 3 + 1",
         "math_mode": "mixed"
-      },
-      {
-        "canonical_name": "Garlic galore",
-        "norm": "garlic galore",
-        "occurrences": [
-          {
-            "day": "Monday",
-            "dish": "Vegetable Beef Soup",
-            "qty_str": "1",
-            "qty_parsed": [
-              1.0,
-              ""
-            ]
-          }
-        ],
-        "stores": [
-          "Whole Foods"
-        ],
-        "category": "Produce-Vegetable",
-        "type": "fresh",
-        "matched_routing": true,
-        "is_countable": false,
-        "user_routed": false,
-        "use_count": 1,
-        "days": [
-          "Monday"
-        ],
-        "dishes": [
-          "Vegetable Beef Soup"
-        ],
-        "dishes_with_days": [
-          "Vegetable Beef Soup (Mon)"
-        ],
-        "trip": "Mon",
-        "icon": "🥬",
-        "per_trip": {
-          "Mon": {
-            "uses": 1,
-            "days": [
-              "Monday"
-            ],
-            "dishes": [
-              "Vegetable Beef Soup"
-            ],
-            "qty_display": "1"
-          },
-          "Wed": {
-            "uses": 0,
-            "days": [],
-            "dishes": [],
-            "qty_display": ""
-          }
-        },
-        "total_qty_display": "1",
-        "math_mode": "single"
-      },
-      {
-        "canonical_name": "Gouda cheese slices",
-        "norm": "gouda cheese slice",
-        "occurrences": [
-          {
-            "day": "Tuesday",
-            "dish": "Smoked Burgers",
-            "qty_str": null,
-            "qty_parsed": [
-              null,
-              null
-            ]
-          }
-        ],
-        "stores": [
-          "Whole Foods"
-        ],
-        "category": "Dairy",
-        "type": "fresh",
-        "matched_routing": true,
-        "is_countable": false,
-        "user_routed": false,
-        "use_count": 1,
-        "days": [
-          "Tuesday"
-        ],
-        "dishes": [
-          "Smoked Burgers"
-        ],
-        "dishes_with_days": [
-          "Smoked Burgers (Tue)"
-        ],
-        "trip": "Mon",
-        "icon": "🥬",
-        "per_trip": {
-          "Mon": {
-            "uses": 1,
-            "days": [
-              "Tuesday"
-            ],
-            "dishes": [
-              "Smoked Burgers"
-            ],
-            "qty_display": ""
-          },
-          "Wed": {
-            "uses": 0,
-            "days": [],
-            "dishes": [],
-            "qty_display": ""
-          }
-        },
-        "total_qty_display": "",
-        "math_mode": "none"
-      },
-      {
-        "canonical_name": "Green beans",
-        "norm": "green bean",
-        "occurrences": [
-          {
-            "day": "Monday",
-            "dish": "Vegetable Beef Soup",
-            "qty_str": "1 lb",
-            "qty_parsed": [
-              1.0,
-              "lb"
-            ]
-          }
-        ],
-        "stores": [
-          "Whole Foods"
-        ],
-        "category": "Produce-Vegetable",
-        "type": "fresh",
-        "matched_routing": true,
-        "is_countable": false,
-        "user_routed": false,
-        "use_count": 1,
-        "days": [
-          "Monday"
-        ],
-        "dishes": [
-          "Vegetable Beef Soup"
-        ],
-        "dishes_with_days": [
-          "Vegetable Beef Soup (Mon)"
-        ],
-        "trip": "Mon",
-        "icon": "🥬",
-        "per_trip": {
-          "Mon": {
-            "uses": 1,
-            "days": [
-              "Monday"
-            ],
-            "dishes": [
-              "Vegetable Beef Soup"
-            ],
-            "qty_display": "1 lb"
-          },
-          "Wed": {
-            "uses": 0,
-            "days": [],
-            "dishes": [],
-            "qty_display": ""
-          }
-        },
-        "total_qty_display": "1 lb",
-        "math_mode": "summed"
       },
       {
         "canonical_name": "Green cabbage",
@@ -782,61 +548,6 @@
         },
         "total_qty_display": "1/2-3/4 cup",
         "math_mode": "single"
-      },
-      {
-        "canonical_name": "Ketchup",
-        "norm": "ketchup",
-        "occurrences": [
-          {
-            "day": "Tuesday",
-            "dish": "Smoked Burgers",
-            "qty_str": null,
-            "qty_parsed": [
-              null,
-              null
-            ]
-          }
-        ],
-        "stores": [
-          "Whole Foods"
-        ],
-        "category": "Pantry-Staple",
-        "type": "shelf",
-        "matched_routing": true,
-        "is_countable": false,
-        "user_routed": false,
-        "use_count": 1,
-        "days": [
-          "Tuesday"
-        ],
-        "dishes": [
-          "Smoked Burgers"
-        ],
-        "dishes_with_days": [
-          "Smoked Burgers (Tue)"
-        ],
-        "trip": "Mon",
-        "icon": "🥫",
-        "per_trip": {
-          "Mon": {
-            "uses": 1,
-            "days": [
-              "Tuesday"
-            ],
-            "dishes": [
-              "Smoked Burgers"
-            ],
-            "qty_display": ""
-          },
-          "Wed": {
-            "uses": 0,
-            "days": [],
-            "dishes": [],
-            "qty_display": ""
-          }
-        },
-        "total_qty_display": "",
-        "math_mode": "none"
       },
       {
         "canonical_name": "Lemon",
@@ -1020,128 +731,9 @@
         "math_mode": "multiplied"
       },
       {
-        "canonical_name": "Lettuce leaves",
-        "norm": "lettuce leaf",
-        "occurrences": [
-          {
-            "day": "Tuesday",
-            "dish": "Smoked Burgers",
-            "qty_str": null,
-            "qty_parsed": [
-              null,
-              null
-            ]
-          }
-        ],
-        "stores": [
-          "Whole Foods"
-        ],
-        "category": "Produce-Leafy",
-        "type": "fresh",
-        "matched_routing": true,
-        "is_countable": false,
-        "user_routed": false,
-        "use_count": 1,
-        "days": [
-          "Tuesday"
-        ],
-        "dishes": [
-          "Smoked Burgers"
-        ],
-        "dishes_with_days": [
-          "Smoked Burgers (Tue)"
-        ],
-        "trip": "Mon",
-        "icon": "🥬",
-        "per_trip": {
-          "Mon": {
-            "uses": 1,
-            "days": [
-              "Tuesday"
-            ],
-            "dishes": [
-              "Smoked Burgers"
-            ],
-            "qty_display": ""
-          },
-          "Wed": {
-            "uses": 0,
-            "days": [],
-            "dishes": [],
-            "qty_display": ""
-          }
-        },
-        "total_qty_display": "",
-        "math_mode": "none"
-      },
-      {
-        "canonical_name": "Loaf sturdy bread",
-        "norm": "loaf sturdy bread",
-        "occurrences": [
-          {
-            "day": "Monday",
-            "dish": "Loaf - Garlic bread",
-            "qty_str": "1",
-            "qty_parsed": [
-              1.0,
-              ""
-            ]
-          }
-        ],
-        "stores": [
-          "Whole Foods"
-        ],
-        "category": "Bakery",
-        "type": "fresh",
-        "matched_routing": true,
-        "is_countable": false,
-        "user_routed": false,
-        "use_count": 1,
-        "days": [
-          "Monday"
-        ],
-        "dishes": [
-          "Loaf - Garlic bread"
-        ],
-        "dishes_with_days": [
-          "Loaf - Garlic bread (Mon)"
-        ],
-        "trip": "Mon",
-        "icon": "🥬",
-        "per_trip": {
-          "Mon": {
-            "uses": 1,
-            "days": [
-              "Monday"
-            ],
-            "dishes": [
-              "Loaf - Garlic bread"
-            ],
-            "qty_display": "1"
-          },
-          "Wed": {
-            "uses": 0,
-            "days": [],
-            "dishes": [],
-            "qty_display": ""
-          }
-        },
-        "total_qty_display": "1",
-        "math_mode": "single"
-      },
-      {
         "canonical_name": "Parsley",
         "norm": "parsley",
         "occurrences": [
-          {
-            "day": "Monday",
-            "dish": "Loaf - Garlic bread",
-            "qty_str": "2",
-            "qty_parsed": [
-              2.0,
-              ""
-            ]
-          },
           {
             "day": "Weekend",
             "dish": "Mediterranean Bowl with Lemon-Herb Chicken",
@@ -1160,31 +752,24 @@
         "matched_routing": true,
         "is_countable": false,
         "user_routed": true,
-        "use_count": 2,
+        "use_count": 1,
         "days": [
-          "Monday",
           "Weekend"
         ],
         "dishes": [
-          "Loaf - Garlic bread",
           "Mediterranean Bowl with Lemon-Herb Chicken"
         ],
         "dishes_with_days": [
-          "Loaf - Garlic bread (Mon)",
           "Mediterranean Bowl with Lemon-Herb Chicken (Sat)"
         ],
-        "trip": "Mon/Wed",
+        "trip": "Wed",
         "icon": "🥬",
         "per_trip": {
           "Mon": {
-            "uses": 1,
-            "days": [
-              "Monday"
-            ],
-            "dishes": [
-              "Loaf - Garlic bread"
-            ],
-            "qty_display": "2"
+            "uses": 0,
+            "days": [],
+            "dishes": [],
+            "qty_display": ""
           },
           "Wed": {
             "uses": 1,
@@ -1197,63 +782,8 @@
             "qty_display": "0.25 cup"
           }
         },
-        "total_qty_display": "2.25 cup",
+        "total_qty_display": "0.25 cup",
         "math_mode": "summed"
-      },
-      {
-        "canonical_name": "Frozen peas",
-        "norm": "pea",
-        "occurrences": [
-          {
-            "day": "Monday",
-            "dish": "Vegetable Beef Soup",
-            "qty_str": "1/2 c",
-            "qty_parsed": [
-              0.5,
-              "c"
-            ]
-          }
-        ],
-        "stores": [
-          "Whole Foods"
-        ],
-        "category": "Frozen",
-        "type": "shelf",
-        "matched_routing": true,
-        "is_countable": false,
-        "user_routed": false,
-        "use_count": 1,
-        "days": [
-          "Monday"
-        ],
-        "dishes": [
-          "Vegetable Beef Soup"
-        ],
-        "dishes_with_days": [
-          "Vegetable Beef Soup (Mon)"
-        ],
-        "trip": "Mon",
-        "icon": "🥫",
-        "per_trip": {
-          "Mon": {
-            "uses": 1,
-            "days": [
-              "Monday"
-            ],
-            "dishes": [
-              "Vegetable Beef Soup"
-            ],
-            "qty_display": "1/2 c"
-          },
-          "Wed": {
-            "uses": 0,
-            "days": [],
-            "dishes": [],
-            "qty_display": ""
-          }
-        },
-        "total_qty_display": "1/2 c",
-        "math_mode": "single"
       },
       {
         "canonical_name": "Purple cabbage",
@@ -1531,61 +1061,6 @@
         "math_mode": "summed"
       },
       {
-        "canonical_name": "Russet potatoes",
-        "norm": "russet potato",
-        "occurrences": [
-          {
-            "day": "Monday",
-            "dish": "Vegetable Beef Soup",
-            "qty_str": "4",
-            "qty_parsed": [
-              4.0,
-              ""
-            ]
-          }
-        ],
-        "stores": [
-          "Whole Foods"
-        ],
-        "category": "Produce-Vegetable",
-        "type": "fresh",
-        "matched_routing": true,
-        "is_countable": false,
-        "user_routed": false,
-        "use_count": 1,
-        "days": [
-          "Monday"
-        ],
-        "dishes": [
-          "Vegetable Beef Soup"
-        ],
-        "dishes_with_days": [
-          "Vegetable Beef Soup (Mon)"
-        ],
-        "trip": "Mon",
-        "icon": "🥬",
-        "per_trip": {
-          "Mon": {
-            "uses": 1,
-            "days": [
-              "Monday"
-            ],
-            "dishes": [
-              "Vegetable Beef Soup"
-            ],
-            "qty_display": "4"
-          },
-          "Wed": {
-            "uses": 0,
-            "days": [],
-            "dishes": [],
-            "qty_display": ""
-          }
-        },
-        "total_qty_display": "4",
-        "math_mode": "single"
-      },
-      {
         "canonical_name": "Tahini",
         "norm": "tahini",
         "occurrences": [
@@ -1639,61 +1114,6 @@
         },
         "total_qty_display": "0.25 cup",
         "math_mode": "summed"
-      },
-      {
-        "canonical_name": "Tomato",
-        "norm": "tomato",
-        "occurrences": [
-          {
-            "day": "Tuesday",
-            "dish": "Smoked Burgers",
-            "qty_str": null,
-            "qty_parsed": [
-              null,
-              null
-            ]
-          }
-        ],
-        "stores": [
-          "Whole Foods"
-        ],
-        "category": "Pantry-Staple",
-        "type": "fresh",
-        "matched_routing": true,
-        "is_countable": true,
-        "user_routed": false,
-        "use_count": 1,
-        "days": [
-          "Tuesday"
-        ],
-        "dishes": [
-          "Smoked Burgers"
-        ],
-        "dishes_with_days": [
-          "Smoked Burgers (Tue)"
-        ],
-        "trip": "Mon",
-        "icon": "🥬",
-        "per_trip": {
-          "Mon": {
-            "uses": 1,
-            "days": [
-              "Tuesday"
-            ],
-            "dishes": [
-              "Smoked Burgers"
-            ],
-            "qty_display": "1"
-          },
-          "Wed": {
-            "uses": 0,
-            "days": [],
-            "dishes": [],
-            "qty_display": ""
-          }
-        },
-        "total_qty_display": "1",
-        "math_mode": "multiplied"
       },
       {
         "canonical_name": "White sweet potatoes",
@@ -1751,27 +1171,9 @@
         "math_mode": "none"
       },
       {
-        "canonical_name": "Onion",
+        "canonical_name": "Yellow onion",
         "norm": "yellow onion",
         "occurrences": [
-          {
-            "day": "Monday",
-            "dish": "Vegetable Beef Soup",
-            "qty_str": null,
-            "qty_parsed": [
-              null,
-              null
-            ]
-          },
-          {
-            "day": "Tuesday",
-            "dish": "Smoked Burgers",
-            "qty_str": null,
-            "qty_parsed": [
-              null,
-              null
-            ]
-          },
           {
             "day": "Thursday",
             "dish": "Egg Roll in a Bowl",
@@ -1790,36 +1192,24 @@
         "matched_routing": true,
         "is_countable": true,
         "user_routed": true,
-        "use_count": 3,
+        "use_count": 1,
         "days": [
-          "Monday",
-          "Tuesday",
           "Thursday"
         ],
         "dishes": [
-          "Egg Roll in a Bowl",
-          "Smoked Burgers",
-          "Vegetable Beef Soup"
+          "Egg Roll in a Bowl"
         ],
         "dishes_with_days": [
-          "Egg Roll in a Bowl (Thu)",
-          "Smoked Burgers (Tue)",
-          "Vegetable Beef Soup (Mon)"
+          "Egg Roll in a Bowl (Thu)"
         ],
-        "trip": "Mon/Wed",
+        "trip": "Wed",
         "icon": "🥬",
         "per_trip": {
           "Mon": {
-            "uses": 2,
-            "days": [
-              "Monday",
-              "Tuesday"
-            ],
-            "dishes": [
-              "Smoked Burgers",
-              "Vegetable Beef Soup"
-            ],
-            "qty_display": "2"
+            "uses": 0,
+            "days": [],
+            "dishes": [],
+            "qty_display": ""
           },
           "Wed": {
             "uses": 1,
@@ -1832,7 +1222,7 @@
             "qty_display": "1"
           }
         },
-        "total_qty_display": "3",
+        "total_qty_display": "1",
         "math_mode": "multiplied"
       }
     ],
@@ -1948,116 +1338,6 @@
         "math_mode": "summed"
       },
       {
-        "canonical_name": "Beef patties",
-        "norm": "beef patty",
-        "occurrences": [
-          {
-            "day": "Tuesday",
-            "dish": "Smoked Burgers",
-            "qty_str": "8",
-            "qty_parsed": [
-              8.0,
-              ""
-            ]
-          }
-        ],
-        "stores": [
-          "Costco"
-        ],
-        "category": "Meat",
-        "type": "meat",
-        "matched_routing": true,
-        "is_countable": false,
-        "user_routed": false,
-        "use_count": 1,
-        "days": [
-          "Tuesday"
-        ],
-        "dishes": [
-          "Smoked Burgers"
-        ],
-        "dishes_with_days": [
-          "Smoked Burgers (Tue)"
-        ],
-        "trip": "Mon",
-        "icon": "🥩",
-        "per_trip": {
-          "Mon": {
-            "uses": 1,
-            "days": [
-              "Tuesday"
-            ],
-            "dishes": [
-              "Smoked Burgers"
-            ],
-            "qty_display": "8"
-          },
-          "Wed": {
-            "uses": 0,
-            "days": [],
-            "dishes": [],
-            "qty_display": ""
-          }
-        },
-        "total_qty_display": "8",
-        "math_mode": "single"
-      },
-      {
-        "canonical_name": "Beef stock",
-        "norm": "beef stock",
-        "occurrences": [
-          {
-            "day": "Monday",
-            "dish": "Vegetable Beef Soup",
-            "qty_str": "32 oz",
-            "qty_parsed": [
-              32.0,
-              "oz"
-            ]
-          }
-        ],
-        "stores": [
-          "Costco"
-        ],
-        "category": "Pantry-Staple",
-        "type": "shelf",
-        "matched_routing": true,
-        "is_countable": false,
-        "user_routed": false,
-        "use_count": 1,
-        "days": [
-          "Monday"
-        ],
-        "dishes": [
-          "Vegetable Beef Soup"
-        ],
-        "dishes_with_days": [
-          "Vegetable Beef Soup (Mon)"
-        ],
-        "trip": "Mon",
-        "icon": "🥫",
-        "per_trip": {
-          "Mon": {
-            "uses": 1,
-            "days": [
-              "Monday"
-            ],
-            "dishes": [
-              "Vegetable Beef Soup"
-            ],
-            "qty_display": "32 oz"
-          },
-          "Wed": {
-            "uses": 0,
-            "days": [],
-            "dishes": [],
-            "qty_display": ""
-          }
-        },
-        "total_qty_display": "32 oz",
-        "math_mode": "summed"
-      },
-      {
         "canonical_name": "Boneless skinless chicken breasts",
         "norm": "boneless skinless chicken breast",
         "occurrences": [
@@ -2111,61 +1391,6 @@
         },
         "total_qty_display": "3",
         "math_mode": "multiplied"
-      },
-      {
-        "canonical_name": "Box bone broth",
-        "norm": "box bone broth",
-        "occurrences": [
-          {
-            "day": "Monday",
-            "dish": "Vegetable Beef Soup",
-            "qty_str": "1",
-            "qty_parsed": [
-              1.0,
-              ""
-            ]
-          }
-        ],
-        "stores": [
-          "Costco"
-        ],
-        "category": "Pantry-Staple",
-        "type": "shelf",
-        "matched_routing": true,
-        "is_countable": false,
-        "user_routed": false,
-        "use_count": 1,
-        "days": [
-          "Monday"
-        ],
-        "dishes": [
-          "Vegetable Beef Soup"
-        ],
-        "dishes_with_days": [
-          "Vegetable Beef Soup (Mon)"
-        ],
-        "trip": "Mon",
-        "icon": "🥫",
-        "per_trip": {
-          "Mon": {
-            "uses": 1,
-            "days": [
-              "Monday"
-            ],
-            "dishes": [
-              "Vegetable Beef Soup"
-            ],
-            "qty_display": "1"
-          },
-          "Wed": {
-            "uses": 0,
-            "days": [],
-            "dishes": [],
-            "qty_display": ""
-          }
-        },
-        "total_qty_display": "1",
-        "math_mode": "single"
       },
       {
         "canonical_name": "Chicken Breast",
@@ -2496,118 +1721,6 @@
         },
         "total_qty_display": "",
         "math_mode": "none"
-      },
-      {
-        "canonical_name": "Sirloin",
-        "norm": "sirloin",
-        "occurrences": [
-          {
-            "day": "Monday",
-            "dish": "Vegetable Beef Soup",
-            "qty_str": "2 lb",
-            "qty_parsed": [
-              2.0,
-              "lb"
-            ]
-          }
-        ],
-        "stores": [
-          "Costco"
-        ],
-        "category": "Unknown",
-        "type": "unknown",
-        "matched_routing": true,
-        "is_countable": false,
-        "user_routed": true,
-        "use_count": 1,
-        "days": [
-          "Monday"
-        ],
-        "dishes": [
-          "Vegetable Beef Soup"
-        ],
-        "dishes_with_days": [
-          "Vegetable Beef Soup (Mon)"
-        ],
-        "trip": "Mon",
-        "icon": "❓",
-        "per_trip": {
-          "Mon": {
-            "uses": 1,
-            "days": [
-              "Monday"
-            ],
-            "dishes": [
-              "Vegetable Beef Soup"
-            ],
-            "qty_display": "2 lb"
-          },
-          "Wed": {
-            "uses": 0,
-            "days": [],
-            "dishes": [],
-            "qty_display": ""
-          }
-        },
-        "total_qty_display": "2 lb",
-        "math_mode": "summed"
-      }
-    ],
-    "Sam’s Club": [
-      {
-        "canonical_name": "Burger buns",
-        "norm": "burger bun",
-        "occurrences": [
-          {
-            "day": "Tuesday",
-            "dish": "Smoked Burgers",
-            "qty_str": "8",
-            "qty_parsed": [
-              8.0,
-              ""
-            ]
-          }
-        ],
-        "stores": [
-          "Sam’s Club"
-        ],
-        "category": "Unknown",
-        "type": "unknown",
-        "matched_routing": true,
-        "is_countable": false,
-        "user_routed": true,
-        "use_count": 1,
-        "days": [
-          "Tuesday"
-        ],
-        "dishes": [
-          "Smoked Burgers"
-        ],
-        "dishes_with_days": [
-          "Smoked Burgers (Tue)"
-        ],
-        "trip": "Mon",
-        "icon": "❓",
-        "per_trip": {
-          "Mon": {
-            "uses": 1,
-            "days": [
-              "Tuesday"
-            ],
-            "dishes": [
-              "Smoked Burgers"
-            ],
-            "qty_display": "8"
-          },
-          "Wed": {
-            "uses": 0,
-            "days": [],
-            "dishes": [],
-            "qty_display": ""
-          }
-        },
-        "total_qty_display": "8",
-        "math_mode": "single"
       }
     ],
     "888 Market / Pan Asia": [
@@ -3005,15 +2118,6 @@
       "norm": "carrot",
       "occurrences": [
         {
-          "day": "Monday",
-          "dish": "Vegetable Beef Soup",
-          "qty_str": "4",
-          "qty_parsed": [
-            4.0,
-            ""
-          ]
-        },
-        {
           "day": "Thursday",
           "dish": "Egg Roll in a Bowl",
           "qty_str": "4",
@@ -3032,31 +2136,24 @@
       "matched_routing": true,
       "is_countable": false,
       "user_routed": false,
-      "use_count": 2,
+      "use_count": 1,
       "days": [
-        "Monday",
         "Thursday"
       ],
       "dishes": [
-        "Egg Roll in a Bowl",
-        "Vegetable Beef Soup"
+        "Egg Roll in a Bowl"
       ],
       "dishes_with_days": [
-        "Egg Roll in a Bowl (Thu)",
-        "Vegetable Beef Soup (Mon)"
+        "Egg Roll in a Bowl (Thu)"
       ],
-      "trip": "Mon/Wed",
+      "trip": "Wed",
       "icon": "🥬",
       "per_trip": {
         "Mon": {
-          "uses": 1,
-          "days": [
-            "Monday"
-          ],
-          "dishes": [
-            "Vegetable Beef Soup"
-          ],
-          "qty_display": "4"
+          "uses": 0,
+          "days": [],
+          "dishes": [],
+          "qty_display": ""
         },
         "Wed": {
           "uses": 1,
@@ -3069,227 +2166,12 @@
           "qty_display": "4"
         }
       },
-      "total_qty_display": "8",
-      "math_mode": "summed"
-    },
-    {
-      "canonical_name": "Frozen corn",
-      "norm": "corn",
-      "occurrences": [
-        {
-          "day": "Monday",
-          "dish": "Vegetable Beef Soup",
-          "qty_str": "1/2 c",
-          "qty_parsed": [
-            0.5,
-            "c"
-          ]
-        }
-      ],
-      "stores": [
-        "Sam’s Club",
-        "Whole Foods"
-      ],
-      "category": "Produce-Vegetable",
-      "type": "fresh",
-      "matched_routing": true,
-      "is_countable": true,
-      "user_routed": false,
-      "use_count": 1,
-      "days": [
-        "Monday"
-      ],
-      "dishes": [
-        "Vegetable Beef Soup"
-      ],
-      "dishes_with_days": [
-        "Vegetable Beef Soup (Mon)"
-      ],
-      "trip": "Mon",
-      "icon": "🥬",
-      "per_trip": {
-        "Mon": {
-          "uses": 1,
-          "days": [
-            "Monday"
-          ],
-          "dishes": [
-            "Vegetable Beef Soup"
-          ],
-          "qty_display": "1"
-        },
-        "Wed": {
-          "uses": 0,
-          "days": [],
-          "dishes": [],
-          "qty_display": ""
-        }
-      },
-      "total_qty_display": "1",
-      "math_mode": "multiplied"
-    },
-    {
-      "canonical_name": "Pickles",
-      "norm": "pickle",
-      "occurrences": [
-        {
-          "day": "Tuesday",
-          "dish": "Smoked Burgers",
-          "qty_str": null,
-          "qty_parsed": [
-            null,
-            null
-          ]
-        }
-      ],
-      "stores": [
-        "Costco",
-        "Whole Foods"
-      ],
-      "category": "Dairy",
-      "type": "fresh",
-      "matched_routing": true,
-      "is_countable": false,
-      "user_routed": false,
-      "use_count": 1,
-      "days": [
-        "Tuesday"
-      ],
-      "dishes": [
-        "Smoked Burgers"
-      ],
-      "dishes_with_days": [
-        "Smoked Burgers (Tue)"
-      ],
-      "trip": "Mon",
-      "icon": "🥬",
-      "per_trip": {
-        "Mon": {
-          "uses": 1,
-          "days": [
-            "Tuesday"
-          ],
-          "dishes": [
-            "Smoked Burgers"
-          ],
-          "qty_display": ""
-        },
-        "Wed": {
-          "uses": 0,
-          "days": [],
-          "dishes": [],
-          "qty_display": ""
-        }
-      },
-      "total_qty_display": "",
-      "math_mode": "none"
+      "total_qty_display": "4",
+      "math_mode": "single"
     }
   ],
-  "no_store_match": [
-    {
-      "canonical_name": "Barley1 can diced tomato",
-      "norm": "barley1 tomato",
-      "occurrences": [
-        {
-          "day": "Monday",
-          "dish": "Vegetable Beef Soup",
-          "qty_str": "1/2 C",
-          "qty_parsed": [
-            0.5,
-            "c"
-          ]
-        }
-      ],
-      "stores": [],
-      "category": "Unknown",
-      "type": "fresh",
-      "matched_routing": false,
-      "is_countable": true,
-      "user_routed": false,
-      "use_count": 1,
-      "days": [
-        "Monday"
-      ],
-      "dishes": [
-        "Vegetable Beef Soup"
-      ],
-      "dishes_with_days": [
-        "Vegetable Beef Soup (Mon)"
-      ],
-      "trip": "Mon",
-      "icon": "🥬",
-      "per_trip": {
-        "Mon": {
-          "uses": 1,
-          "days": [
-            "Monday"
-          ],
-          "dishes": [
-            "Vegetable Beef Soup"
-          ],
-          "qty_display": "1"
-        },
-        "Wed": {
-          "uses": 0,
-          "days": [],
-          "dishes": [],
-          "qty_display": ""
-        }
-      },
-      "total_qty_display": "1",
-      "math_mode": "multiplied"
-    }
-  ],
+  "no_store_match": [],
   "skipped_staples": [
-    {
-      "day": "Monday",
-      "dish": "Vegetable Beef Soup",
-      "name": "bay leaves",
-      "quantity": "2",
-      "original": "2 bay leaves"
-    },
-    {
-      "day": "Monday",
-      "dish": "Vegetable Beef Soup",
-      "name": "salt",
-      "quantity": "1 tsp",
-      "original": "1 tsp salt"
-    },
-    {
-      "day": "Monday",
-      "dish": "Vegetable Beef Soup",
-      "name": "Italian seasoning",
-      "quantity": "2 tsp",
-      "original": "2 tsp Italian seasoning (WT)"
-    },
-    {
-      "day": "Monday",
-      "dish": "Loaf - Garlic bread",
-      "name": "Tbs unsalted butter",
-      "quantity": "6",
-      "original": "6 Tbs unsalted butter, softened"
-    },
-    {
-      "day": "Monday",
-      "dish": "Loaf - Garlic bread",
-      "name": "Tbs olive oil",
-      "quantity": "2",
-      "original": "2 Tbs olive oil"
-    },
-    {
-      "day": "Monday",
-      "dish": "Loaf - Garlic bread",
-      "name": "salt",
-      "quantity": "1/4 tsp",
-      "original": "1/4 tsp salt"
-    },
-    {
-      "day": "Monday",
-      "dish": "Loaf - Garlic bread",
-      "name": "Optional topping: nutritional yeast",
-      "quantity": null,
-      "original": "Optional topping: nutritional yeast or dairy-free Parmesan (skip regular Parmesan for the family)"
-    },
     {
       "day": "Wednesday",
       "dish": "Chicken Skewers - Grilled or Baked",
