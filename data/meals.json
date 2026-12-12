@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T09:13:00.476203",
+  "generated_at": "2026-12-12T05:00:05.074821",
   "source": "Trello 2 Week Meal Plan",
   "days": {
     "Wednesday": {
@@ -175,7 +175,7 @@
               "quantity": "2 cloves",
               "name": "garlic",
               "notes": "minced",
-              "checked": true,
+              "checked": false,
               "checklist": "Ingredients"
             },
             {
@@ -183,7 +183,7 @@
               "quantity": "1",
               "name": "Tbs oyster sauce",
               "notes": "",
-              "checked": true,
+              "checked": false,
               "checklist": "Ingredients"
             },
             {
@@ -191,7 +191,7 @@
               "quantity": "2 tsp",
               "name": "soy sauce",
               "notes": "",
-              "checked": true,
+              "checked": false,
               "checklist": "Ingredients"
             },
             {
@@ -199,7 +199,7 @@
               "quantity": "1 tsp",
               "name": "dark soy sauce (for color",
               "notes": "optional)",
-              "checked": true,
+              "checked": false,
               "checklist": "Ingredients"
             },
             {
@@ -207,7 +207,7 @@
               "quantity": "1/2 tsp",
               "name": "sugar",
               "notes": "",
-              "checked": true,
+              "checked": false,
               "checklist": "Ingredients"
             },
             {
@@ -215,7 +215,7 @@
               "quantity": "1/4 tsp",
               "name": "white pepper",
               "notes": "",
-              "checked": true,
+              "checked": false,
               "checklist": "Ingredients"
             },
             {
