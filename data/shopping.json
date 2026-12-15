@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T00:28:41.640820",
+  "generated_at": "2026-12-15T16:22:36.024502",
   "week_days_included": [
     "Friday",
     "Monday",
@@ -9,443 +9,91 @@
     "Weekend"
   ],
   "stats": {
-    "raw_ingredient_count": 76,
-    "unique_after_dedup": 37,
-    "skipped_staples": 31,
-    "routing_matched": 37,
-    "routing_unmatched": 0,
-    "multi_store": 2,
+    "raw_ingredient_count": 187,
+    "unique_after_dedup": 82,
+    "skipped_staples": 68,
+    "routing_matched": 65,
+    "routing_unmatched": 17,
+    "multi_store": 5,
     "unresolved_variants": 0,
     "user_extras": 0
   },
   "by_store": {
     "Whole Foods": [
       {
+        "canonical_name": "▢ 2 eggs",
+        "norm": "2 egg",
+        "occurrences": [
+          {
+            "day": "Tuesday",
+            "dish": "Andes Mint Cookies",
+            "qty_str": null,
+            "qty_parsed": [
+              null,
+              null
+            ]
+          }
+        ],
+        "stores": [
+          "Whole Foods"
+        ],
+        "category": "Dairy",
+        "type": "fresh",
+        "matched_routing": true,
+        "is_countable": true,
+        "user_routed": false,
+        "use_count": 1,
+        "days": [
+          "Tuesday"
+        ],
+        "dishes": [
+          "Andes Mint Cookies"
+        ],
+        "dishes_with_days": [
+          "Andes Mint Cookies (Tue)"
+        ],
+        "trip": "Mon",
+        "icon": "🥬",
+        "per_trip": {
+          "Mon": {
+            "uses": 1,
+            "days": [
+              "Tuesday"
+            ],
+            "dishes": [
+              "Andes Mint Cookies"
+            ],
+            "qty_display": "1"
+          },
+          "Wed": {
+            "uses": 0,
+            "days": [],
+            "dishes": [],
+            "qty_display": ""
+          }
+        },
+        "total_qty_display": "1",
+        "math_mode": "multiplied"
+      },
+      {
         "canonical_name": "Avocado",
         "norm": "avocado",
         "occurrences": [
           {
-            "day": "Weekend",
-            "dish": "Mediterranean Bowl with Lemon-Herb Chicken",
-            "qty_str": "1",
-            "qty_parsed": [
-              1.0,
-              ""
-            ]
-          }
-        ],
-        "stores": [
-          "Whole Foods"
-        ],
-        "category": "Unknown",
-        "type": "fresh",
-        "matched_routing": true,
-        "is_countable": true,
-        "user_routed": true,
-        "use_count": 1,
-        "days": [
-          "Weekend"
-        ],
-        "dishes": [
-          "Mediterranean Bowl with Lemon-Herb Chicken"
-        ],
-        "dishes_with_days": [
-          "Mediterranean Bowl with Lemon-Herb Chicken (Sat)"
-        ],
-        "trip": "Wed",
-        "icon": "🥬",
-        "per_trip": {
-          "Mon": {
-            "uses": 0,
-            "days": [],
-            "dishes": [],
-            "qty_display": ""
-          },
-          "Wed": {
-            "uses": 1,
-            "days": [
-              "Weekend"
-            ],
-            "dishes": [
-              "Mediterranean Bowl with Lemon-Herb Chicken"
-            ],
-            "qty_display": "1"
-          }
-        },
-        "total_qty_display": "1",
-        "math_mode": "multiplied"
-      },
-      {
-        "canonical_name": "Cherry tomatoes",
-        "norm": "cherry tomato",
-        "occurrences": [
-          {
-            "day": "Weekend",
-            "dish": "Mediterranean Bowl with Lemon-Herb Chicken",
-            "qty_str": "1.5 cups",
-            "qty_parsed": [
-              1.5,
-              "cups"
-            ]
-          }
-        ],
-        "stores": [
-          "Whole Foods"
-        ],
-        "category": "Produce-Fruit",
-        "type": "fresh",
-        "matched_routing": true,
-        "is_countable": true,
-        "user_routed": false,
-        "use_count": 1,
-        "days": [
-          "Weekend"
-        ],
-        "dishes": [
-          "Mediterranean Bowl with Lemon-Herb Chicken"
-        ],
-        "dishes_with_days": [
-          "Mediterranean Bowl with Lemon-Herb Chicken (Sat)"
-        ],
-        "trip": "Wed",
-        "icon": "🥬",
-        "per_trip": {
-          "Mon": {
-            "uses": 0,
-            "days": [],
-            "dishes": [],
-            "qty_display": ""
-          },
-          "Wed": {
-            "uses": 1,
-            "days": [
-              "Weekend"
-            ],
-            "dishes": [
-              "Mediterranean Bowl with Lemon-Herb Chicken"
-            ],
-            "qty_display": "1.5 cups"
-          }
-        },
-        "total_qty_display": "1.5 cups",
-        "math_mode": "summed"
-      },
-      {
-        "canonical_name": "Cups mixed greens for a lighter base",
-        "norm": "cup mixed green for a lighter base",
-        "occurrences": [
-          {
-            "day": "Weekend",
-            "dish": "Mediterranean Bowl with Lemon-Herb Chicken",
-            "qty_str": null,
-            "qty_parsed": [
-              null,
-              null
-            ]
-          }
-        ],
-        "stores": [
-          "Whole Foods"
-        ],
-        "category": "Produce",
-        "type": "unknown",
-        "matched_routing": true,
-        "is_countable": false,
-        "user_routed": false,
-        "use_count": 1,
-        "days": [
-          "Weekend"
-        ],
-        "dishes": [
-          "Mediterranean Bowl with Lemon-Herb Chicken"
-        ],
-        "dishes_with_days": [
-          "Mediterranean Bowl with Lemon-Herb Chicken (Sat)"
-        ],
-        "trip": "Wed",
-        "icon": "❓",
-        "per_trip": {
-          "Mon": {
-            "uses": 0,
-            "days": [],
-            "dishes": [],
-            "qty_display": ""
-          },
-          "Wed": {
-            "uses": 1,
-            "days": [
-              "Weekend"
-            ],
-            "dishes": [
-              "Mediterranean Bowl with Lemon-Herb Chicken"
-            ],
-            "qty_display": ""
-          }
-        },
-        "total_qty_display": "",
-        "math_mode": "none"
-      },
-      {
-        "canonical_name": "English cucumber",
-        "norm": "english cucumber",
-        "occurrences": [
-          {
-            "day": "Weekend",
-            "dish": "Mediterranean Bowl with Lemon-Herb Chicken",
-            "qty_str": "1",
-            "qty_parsed": [
-              1.0,
-              ""
-            ]
-          }
-        ],
-        "stores": [
-          "Whole Foods"
-        ],
-        "category": "Produce-Vegetable",
-        "type": "fresh",
-        "matched_routing": true,
-        "is_countable": true,
-        "user_routed": false,
-        "use_count": 1,
-        "days": [
-          "Weekend"
-        ],
-        "dishes": [
-          "Mediterranean Bowl with Lemon-Herb Chicken"
-        ],
-        "dishes_with_days": [
-          "Mediterranean Bowl with Lemon-Herb Chicken (Sat)"
-        ],
-        "trip": "Wed",
-        "icon": "🥬",
-        "per_trip": {
-          "Mon": {
-            "uses": 0,
-            "days": [],
-            "dishes": [],
-            "qty_display": ""
-          },
-          "Wed": {
-            "uses": 1,
-            "days": [
-              "Weekend"
-            ],
-            "dishes": [
-              "Mediterranean Bowl with Lemon-Herb Chicken"
-            ],
-            "qty_display": "1"
-          }
-        },
-        "total_qty_display": "1",
-        "math_mode": "multiplied"
-      },
-      {
-        "canonical_name": "Garlic",
-        "norm": "garlic",
-        "occurrences": [
-          {
-            "day": "Wednesday",
-            "dish": "Chicken Skewers - Grilled or Baked",
-            "qty_str": "3 cloves",
-            "qty_parsed": [
-              3.0,
-              "cloves"
-            ]
-          },
-          {
-            "day": "Wednesday",
-            "dish": "Gai lan",
-            "qty_str": "2 cloves",
+            "day": "Tuesday",
+            "dish": "Tacos",
+            "qty_str": "2",
             "qty_parsed": [
               2.0,
-              "cloves"
-            ]
-          },
-          {
-            "day": "Thursday",
-            "dish": "Egg Roll in a Bowl",
-            "qty_str": "4",
-            "qty_parsed": [
-              4.0,
               ""
             ]
           },
           {
-            "day": "Thursday",
-            "dish": "Scallion Pancakes",
-            "qty_str": "4 cloves",
+            "day": "Tuesday",
+            "dish": "Guacamole **Make in AM**",
+            "qty_str": "8",
             "qty_parsed": [
-              4.0,
-              "cloves"
-            ]
-          },
-          {
-            "day": "Friday",
-            "dish": "🐟 Sheet-Pan Salmon + Roasted Veggies",
-            "qty_str": null,
-            "qty_parsed": [
-              null,
-              null
-            ]
-          },
-          {
-            "day": "Weekend",
-            "dish": "Mediterranean Bowl with Lemon-Herb Chicken",
-            "qty_str": "3",
-            "qty_parsed": [
-              3.0,
-              ""
-            ]
-          },
-          {
-            "day": "Weekend",
-            "dish": "Mediterranean Bowl with Lemon-Herb Chicken",
-            "qty_str": "1",
-            "qty_parsed": [
-              1.0,
-              ""
-            ]
-          }
-        ],
-        "stores": [
-          "Whole Foods"
-        ],
-        "category": "Unknown",
-        "type": "fresh",
-        "matched_routing": true,
-        "is_countable": false,
-        "user_routed": true,
-        "use_count": 7,
-        "days": [
-          "Wednesday",
-          "Thursday",
-          "Friday",
-          "Weekend"
-        ],
-        "dishes": [
-          "Chicken Skewers - Grilled or Baked",
-          "Egg Roll in a Bowl",
-          "Gai lan",
-          "Mediterranean Bowl with Lemon-Herb Chicken",
-          "Scallion Pancakes",
-          "🐟 Sheet-Pan Salmon + Roasted Veggies"
-        ],
-        "dishes_with_days": [
-          "Chicken Skewers - Grilled or Baked (Wed)",
-          "Egg Roll in a Bowl (Thu)",
-          "Gai lan (Wed)",
-          "Mediterranean Bowl with Lemon-Herb Chicken (Sat)",
-          "Scallion Pancakes (Thu)",
-          "🐟 Sheet-Pan Salmon + Roasted Veggies (Fri)"
-        ],
-        "trip": "Mon/Wed",
-        "icon": "🥬",
-        "per_trip": {
-          "Mon": {
-            "uses": 2,
-            "days": [
-              "Wednesday"
-            ],
-            "dishes": [
-              "Chicken Skewers - Grilled or Baked",
-              "Gai lan"
-            ],
-            "qty_display": "5 cloves"
-          },
-          "Wed": {
-            "uses": 5,
-            "days": [
-              "Thursday",
-              "Friday",
-              "Weekend"
-            ],
-            "dishes": [
-              "Egg Roll in a Bowl",
-              "Mediterranean Bowl with Lemon-Herb Chicken",
-              "Scallion Pancakes",
-              "🐟 Sheet-Pan Salmon + Roasted Veggies"
-            ],
-            "qty_display": "4 + 4 cloves + 3 + 1"
-          }
-        },
-        "total_qty_display": "3 cloves + 2 cloves + 4 + 4 cloves + 3 + 1",
-        "math_mode": "mixed"
-      },
-      {
-        "canonical_name": "Green cabbage",
-        "norm": "green cabbage",
-        "occurrences": [
-          {
-            "day": "Thursday",
-            "dish": "Egg Roll in a Bowl",
-            "qty_str": "1",
-            "qty_parsed": [
-              1.0,
-              ""
-            ]
-          }
-        ],
-        "stores": [
-          "Whole Foods"
-        ],
-        "category": "Produce-Leafy",
-        "type": "fresh",
-        "matched_routing": true,
-        "is_countable": false,
-        "user_routed": false,
-        "use_count": 1,
-        "days": [
-          "Thursday"
-        ],
-        "dishes": [
-          "Egg Roll in a Bowl"
-        ],
-        "dishes_with_days": [
-          "Egg Roll in a Bowl (Thu)"
-        ],
-        "trip": "Wed",
-        "icon": "🥬",
-        "per_trip": {
-          "Mon": {
-            "uses": 0,
-            "days": [],
-            "dishes": [],
-            "qty_display": ""
-          },
-          "Wed": {
-            "uses": 1,
-            "days": [
-              "Thursday"
-            ],
-            "dishes": [
-              "Egg Roll in a Bowl"
-            ],
-            "qty_display": "1"
-          }
-        },
-        "total_qty_display": "1",
-        "math_mode": "single"
-      },
-      {
-        "canonical_name": "Green onion",
-        "norm": "green onion",
-        "occurrences": [
-          {
-            "day": "Thursday",
-            "dish": "Egg Roll in a Bowl",
-            "qty_str": "6 stalks",
-            "qty_parsed": [
-              6.0,
-              "stalks"
-            ]
-          },
-          {
-            "day": "Thursday",
-            "dish": "Scallion Pancakes",
-            "qty_str": "1",
-            "qty_parsed": [
-              1.0,
+              8.0,
               ""
             ]
           }
@@ -460,18 +108,129 @@
         "user_routed": true,
         "use_count": 2,
         "days": [
+          "Tuesday"
+        ],
+        "dishes": [
+          "Guacamole **Make in AM**",
+          "Tacos"
+        ],
+        "dishes_with_days": [
+          "Guacamole **Make in AM** (Tue)",
+          "Tacos (Tue)"
+        ],
+        "trip": "Mon",
+        "icon": "🥬",
+        "per_trip": {
+          "Mon": {
+            "uses": 2,
+            "days": [
+              "Tuesday"
+            ],
+            "dishes": [
+              "Guacamole **Make in AM**",
+              "Tacos"
+            ],
+            "qty_display": "10"
+          },
+          "Wed": {
+            "uses": 0,
+            "days": [],
+            "dishes": [],
+            "qty_display": ""
+          }
+        },
+        "total_qty_display": "10",
+        "math_mode": "multiplied"
+      },
+      {
+        "canonical_name": "Boston lettuce cups",
+        "norm": "boston lettuce cup",
+        "occurrences": [
+          {
+            "day": "Wednesday",
+            "dish": "Chicken lettuce Cups & Cucumber",
+            "qty_str": null,
+            "qty_parsed": [
+              null,
+              null
+            ]
+          }
+        ],
+        "stores": [
+          "Whole Foods"
+        ],
+        "category": "Unknown",
+        "type": "fresh",
+        "matched_routing": true,
+        "is_countable": false,
+        "user_routed": true,
+        "use_count": 1,
+        "days": [
+          "Wednesday"
+        ],
+        "dishes": [
+          "Chicken lettuce Cups & Cucumber"
+        ],
+        "dishes_with_days": [
+          "Chicken lettuce Cups & Cucumber (Wed)"
+        ],
+        "trip": "Mon",
+        "icon": "🥬",
+        "per_trip": {
+          "Mon": {
+            "uses": 1,
+            "days": [
+              "Wednesday"
+            ],
+            "dishes": [
+              "Chicken lettuce Cups & Cucumber"
+            ],
+            "qty_display": ""
+          },
+          "Wed": {
+            "uses": 0,
+            "days": [],
+            "dishes": [],
+            "qty_display": ""
+          }
+        },
+        "total_qty_display": "",
+        "math_mode": "none"
+      },
+      {
+        "canonical_name": "Box mixed greens (boxed salad greens)",
+        "norm": "box mixed green",
+        "occurrences": [
+          {
+            "day": "Thursday",
+            "dish": "Apple Salad",
+            "qty_str": "1",
+            "qty_parsed": [
+              1.0,
+              ""
+            ]
+          }
+        ],
+        "stores": [
+          "Whole Foods"
+        ],
+        "category": "Produce",
+        "type": "unknown",
+        "matched_routing": true,
+        "is_countable": false,
+        "user_routed": false,
+        "use_count": 1,
+        "days": [
           "Thursday"
         ],
         "dishes": [
-          "Egg Roll in a Bowl",
-          "Scallion Pancakes"
+          "Apple Salad"
         ],
         "dishes_with_days": [
-          "Egg Roll in a Bowl (Thu)",
-          "Scallion Pancakes (Thu)"
+          "Apple Salad (Thu)"
         ],
         "trip": "Wed",
-        "icon": "🥬",
+        "icon": "❓",
         "per_trip": {
           "Mon": {
             "uses": 0,
@@ -480,38 +239,37 @@
             "qty_display": ""
           },
           "Wed": {
-            "uses": 2,
+            "uses": 1,
             "days": [
               "Thursday"
             ],
             "dishes": [
-              "Egg Roll in a Bowl",
-              "Scallion Pancakes"
+              "Apple Salad"
             ],
-            "qty_display": "7"
+            "qty_display": "1"
           }
         },
-        "total_qty_display": "7",
-        "math_mode": "multiplied"
+        "total_qty_display": "1",
+        "math_mode": "single"
       },
       {
-        "canonical_name": "Hummus",
-        "norm": "hummus",
+        "canonical_name": "Broccolini",
+        "norm": "broccolini",
         "occurrences": [
           {
             "day": "Weekend",
-            "dish": "Mediterranean Bowl with Lemon-Herb Chicken",
-            "qty_str": "1/2-3/4 cup",
+            "dish": "Garlic Turmeric Rice",
+            "qty_str": "80 g",
             "qty_parsed": [
-              0.5,
-              ""
+              80.0,
+              "g"
             ]
           }
         ],
         "stores": [
           "Whole Foods"
         ],
-        "category": "Dairy",
+        "category": "Produce-Vegetable",
         "type": "fresh",
         "matched_routing": true,
         "is_countable": false,
@@ -521,10 +279,10 @@
           "Weekend"
         ],
         "dishes": [
-          "Mediterranean Bowl with Lemon-Herb Chicken"
+          "Garlic Turmeric Rice"
         ],
         "dishes_with_days": [
-          "Mediterranean Bowl with Lemon-Herb Chicken (Sat)"
+          "Garlic Turmeric Rice (Sat)"
         ],
         "trip": "Wed",
         "icon": "🥬",
@@ -541,25 +299,135 @@
               "Weekend"
             ],
             "dishes": [
-              "Mediterranean Bowl with Lemon-Herb Chicken"
+              "Garlic Turmeric Rice"
             ],
-            "qty_display": "1/2-3/4 cup"
+            "qty_display": "80 g"
           }
         },
-        "total_qty_display": "1/2-3/4 cup",
-        "math_mode": "single"
+        "total_qty_display": "80 g",
+        "math_mode": "summed"
       },
       {
-        "canonical_name": "Lemon",
-        "norm": "lemon",
+        "canonical_name": "Cauliflower florets",
+        "norm": "cauliflower floret",
         "occurrences": [
           {
-            "day": "Friday",
-            "dish": "🐟 Sheet-Pan Salmon + Roasted Veggies",
+            "day": "Weekend",
+            "dish": "Chicken Tikka Marsala",
+            "qty_str": "2 cups",
+            "qty_parsed": [
+              2.0,
+              "cups"
+            ]
+          }
+        ],
+        "stores": [
+          "Whole Foods"
+        ],
+        "category": "Produce-Vegetable",
+        "type": "fresh",
+        "matched_routing": true,
+        "is_countable": false,
+        "user_routed": false,
+        "use_count": 1,
+        "days": [
+          "Weekend"
+        ],
+        "dishes": [
+          "Chicken Tikka Marsala"
+        ],
+        "dishes_with_days": [
+          "Chicken Tikka Marsala (Sat)"
+        ],
+        "trip": "Wed",
+        "icon": "🥬",
+        "per_trip": {
+          "Mon": {
+            "uses": 0,
+            "days": [],
+            "dishes": [],
+            "qty_display": ""
+          },
+          "Wed": {
+            "uses": 1,
+            "days": [
+              "Weekend"
+            ],
+            "dishes": [
+              "Chicken Tikka Marsala"
+            ],
+            "qty_display": "2 cups"
+          }
+        },
+        "total_qty_display": "2 cups",
+        "math_mode": "summed"
+      },
+      {
+        "canonical_name": "Cheese",
+        "norm": "cheese",
+        "occurrences": [
+          {
+            "day": "Tuesday",
+            "dish": "Tacos",
             "qty_str": null,
             "qty_parsed": [
               null,
               null
+            ]
+          }
+        ],
+        "stores": [
+          "Whole Foods"
+        ],
+        "category": "Dairy",
+        "type": "fresh",
+        "matched_routing": true,
+        "is_countable": false,
+        "user_routed": false,
+        "use_count": 1,
+        "days": [
+          "Tuesday"
+        ],
+        "dishes": [
+          "Tacos"
+        ],
+        "dishes_with_days": [
+          "Tacos (Tue)"
+        ],
+        "trip": "Mon",
+        "icon": "🥬",
+        "per_trip": {
+          "Mon": {
+            "uses": 1,
+            "days": [
+              "Tuesday"
+            ],
+            "dishes": [
+              "Tacos"
+            ],
+            "qty_display": ""
+          },
+          "Wed": {
+            "uses": 0,
+            "days": [],
+            "dishes": [],
+            "qty_display": ""
+          }
+        },
+        "total_qty_display": "",
+        "math_mode": "none"
+      },
+      {
+        "canonical_name": "Cherry tomatoes",
+        "norm": "cherry tomato",
+        "occurrences": [
+          {
+            "day": "Friday",
+            "dish": "🥗 Simple Greens Salad",
+            "qty_str": "1 cup",
+            "qty_parsed": [
+              1.0,
+              "cup"
             ]
           }
         ],
@@ -576,10 +444,10 @@
           "Friday"
         ],
         "dishes": [
-          "🐟 Sheet-Pan Salmon + Roasted Veggies"
+          "🥗 Simple Greens Salad"
         ],
         "dishes_with_days": [
-          "🐟 Sheet-Pan Salmon + Roasted Veggies (Fri)"
+          "🥗 Simple Greens Salad (Fri)"
         ],
         "trip": "Wed",
         "icon": "🥬",
@@ -596,147 +464,48 @@
               "Friday"
             ],
             "dishes": [
-              "🐟 Sheet-Pan Salmon + Roasted Veggies"
+              "🥗 Simple Greens Salad"
             ],
-            "qty_display": "1"
+            "qty_display": "1 cup"
           }
         },
-        "total_qty_display": "1",
-        "math_mode": "multiplied"
+        "total_qty_display": "1 cup",
+        "math_mode": "summed"
       },
       {
-        "canonical_name": "Lemon juice",
-        "norm": "lemon juice",
+        "canonical_name": "Cilantro",
+        "norm": "cilantro",
         "occurrences": [
+          {
+            "day": "Tuesday",
+            "dish": "Pico",
+            "qty_str": null,
+            "qty_parsed": [
+              null,
+              null
+            ]
+          },
+          {
+            "day": "Tuesday",
+            "dish": "Guacamole **Make in AM**",
+            "qty_str": null,
+            "qty_parsed": [
+              null,
+              null
+            ]
+          },
           {
             "day": "Wednesday",
-            "dish": "Chicken Skewers - Grilled or Baked",
-            "qty_str": "2",
+            "dish": "Chicken lettuce Cups & Cucumber",
+            "qty_str": "1",
             "qty_parsed": [
-              2.0,
+              1.0,
               ""
             ]
           },
           {
             "day": "Weekend",
-            "dish": "Mediterranean Bowl with Lemon-Herb Chicken",
-            "qty_str": "3",
-            "qty_parsed": [
-              3.0,
-              ""
-            ]
-          }
-        ],
-        "stores": [
-          "Whole Foods"
-        ],
-        "category": "Unknown",
-        "type": "fresh",
-        "matched_routing": true,
-        "is_countable": true,
-        "user_routed": true,
-        "use_count": 2,
-        "days": [
-          "Wednesday",
-          "Weekend"
-        ],
-        "dishes": [
-          "Chicken Skewers - Grilled or Baked",
-          "Mediterranean Bowl with Lemon-Herb Chicken"
-        ],
-        "dishes_with_days": [
-          "Chicken Skewers - Grilled or Baked (Wed)",
-          "Mediterranean Bowl with Lemon-Herb Chicken (Sat)"
-        ],
-        "trip": "Mon/Wed",
-        "icon": "🥬",
-        "per_trip": {
-          "Mon": {
-            "uses": 1,
-            "days": [
-              "Wednesday"
-            ],
-            "dishes": [
-              "Chicken Skewers - Grilled or Baked"
-            ],
-            "qty_display": "2"
-          },
-          "Wed": {
-            "uses": 1,
-            "days": [
-              "Weekend"
-            ],
-            "dishes": [
-              "Mediterranean Bowl with Lemon-Herb Chicken"
-            ],
-            "qty_display": "3"
-          }
-        },
-        "total_qty_display": "5",
-        "math_mode": "multiplied"
-      },
-      {
-        "canonical_name": "Lemon juice + zest of 1 lemon",
-        "norm": "lemon juice zest of 1 lemon",
-        "occurrences": [
-          {
-            "day": "Weekend",
-            "dish": "Mediterranean Bowl with Lemon-Herb Chicken",
-            "qty_str": "3",
-            "qty_parsed": [
-              3.0,
-              ""
-            ]
-          }
-        ],
-        "stores": [
-          "Whole Foods"
-        ],
-        "category": "Produce-Fruit",
-        "type": "fresh",
-        "matched_routing": true,
-        "is_countable": true,
-        "user_routed": false,
-        "use_count": 1,
-        "days": [
-          "Weekend"
-        ],
-        "dishes": [
-          "Mediterranean Bowl with Lemon-Herb Chicken"
-        ],
-        "dishes_with_days": [
-          "Mediterranean Bowl with Lemon-Herb Chicken (Sat)"
-        ],
-        "trip": "Wed",
-        "icon": "🥬",
-        "per_trip": {
-          "Mon": {
-            "uses": 0,
-            "days": [],
-            "dishes": [],
-            "qty_display": ""
-          },
-          "Wed": {
-            "uses": 1,
-            "days": [
-              "Weekend"
-            ],
-            "dishes": [
-              "Mediterranean Bowl with Lemon-Herb Chicken"
-            ],
-            "qty_display": "3"
-          }
-        },
-        "total_qty_display": "3",
-        "math_mode": "multiplied"
-      },
-      {
-        "canonical_name": "Parsley",
-        "norm": "parsley",
-        "occurrences": [
-          {
-            "day": "Weekend",
-            "dish": "Mediterranean Bowl with Lemon-Herb Chicken",
+            "dish": "Chicken Tikka Marsala",
             "qty_str": "1/4 cup",
             "qty_parsed": [
               0.25,
@@ -752,15 +521,85 @@
         "matched_routing": true,
         "is_countable": false,
         "user_routed": true,
+        "use_count": 4,
+        "days": [
+          "Tuesday",
+          "Wednesday",
+          "Weekend"
+        ],
+        "dishes": [
+          "Chicken Tikka Marsala",
+          "Chicken lettuce Cups & Cucumber",
+          "Guacamole **Make in AM**",
+          "Pico"
+        ],
+        "dishes_with_days": [
+          "Chicken Tikka Marsala (Sat)",
+          "Chicken lettuce Cups & Cucumber (Wed)",
+          "Guacamole **Make in AM** (Tue)",
+          "Pico (Tue)"
+        ],
+        "trip": "Mon/Wed",
+        "icon": "🥬",
+        "per_trip": {
+          "Mon": {
+            "uses": 3,
+            "days": [
+              "Tuesday",
+              "Wednesday"
+            ],
+            "dishes": [
+              "Chicken lettuce Cups & Cucumber",
+              "Guacamole **Make in AM**",
+              "Pico"
+            ],
+            "qty_display": "1"
+          },
+          "Wed": {
+            "uses": 1,
+            "days": [
+              "Weekend"
+            ],
+            "dishes": [
+              "Chicken Tikka Marsala"
+            ],
+            "qty_display": "0.25 cup"
+          }
+        },
+        "total_qty_display": "1 + 1/4 cup",
+        "math_mode": "mixed"
+      },
+      {
+        "canonical_name": "Coconut milk",
+        "norm": "coconut milk",
+        "occurrences": [
+          {
+            "day": "Weekend",
+            "dish": "Chicken Tikka Marsala",
+            "qty_str": "1 can",
+            "qty_parsed": [
+              1.0,
+              "can"
+            ]
+          }
+        ],
+        "stores": [
+          "Whole Foods"
+        ],
+        "category": "Pantry-Staple",
+        "type": "fresh",
+        "matched_routing": true,
+        "is_countable": false,
+        "user_routed": false,
         "use_count": 1,
         "days": [
           "Weekend"
         ],
         "dishes": [
-          "Mediterranean Bowl with Lemon-Herb Chicken"
+          "Chicken Tikka Marsala"
         ],
         "dishes_with_days": [
-          "Mediterranean Bowl with Lemon-Herb Chicken (Sat)"
+          "Chicken Tikka Marsala (Sat)"
         ],
         "trip": "Wed",
         "icon": "🥬",
@@ -777,24 +616,88 @@
               "Weekend"
             ],
             "dishes": [
-              "Mediterranean Bowl with Lemon-Herb Chicken"
+              "Chicken Tikka Marsala"
             ],
-            "qty_display": "0.25 cup"
+            "qty_display": "1 can"
           }
         },
-        "total_qty_display": "0.25 cup",
+        "total_qty_display": "1 can",
         "math_mode": "summed"
       },
       {
-        "canonical_name": "Purple cabbage",
-        "norm": "purple cabbage",
+        "canonical_name": "Coconut yogurt",
+        "norm": "coconut yogurt",
         "occurrences": [
           {
-            "day": "Thursday",
-            "dish": "Egg Roll in a Bowl",
-            "qty_str": "1/2",
+            "day": "Weekend",
+            "dish": "Chicken Tikka Marsala",
+            "qty_str": "1 cup",
             "qty_parsed": [
-              0.5,
+              1.0,
+              "cup"
+            ]
+          }
+        ],
+        "stores": [
+          "Whole Foods"
+        ],
+        "category": "Dairy",
+        "type": "fresh",
+        "matched_routing": true,
+        "is_countable": false,
+        "user_routed": false,
+        "use_count": 1,
+        "days": [
+          "Weekend"
+        ],
+        "dishes": [
+          "Chicken Tikka Marsala"
+        ],
+        "dishes_with_days": [
+          "Chicken Tikka Marsala (Sat)"
+        ],
+        "trip": "Wed",
+        "icon": "🥬",
+        "per_trip": {
+          "Mon": {
+            "uses": 0,
+            "days": [],
+            "dishes": [],
+            "qty_display": ""
+          },
+          "Wed": {
+            "uses": 1,
+            "days": [
+              "Weekend"
+            ],
+            "dishes": [
+              "Chicken Tikka Marsala"
+            ],
+            "qty_display": "1 cup"
+          }
+        },
+        "total_qty_display": "1 cup",
+        "math_mode": "summed"
+      },
+      {
+        "canonical_name": "Mini cucumbers",
+        "norm": "cucumber",
+        "occurrences": [
+          {
+            "day": "Wednesday",
+            "dish": "Chicken lettuce Cups & Cucumber",
+            "qty_str": "1 lb",
+            "qty_parsed": [
+              1.0,
+              "lb"
+            ]
+          },
+          {
+            "day": "Friday",
+            "dish": "🥗 Simple Greens Salad",
+            "qty_str": "1",
+            "qty_parsed": [
+              1.0,
               ""
             ]
           }
@@ -802,20 +705,594 @@
         "stores": [
           "Whole Foods"
         ],
-        "category": "Produce-Leafy",
+        "category": "Unknown",
+        "type": "fresh",
+        "matched_routing": true,
+        "is_countable": true,
+        "user_routed": true,
+        "use_count": 2,
+        "days": [
+          "Wednesday",
+          "Friday"
+        ],
+        "dishes": [
+          "Chicken lettuce Cups & Cucumber",
+          "🥗 Simple Greens Salad"
+        ],
+        "dishes_with_days": [
+          "Chicken lettuce Cups & Cucumber (Wed)",
+          "🥗 Simple Greens Salad (Fri)"
+        ],
+        "trip": "Mon/Wed",
+        "icon": "🥬",
+        "per_trip": {
+          "Mon": {
+            "uses": 1,
+            "days": [
+              "Wednesday"
+            ],
+            "dishes": [
+              "Chicken lettuce Cups & Cucumber"
+            ],
+            "qty_display": "1 lb"
+          },
+          "Wed": {
+            "uses": 1,
+            "days": [
+              "Friday"
+            ],
+            "dishes": [
+              "🥗 Simple Greens Salad"
+            ],
+            "qty_display": "1"
+          }
+        },
+        "total_qty_display": "2 lb",
+        "math_mode": "summed"
+      },
+      {
+        "canonical_name": "Dijon mustard",
+        "norm": "dijon mustard",
+        "occurrences": [
+          {
+            "day": "Thursday",
+            "dish": "Apple Salad",
+            "qty_str": "1 tsp",
+            "qty_parsed": [
+              1.0,
+              "tsp"
+            ]
+          },
+          {
+            "day": "Friday",
+            "dish": "🥗 Simple Greens Salad",
+            "qty_str": "1 tsp",
+            "qty_parsed": [
+              1.0,
+              "tsp"
+            ]
+          }
+        ],
+        "stores": [
+          "Whole Foods"
+        ],
+        "category": "Pantry-Staple",
+        "type": "shelf",
+        "matched_routing": true,
+        "is_countable": false,
+        "user_routed": false,
+        "use_count": 2,
+        "days": [
+          "Thursday",
+          "Friday"
+        ],
+        "dishes": [
+          "Apple Salad",
+          "🥗 Simple Greens Salad"
+        ],
+        "dishes_with_days": [
+          "Apple Salad (Thu)",
+          "🥗 Simple Greens Salad (Fri)"
+        ],
+        "trip": "Mon",
+        "icon": "🥫",
+        "per_trip": {
+          "Mon": {
+            "uses": 2,
+            "days": [
+              "Thursday",
+              "Friday"
+            ],
+            "dishes": [
+              "Apple Salad",
+              "🥗 Simple Greens Salad"
+            ],
+            "qty_display": "2 tsp"
+          },
+          "Wed": {
+            "uses": 0,
+            "days": [],
+            "dishes": [],
+            "qty_display": ""
+          }
+        },
+        "total_qty_display": "2 tsp",
+        "math_mode": "summed"
+      },
+      {
+        "canonical_name": "Dried dill",
+        "norm": "dill",
+        "occurrences": [
+          {
+            "day": "Wednesday",
+            "dish": "Chicken lettuce Cups & Cucumber",
+            "qty_str": "1 tsp",
+            "qty_parsed": [
+              1.0,
+              "tsp"
+            ]
+          }
+        ],
+        "stores": [
+          "Whole Foods"
+        ],
+        "category": "Produce-Herb",
         "type": "fresh",
         "matched_routing": true,
         "is_countable": false,
         "user_routed": false,
         "use_count": 1,
         "days": [
+          "Wednesday"
+        ],
+        "dishes": [
+          "Chicken lettuce Cups & Cucumber"
+        ],
+        "dishes_with_days": [
+          "Chicken lettuce Cups & Cucumber (Wed)"
+        ],
+        "trip": "Mon",
+        "icon": "🥬",
+        "per_trip": {
+          "Mon": {
+            "uses": 1,
+            "days": [
+              "Wednesday"
+            ],
+            "dishes": [
+              "Chicken lettuce Cups & Cucumber"
+            ],
+            "qty_display": "1 tsp"
+          },
+          "Wed": {
+            "uses": 0,
+            "days": [],
+            "dishes": [],
+            "qty_display": ""
+          }
+        },
+        "total_qty_display": "1 tsp",
+        "math_mode": "summed"
+      },
+      {
+        "canonical_name": "Garam masala",
+        "norm": "garam masala",
+        "occurrences": [
+          {
+            "day": "Weekend",
+            "dish": "Chicken Tikka Marsala",
+            "qty_str": "1/2 tsp",
+            "qty_parsed": [
+              0.5,
+              "tsp"
+            ]
+          },
+          {
+            "day": "Weekend",
+            "dish": "Chicken Tikka Marsala",
+            "qty_str": "1 tsp",
+            "qty_parsed": [
+              1.0,
+              "tsp"
+            ]
+          }
+        ],
+        "stores": [
+          "Whole Foods"
+        ],
+        "category": "Pantry-Staple",
+        "type": "shelf",
+        "matched_routing": true,
+        "is_countable": false,
+        "user_routed": false,
+        "use_count": 2,
+        "days": [
+          "Weekend"
+        ],
+        "dishes": [
+          "Chicken Tikka Marsala"
+        ],
+        "dishes_with_days": [
+          "Chicken Tikka Marsala (Sat)"
+        ],
+        "trip": "Mon",
+        "icon": "🥫",
+        "per_trip": {
+          "Mon": {
+            "uses": 2,
+            "days": [
+              "Weekend"
+            ],
+            "dishes": [
+              "Chicken Tikka Marsala"
+            ],
+            "qty_display": "1.5 tsp"
+          },
+          "Wed": {
+            "uses": 0,
+            "days": [],
+            "dishes": [],
+            "qty_display": ""
+          }
+        },
+        "total_qty_display": "1.5 tsp",
+        "math_mode": "summed"
+      },
+      {
+        "canonical_name": "Garlic cloves",
+        "norm": "garlic",
+        "occurrences": [
+          {
+            "day": "Monday",
+            "dish": "Korean Beef Stew",
+            "qty_str": "4",
+            "qty_parsed": [
+              4.0,
+              ""
+            ]
+          },
+          {
+            "day": "Wednesday",
+            "dish": "Chicken lettuce Cups & Cucumber",
+            "qty_str": null,
+            "qty_parsed": [
+              null,
+              null
+            ]
+          },
+          {
+            "day": "Wednesday",
+            "dish": "Chicken lettuce Cups & Cucumber",
+            "qty_str": "3",
+            "qty_parsed": [
+              3.0,
+              ""
+            ]
+          },
+          {
+            "day": "Wednesday",
+            "dish": "Chicken lettuce Cups & Cucumber",
+            "qty_str": "1",
+            "qty_parsed": [
+              1.0,
+              ""
+            ]
+          },
+          {
+            "day": "Wednesday",
+            "dish": "Chicken lettuce Cups & Cucumber",
+            "qty_str": "3",
+            "qty_parsed": [
+              3.0,
+              ""
+            ]
+          },
+          {
+            "day": "Thursday",
+            "dish": "Chicken, Tofu & Cabbage Udon Noodles",
+            "qty_str": null,
+            "qty_parsed": [
+              null,
+              null
+            ]
+          },
+          {
+            "day": "Thursday",
+            "dish": "Apple Salad",
+            "qty_str": "1",
+            "qty_parsed": [
+              1.0,
+              ""
+            ]
+          },
+          {
+            "day": "Weekend",
+            "dish": "Chicken Tikka Marsala",
+            "qty_str": "3",
+            "qty_parsed": [
+              3.0,
+              ""
+            ]
+          },
+          {
+            "day": "Weekend",
+            "dish": "Chicken Tikka Marsala",
+            "qty_str": "3",
+            "qty_parsed": [
+              3.0,
+              ""
+            ]
+          },
+          {
+            "day": "Weekend",
+            "dish": "Garlic Turmeric Rice",
+            "qty_str": "6-7 pieces",
+            "qty_parsed": [
+              6.5,
+              "pieces"
+            ]
+          }
+        ],
+        "stores": [
+          "Whole Foods"
+        ],
+        "category": "Unknown",
+        "type": "fresh",
+        "matched_routing": true,
+        "is_countable": true,
+        "user_routed": true,
+        "use_count": 10,
+        "days": [
+          "Monday",
+          "Wednesday",
+          "Thursday",
+          "Weekend"
+        ],
+        "dishes": [
+          "Apple Salad",
+          "Chicken Tikka Marsala",
+          "Chicken lettuce Cups & Cucumber",
+          "Chicken, Tofu & Cabbage Udon Noodles",
+          "Garlic Turmeric Rice",
+          "Korean Beef Stew"
+        ],
+        "dishes_with_days": [
+          "Apple Salad (Thu)",
+          "Chicken Tikka Marsala (Sat)",
+          "Chicken lettuce Cups & Cucumber (Wed)",
+          "Chicken, Tofu & Cabbage Udon Noodles (Thu)",
+          "Garlic Turmeric Rice (Sat)",
+          "Korean Beef Stew (Mon)"
+        ],
+        "trip": "Mon/Wed",
+        "icon": "🥬",
+        "per_trip": {
+          "Mon": {
+            "uses": 5,
+            "days": [
+              "Monday",
+              "Wednesday"
+            ],
+            "dishes": [
+              "Chicken lettuce Cups & Cucumber",
+              "Korean Beef Stew"
+            ],
+            "qty_display": "12"
+          },
+          "Wed": {
+            "uses": 5,
+            "days": [
+              "Thursday",
+              "Weekend"
+            ],
+            "dishes": [
+              "Apple Salad",
+              "Chicken Tikka Marsala",
+              "Chicken, Tofu & Cabbage Udon Noodles",
+              "Garlic Turmeric Rice"
+            ],
+            "qty_display": "15"
+          }
+        },
+        "total_qty_display": "27",
+        "math_mode": "multiplied"
+      },
+      {
+        "canonical_name": "Gochujang",
+        "norm": "gochujang",
+        "occurrences": [
+          {
+            "day": "Monday",
+            "dish": "Korean Beef Stew",
+            "qty_str": "1-2",
+            "qty_parsed": [
+              1.5,
+              ""
+            ]
+          }
+        ],
+        "stores": [
+          "Whole Foods"
+        ],
+        "category": "Pantry-Staple",
+        "type": "shelf",
+        "matched_routing": true,
+        "is_countable": false,
+        "user_routed": false,
+        "use_count": 1,
+        "days": [
+          "Monday"
+        ],
+        "dishes": [
+          "Korean Beef Stew"
+        ],
+        "dishes_with_days": [
+          "Korean Beef Stew (Mon)"
+        ],
+        "trip": "Mon",
+        "icon": "🥫",
+        "per_trip": {
+          "Mon": {
+            "uses": 1,
+            "days": [
+              "Monday"
+            ],
+            "dishes": [
+              "Korean Beef Stew"
+            ],
+            "qty_display": "1-2"
+          },
+          "Wed": {
+            "uses": 0,
+            "days": [],
+            "dishes": [],
+            "qty_display": ""
+          }
+        },
+        "total_qty_display": "1-2",
+        "math_mode": "single"
+      },
+      {
+        "canonical_name": "Gouda cheese slices",
+        "norm": "gouda cheese slice",
+        "occurrences": [
+          {
+            "day": "Friday",
+            "dish": "Smoked Burgers",
+            "qty_str": null,
+            "qty_parsed": [
+              null,
+              null
+            ]
+          }
+        ],
+        "stores": [
+          "Whole Foods"
+        ],
+        "category": "Dairy",
+        "type": "fresh",
+        "matched_routing": true,
+        "is_countable": false,
+        "user_routed": false,
+        "use_count": 1,
+        "days": [
+          "Friday"
+        ],
+        "dishes": [
+          "Smoked Burgers"
+        ],
+        "dishes_with_days": [
+          "Smoked Burgers (Fri)"
+        ],
+        "trip": "Wed",
+        "icon": "🥬",
+        "per_trip": {
+          "Mon": {
+            "uses": 0,
+            "days": [],
+            "dishes": [],
+            "qty_display": ""
+          },
+          "Wed": {
+            "uses": 1,
+            "days": [
+              "Friday"
+            ],
+            "dishes": [
+              "Smoked Burgers"
+            ],
+            "qty_display": ""
+          }
+        },
+        "total_qty_display": "",
+        "math_mode": "none"
+      },
+      {
+        "canonical_name": "Green Onion",
+        "norm": "green onion",
+        "occurrences": [
+          {
+            "day": "Wednesday",
+            "dish": "Chicken lettuce Cups & Cucumber",
+            "qty_str": null,
+            "qty_parsed": [
+              null,
+              null
+            ]
+          }
+        ],
+        "stores": [
+          "Whole Foods"
+        ],
+        "category": "Unknown",
+        "type": "fresh",
+        "matched_routing": true,
+        "is_countable": true,
+        "user_routed": true,
+        "use_count": 1,
+        "days": [
+          "Wednesday"
+        ],
+        "dishes": [
+          "Chicken lettuce Cups & Cucumber"
+        ],
+        "dishes_with_days": [
+          "Chicken lettuce Cups & Cucumber (Wed)"
+        ],
+        "trip": "Mon",
+        "icon": "🥬",
+        "per_trip": {
+          "Mon": {
+            "uses": 1,
+            "days": [
+              "Wednesday"
+            ],
+            "dishes": [
+              "Chicken lettuce Cups & Cucumber"
+            ],
+            "qty_display": "1"
+          },
+          "Wed": {
+            "uses": 0,
+            "days": [],
+            "dishes": [],
+            "qty_display": ""
+          }
+        },
+        "total_qty_display": "1",
+        "math_mode": "multiplied"
+      },
+      {
+        "canonical_name": "Green onions: 2 sticks",
+        "norm": "green onion 2 stick",
+        "occurrences": [
+          {
+            "day": "Thursday",
+            "dish": "Chicken, Tofu & Cabbage Udon Noodles",
+            "qty_str": null,
+            "qty_parsed": [
+              null,
+              null
+            ]
+          }
+        ],
+        "stores": [
+          "Whole Foods"
+        ],
+        "category": "Produce-Vegetable",
+        "type": "fresh",
+        "matched_routing": true,
+        "is_countable": true,
+        "user_routed": false,
+        "use_count": 1,
+        "days": [
           "Thursday"
         ],
         "dishes": [
-          "Egg Roll in a Bowl"
+          "Chicken, Tofu & Cabbage Udon Noodles"
         ],
         "dishes_with_days": [
-          "Egg Roll in a Bowl (Thu)"
+          "Chicken, Tofu & Cabbage Udon Noodles (Thu)"
         ],
         "trip": "Wed",
         "icon": "🥬",
@@ -832,21 +1309,21 @@
               "Thursday"
             ],
             "dishes": [
-              "Egg Roll in a Bowl"
+              "Chicken, Tofu & Cabbage Udon Noodles"
             ],
-            "qty_display": "1/2"
+            "qty_display": "1"
           }
         },
-        "total_qty_display": "1/2",
-        "math_mode": "single"
+        "total_qty_display": "1",
+        "math_mode": "multiplied"
       },
       {
-        "canonical_name": "Purple sweet potatoes",
-        "norm": "purple potato",
+        "canonical_name": "Jalapeño",
+        "norm": "jalapeño",
         "occurrences": [
           {
-            "day": "Wednesday",
-            "dish": "Sweet potatoes",
+            "day": "Tuesday",
+            "dish": "Guacamole **Make in AM**",
             "qty_str": null,
             "qty_parsed": [
               null,
@@ -860,17 +1337,17 @@
         "category": "Produce-Vegetable",
         "type": "fresh",
         "matched_routing": true,
-        "is_countable": false,
+        "is_countable": true,
         "user_routed": false,
         "use_count": 1,
         "days": [
-          "Wednesday"
+          "Tuesday"
         ],
         "dishes": [
-          "Sweet potatoes"
+          "Guacamole **Make in AM**"
         ],
         "dishes_with_days": [
-          "Sweet potatoes (Wed)"
+          "Guacamole **Make in AM** (Tue)"
         ],
         "trip": "Mon",
         "icon": "🥬",
@@ -878,12 +1355,12 @@
           "Mon": {
             "uses": 1,
             "days": [
-              "Wednesday"
+              "Tuesday"
             ],
             "dishes": [
-              "Sweet potatoes"
+              "Guacamole **Make in AM**"
             ],
-            "qty_display": ""
+            "qty_display": "1"
           },
           "Wed": {
             "uses": 0,
@@ -892,16 +1369,25 @@
             "qty_display": ""
           }
         },
-        "total_qty_display": "",
-        "math_mode": "none"
+        "total_qty_display": "1",
+        "math_mode": "multiplied"
       },
       {
-        "canonical_name": "Ranchers rub",
-        "norm": "rancher rub",
+        "canonical_name": "Ketchup",
+        "norm": "ketchup",
         "occurrences": [
           {
             "day": "Wednesday",
-            "dish": "Sweet potatoes",
+            "dish": "Chicken lettuce Cups & Cucumber",
+            "qty_str": "1",
+            "qty_parsed": [
+              1.0,
+              ""
+            ]
+          },
+          {
+            "day": "Friday",
+            "dish": "Smoked Burgers",
             "qty_str": null,
             "qty_parsed": [
               null,
@@ -912,33 +1398,38 @@
         "stores": [
           "Whole Foods"
         ],
-        "category": "Pantry",
-        "type": "unknown",
+        "category": "Pantry-Staple",
+        "type": "shelf",
         "matched_routing": true,
         "is_countable": false,
         "user_routed": false,
-        "use_count": 1,
+        "use_count": 2,
         "days": [
-          "Wednesday"
+          "Wednesday",
+          "Friday"
         ],
         "dishes": [
-          "Sweet potatoes"
+          "Chicken lettuce Cups & Cucumber",
+          "Smoked Burgers"
         ],
         "dishes_with_days": [
-          "Sweet potatoes (Wed)"
+          "Chicken lettuce Cups & Cucumber (Wed)",
+          "Smoked Burgers (Fri)"
         ],
         "trip": "Mon",
-        "icon": "❓",
+        "icon": "🥫",
         "per_trip": {
           "Mon": {
-            "uses": 1,
+            "uses": 2,
             "days": [
-              "Wednesday"
+              "Wednesday",
+              "Friday"
             ],
             "dishes": [
-              "Sweet potatoes"
+              "Chicken lettuce Cups & Cucumber",
+              "Smoked Burgers"
             ],
-            "qty_display": ""
+            "qty_display": "1"
           },
           "Wed": {
             "uses": 0,
@@ -947,19 +1438,19 @@
             "qty_display": ""
           }
         },
-        "total_qty_display": "",
-        "math_mode": "none"
+        "total_qty_display": "1",
+        "math_mode": "single"
       },
       {
-        "canonical_name": "Red onion",
-        "norm": "red onion",
+        "canonical_name": "Lemon juice",
+        "norm": "lemon juice",
         "occurrences": [
           {
             "day": "Weekend",
-            "dish": "Mediterranean Bowl with Lemon-Herb Chicken",
-            "qty_str": "1/2",
+            "dish": "Chicken Tikka Marsala",
+            "qty_str": "2",
             "qty_parsed": [
-              0.5,
+              2.0,
               ""
             ]
           }
@@ -977,10 +1468,10 @@
           "Weekend"
         ],
         "dishes": [
-          "Mediterranean Bowl with Lemon-Herb Chicken"
+          "Chicken Tikka Marsala"
         ],
         "dishes_with_days": [
-          "Mediterranean Bowl with Lemon-Herb Chicken (Sat)"
+          "Chicken Tikka Marsala (Sat)"
         ],
         "trip": "Wed",
         "icon": "🥬",
@@ -997,7 +1488,525 @@
               "Weekend"
             ],
             "dishes": [
-              "Mediterranean Bowl with Lemon-Herb Chicken"
+              "Chicken Tikka Marsala"
+            ],
+            "qty_display": "2"
+          }
+        },
+        "total_qty_display": "2",
+        "math_mode": "multiplied"
+      },
+      {
+        "canonical_name": "Lettuce leaves",
+        "norm": "lettuce leaf",
+        "occurrences": [
+          {
+            "day": "Friday",
+            "dish": "Smoked Burgers",
+            "qty_str": null,
+            "qty_parsed": [
+              null,
+              null
+            ]
+          }
+        ],
+        "stores": [
+          "Whole Foods"
+        ],
+        "category": "Produce-Leafy",
+        "type": "fresh",
+        "matched_routing": true,
+        "is_countable": false,
+        "user_routed": false,
+        "use_count": 1,
+        "days": [
+          "Friday"
+        ],
+        "dishes": [
+          "Smoked Burgers"
+        ],
+        "dishes_with_days": [
+          "Smoked Burgers (Fri)"
+        ],
+        "trip": "Wed",
+        "icon": "🥬",
+        "per_trip": {
+          "Mon": {
+            "uses": 0,
+            "days": [],
+            "dishes": [],
+            "qty_display": ""
+          },
+          "Wed": {
+            "uses": 1,
+            "days": [
+              "Friday"
+            ],
+            "dishes": [
+              "Smoked Burgers"
+            ],
+            "qty_display": ""
+          }
+        },
+        "total_qty_display": "",
+        "math_mode": "none"
+      },
+      {
+        "canonical_name": "Lime juice",
+        "norm": "lime juice",
+        "occurrences": [
+          {
+            "day": "Tuesday",
+            "dish": "Pico",
+            "qty_str": null,
+            "qty_parsed": [
+              null,
+              null
+            ]
+          },
+          {
+            "day": "Wednesday",
+            "dish": "Chicken lettuce Cups & Cucumber",
+            "qty_str": "1",
+            "qty_parsed": [
+              1.0,
+              ""
+            ]
+          },
+          {
+            "day": "Wednesday",
+            "dish": "Chicken lettuce Cups & Cucumber",
+            "qty_str": "2",
+            "qty_parsed": [
+              2.0,
+              ""
+            ]
+          }
+        ],
+        "stores": [
+          "Whole Foods"
+        ],
+        "category": "Unknown",
+        "type": "fresh",
+        "matched_routing": true,
+        "is_countable": true,
+        "user_routed": true,
+        "use_count": 3,
+        "days": [
+          "Tuesday",
+          "Wednesday"
+        ],
+        "dishes": [
+          "Chicken lettuce Cups & Cucumber",
+          "Pico"
+        ],
+        "dishes_with_days": [
+          "Chicken lettuce Cups & Cucumber (Wed)",
+          "Pico (Tue)"
+        ],
+        "trip": "Mon",
+        "icon": "🥬",
+        "per_trip": {
+          "Mon": {
+            "uses": 3,
+            "days": [
+              "Tuesday",
+              "Wednesday"
+            ],
+            "dishes": [
+              "Chicken lettuce Cups & Cucumber",
+              "Pico"
+            ],
+            "qty_display": "4"
+          },
+          "Wed": {
+            "uses": 0,
+            "days": [],
+            "dishes": [],
+            "qty_display": ""
+          }
+        },
+        "total_qty_display": "4",
+        "math_mode": "multiplied"
+      },
+      {
+        "canonical_name": "Mixed greens",
+        "norm": "mixed green",
+        "occurrences": [
+          {
+            "day": "Friday",
+            "dish": "🥗 Simple Greens Salad",
+            "qty_str": "8 cups",
+            "qty_parsed": [
+              8.0,
+              "cups"
+            ]
+          }
+        ],
+        "stores": [
+          "Whole Foods"
+        ],
+        "category": "Unknown",
+        "type": "unknown",
+        "matched_routing": true,
+        "is_countable": false,
+        "user_routed": true,
+        "use_count": 1,
+        "days": [
+          "Friday"
+        ],
+        "dishes": [
+          "🥗 Simple Greens Salad"
+        ],
+        "dishes_with_days": [
+          "🥗 Simple Greens Salad (Fri)"
+        ],
+        "trip": "Wed",
+        "icon": "❓",
+        "per_trip": {
+          "Mon": {
+            "uses": 0,
+            "days": [],
+            "dishes": [],
+            "qty_display": ""
+          },
+          "Wed": {
+            "uses": 1,
+            "days": [
+              "Friday"
+            ],
+            "dishes": [
+              "🥗 Simple Greens Salad"
+            ],
+            "qty_display": "8 cups"
+          }
+        },
+        "total_qty_display": "8 cups",
+        "math_mode": "summed"
+      },
+      {
+        "canonical_name": "Parsley",
+        "norm": "parsley",
+        "occurrences": [
+          {
+            "day": "Monday",
+            "dish": "Korean Beef Stew",
+            "qty_str": null,
+            "qty_parsed": [
+              null,
+              null
+            ]
+          }
+        ],
+        "stores": [
+          "Whole Foods"
+        ],
+        "category": "Unknown",
+        "type": "fresh",
+        "matched_routing": true,
+        "is_countable": false,
+        "user_routed": true,
+        "use_count": 1,
+        "days": [
+          "Monday"
+        ],
+        "dishes": [
+          "Korean Beef Stew"
+        ],
+        "dishes_with_days": [
+          "Korean Beef Stew (Mon)"
+        ],
+        "trip": "Mon",
+        "icon": "🥬",
+        "per_trip": {
+          "Mon": {
+            "uses": 1,
+            "days": [
+              "Monday"
+            ],
+            "dishes": [
+              "Korean Beef Stew"
+            ],
+            "qty_display": ""
+          },
+          "Wed": {
+            "uses": 0,
+            "days": [],
+            "dishes": [],
+            "qty_display": ""
+          }
+        },
+        "total_qty_display": "",
+        "math_mode": "none"
+      },
+      {
+        "canonical_name": "Toasted pecans",
+        "norm": "pecan",
+        "occurrences": [
+          {
+            "day": "Thursday",
+            "dish": "Apple Salad",
+            "qty_str": "1/2 cup",
+            "qty_parsed": [
+              0.5,
+              "cup"
+            ]
+          }
+        ],
+        "stores": [
+          "Whole Foods"
+        ],
+        "category": "Pantry-Staple",
+        "type": "shelf",
+        "matched_routing": true,
+        "is_countable": false,
+        "user_routed": false,
+        "use_count": 1,
+        "days": [
+          "Thursday"
+        ],
+        "dishes": [
+          "Apple Salad"
+        ],
+        "dishes_with_days": [
+          "Apple Salad (Thu)"
+        ],
+        "trip": "Mon",
+        "icon": "🥫",
+        "per_trip": {
+          "Mon": {
+            "uses": 1,
+            "days": [
+              "Thursday"
+            ],
+            "dishes": [
+              "Apple Salad"
+            ],
+            "qty_display": "0.5 cup"
+          },
+          "Wed": {
+            "uses": 0,
+            "days": [],
+            "dishes": [],
+            "qty_display": ""
+          }
+        },
+        "total_qty_display": "0.5 cup",
+        "math_mode": "summed"
+      },
+      {
+        "canonical_name": "Pomegranate arils",
+        "norm": "pomegranate aril",
+        "occurrences": [
+          {
+            "day": "Thursday",
+            "dish": "Apple Salad",
+            "qty_str": "3/4 cup",
+            "qty_parsed": [
+              0.75,
+              "cup"
+            ]
+          }
+        ],
+        "stores": [
+          "Whole Foods"
+        ],
+        "category": "Produce-Fruit",
+        "type": "fresh",
+        "matched_routing": true,
+        "is_countable": false,
+        "user_routed": false,
+        "use_count": 1,
+        "days": [
+          "Thursday"
+        ],
+        "dishes": [
+          "Apple Salad"
+        ],
+        "dishes_with_days": [
+          "Apple Salad (Thu)"
+        ],
+        "trip": "Wed",
+        "icon": "🥬",
+        "per_trip": {
+          "Mon": {
+            "uses": 0,
+            "days": [],
+            "dishes": [],
+            "qty_display": ""
+          },
+          "Wed": {
+            "uses": 1,
+            "days": [
+              "Thursday"
+            ],
+            "dishes": [
+              "Apple Salad"
+            ],
+            "qty_display": "0.75 cup"
+          }
+        },
+        "total_qty_display": "0.75 cup",
+        "math_mode": "summed"
+      },
+      {
+        "canonical_name": "Potatoes",
+        "norm": "potato",
+        "occurrences": [
+          {
+            "day": "Monday",
+            "dish": "Korean Beef Stew",
+            "qty_str": "1 1/2 lb",
+            "qty_parsed": [
+              1.5,
+              "lb"
+            ]
+          }
+        ],
+        "stores": [
+          "Whole Foods"
+        ],
+        "category": "Unknown",
+        "type": "unknown",
+        "matched_routing": true,
+        "is_countable": false,
+        "user_routed": true,
+        "use_count": 1,
+        "days": [
+          "Monday"
+        ],
+        "dishes": [
+          "Korean Beef Stew"
+        ],
+        "dishes_with_days": [
+          "Korean Beef Stew (Mon)"
+        ],
+        "trip": "Mon",
+        "icon": "❓",
+        "per_trip": {
+          "Mon": {
+            "uses": 1,
+            "days": [
+              "Monday"
+            ],
+            "dishes": [
+              "Korean Beef Stew"
+            ],
+            "qty_display": "1.5 lb"
+          },
+          "Wed": {
+            "uses": 0,
+            "days": [],
+            "dishes": [],
+            "qty_display": ""
+          }
+        },
+        "total_qty_display": "1.5 lb",
+        "math_mode": "summed"
+      },
+      {
+        "canonical_name": "Red",
+        "norm": "red",
+        "occurrences": [
+          {
+            "day": "Weekend",
+            "dish": "Chicken Tikka Marsala",
+            "qty_str": "1/2 cup",
+            "qty_parsed": [
+              0.5,
+              "cup"
+            ]
+          }
+        ],
+        "stores": [
+          "Whole Foods"
+        ],
+        "category": "Unknown",
+        "type": "unknown",
+        "matched_routing": true,
+        "is_countable": false,
+        "user_routed": true,
+        "use_count": 1,
+        "days": [
+          "Weekend"
+        ],
+        "dishes": [
+          "Chicken Tikka Marsala"
+        ],
+        "dishes_with_days": [
+          "Chicken Tikka Marsala (Sat)"
+        ],
+        "trip": "Wed",
+        "icon": "❓",
+        "per_trip": {
+          "Mon": {
+            "uses": 0,
+            "days": [],
+            "dishes": [],
+            "qty_display": ""
+          },
+          "Wed": {
+            "uses": 1,
+            "days": [
+              "Weekend"
+            ],
+            "dishes": [
+              "Chicken Tikka Marsala"
+            ],
+            "qty_display": "0.5 cup"
+          }
+        },
+        "total_qty_display": "0.5 cup",
+        "math_mode": "summed"
+      },
+      {
+        "canonical_name": "Red bell pepper",
+        "norm": "red bell pepper",
+        "occurrences": [
+          {
+            "day": "Weekend",
+            "dish": "Garlic Turmeric Rice",
+            "qty_str": "1/4",
+            "qty_parsed": [
+              0.25,
+              ""
+            ]
+          }
+        ],
+        "stores": [
+          "Whole Foods"
+        ],
+        "category": "Produce-Vegetable",
+        "type": "fresh",
+        "matched_routing": true,
+        "is_countable": true,
+        "user_routed": false,
+        "use_count": 1,
+        "days": [
+          "Weekend"
+        ],
+        "dishes": [
+          "Garlic Turmeric Rice"
+        ],
+        "dishes_with_days": [
+          "Garlic Turmeric Rice (Sat)"
+        ],
+        "trip": "Wed",
+        "icon": "🥬",
+        "per_trip": {
+          "Mon": {
+            "uses": 0,
+            "days": [],
+            "dishes": [],
+            "qty_display": ""
+          },
+          "Wed": {
+            "uses": 1,
+            "days": [
+              "Weekend"
+            ],
+            "dishes": [
+              "Garlic Turmeric Rice"
             ],
             "qty_display": "1"
           }
@@ -1006,12 +2015,97 @@
         "math_mode": "multiplied"
       },
       {
-        "canonical_name": "Red pepper flakes",
-        "norm": "red pepper flake",
+        "canonical_name": "Red onion",
+        "norm": "red onion",
+        "occurrences": [
+          {
+            "day": "Tuesday",
+            "dish": "Guacamole **Make in AM**",
+            "qty_str": null,
+            "qty_parsed": [
+              null,
+              null
+            ]
+          },
+          {
+            "day": "Wednesday",
+            "dish": "Chicken lettuce Cups & Cucumber",
+            "qty_str": "1",
+            "qty_parsed": [
+              1.0,
+              ""
+            ]
+          },
+          {
+            "day": "Thursday",
+            "dish": "Apple Salad",
+            "qty_str": "1/3 cup",
+            "qty_parsed": [
+              0.3333333333333333,
+              "cup"
+            ]
+          }
+        ],
+        "stores": [
+          "Whole Foods"
+        ],
+        "category": "Unknown",
+        "type": "fresh",
+        "matched_routing": true,
+        "is_countable": true,
+        "user_routed": true,
+        "use_count": 3,
+        "days": [
+          "Tuesday",
+          "Wednesday",
+          "Thursday"
+        ],
+        "dishes": [
+          "Apple Salad",
+          "Chicken lettuce Cups & Cucumber",
+          "Guacamole **Make in AM**"
+        ],
+        "dishes_with_days": [
+          "Apple Salad (Thu)",
+          "Chicken lettuce Cups & Cucumber (Wed)",
+          "Guacamole **Make in AM** (Tue)"
+        ],
+        "trip": "Mon/Wed",
+        "icon": "🥬",
+        "per_trip": {
+          "Mon": {
+            "uses": 2,
+            "days": [
+              "Tuesday",
+              "Wednesday"
+            ],
+            "dishes": [
+              "Chicken lettuce Cups & Cucumber",
+              "Guacamole **Make in AM**"
+            ],
+            "qty_display": "2"
+          },
+          "Wed": {
+            "uses": 1,
+            "days": [
+              "Thursday"
+            ],
+            "dishes": [
+              "Apple Salad"
+            ],
+            "qty_display": "0.33 cup"
+          }
+        },
+        "total_qty_display": "1 + 1/3 cup",
+        "math_mode": "mixed"
+      },
+      {
+        "canonical_name": "Crushed Red Pepper",
+        "norm": "red pepper",
         "occurrences": [
           {
             "day": "Wednesday",
-            "dish": "Chicken Skewers - Grilled or Baked",
+            "dish": "Chicken lettuce Cups & Cucumber",
             "qty_str": "1/2 tsp",
             "qty_parsed": [
               0.5,
@@ -1032,10 +2126,10 @@
           "Wednesday"
         ],
         "dishes": [
-          "Chicken Skewers - Grilled or Baked"
+          "Chicken lettuce Cups & Cucumber"
         ],
         "dishes_with_days": [
-          "Chicken Skewers - Grilled or Baked (Wed)"
+          "Chicken lettuce Cups & Cucumber (Wed)"
         ],
         "trip": "Mon",
         "icon": "🥬",
@@ -1046,7 +2140,7 @@
               "Wednesday"
             ],
             "dishes": [
-              "Chicken Skewers - Grilled or Baked"
+              "Chicken lettuce Cups & Cucumber"
             ],
             "qty_display": "0.5 tsp"
           },
@@ -1061,12 +2155,232 @@
         "math_mode": "summed"
       },
       {
-        "canonical_name": "Tahini",
-        "norm": "tahini",
+        "canonical_name": "Russet",
+        "norm": "russet",
         "occurrences": [
           {
-            "day": "Weekend",
-            "dish": "Mediterranean Bowl with Lemon-Herb Chicken",
+            "day": "Friday",
+            "dish": "🥔 Roasted Potato Wedges",
+            "qty_str": "6",
+            "qty_parsed": [
+              6.0,
+              ""
+            ]
+          }
+        ],
+        "stores": [
+          "Whole Foods"
+        ],
+        "category": "Unknown",
+        "type": "unknown",
+        "matched_routing": true,
+        "is_countable": false,
+        "user_routed": true,
+        "use_count": 1,
+        "days": [
+          "Friday"
+        ],
+        "dishes": [
+          "🥔 Roasted Potato Wedges"
+        ],
+        "dishes_with_days": [
+          "🥔 Roasted Potato Wedges (Fri)"
+        ],
+        "trip": "Wed",
+        "icon": "❓",
+        "per_trip": {
+          "Mon": {
+            "uses": 0,
+            "days": [],
+            "dishes": [],
+            "qty_display": ""
+          },
+          "Wed": {
+            "uses": 1,
+            "days": [
+              "Friday"
+            ],
+            "dishes": [
+              "🥔 Roasted Potato Wedges"
+            ],
+            "qty_display": "6"
+          }
+        },
+        "total_qty_display": "6",
+        "math_mode": "single"
+      },
+      {
+        "canonical_name": "Salsa",
+        "norm": "salsa",
+        "occurrences": [
+          {
+            "day": "Tuesday",
+            "dish": "Tacos",
+            "qty_str": null,
+            "qty_parsed": [
+              null,
+              null
+            ]
+          }
+        ],
+        "stores": [
+          "Whole Foods"
+        ],
+        "category": "Pantry-Staple",
+        "type": "fresh",
+        "matched_routing": true,
+        "is_countable": false,
+        "user_routed": false,
+        "use_count": 1,
+        "days": [
+          "Tuesday"
+        ],
+        "dishes": [
+          "Tacos"
+        ],
+        "dishes_with_days": [
+          "Tacos (Tue)"
+        ],
+        "trip": "Mon",
+        "icon": "🥬",
+        "per_trip": {
+          "Mon": {
+            "uses": 1,
+            "days": [
+              "Tuesday"
+            ],
+            "dishes": [
+              "Tacos"
+            ],
+            "qty_display": ""
+          },
+          "Wed": {
+            "uses": 0,
+            "days": [],
+            "dishes": [],
+            "qty_display": ""
+          }
+        },
+        "total_qty_display": "",
+        "math_mode": "none"
+      },
+      {
+        "canonical_name": "Shiitake mushrooms: about 100 g / 4 oz",
+        "norm": "shiitake mushroom 100 g 4 oz",
+        "occurrences": [
+          {
+            "day": "Thursday",
+            "dish": "Chicken, Tofu & Cabbage Udon Noodles",
+            "qty_str": null,
+            "qty_parsed": [
+              null,
+              null
+            ]
+          }
+        ],
+        "stores": [
+          "Whole Foods"
+        ],
+        "category": "Produce-Vegetable",
+        "type": "fresh",
+        "matched_routing": true,
+        "is_countable": false,
+        "user_routed": false,
+        "use_count": 1,
+        "days": [
+          "Thursday"
+        ],
+        "dishes": [
+          "Chicken, Tofu & Cabbage Udon Noodles"
+        ],
+        "dishes_with_days": [
+          "Chicken, Tofu & Cabbage Udon Noodles (Thu)"
+        ],
+        "trip": "Wed",
+        "icon": "🥬",
+        "per_trip": {
+          "Mon": {
+            "uses": 0,
+            "days": [],
+            "dishes": [],
+            "qty_display": ""
+          },
+          "Wed": {
+            "uses": 1,
+            "days": [
+              "Thursday"
+            ],
+            "dishes": [
+              "Chicken, Tofu & Cabbage Udon Noodles"
+            ],
+            "qty_display": ""
+          }
+        },
+        "total_qty_display": "",
+        "math_mode": "none"
+      },
+      {
+        "canonical_name": "Taco Shells",
+        "norm": "taco shell",
+        "occurrences": [
+          {
+            "day": "Tuesday",
+            "dish": "Tacos",
+            "qty_str": null,
+            "qty_parsed": [
+              null,
+              null
+            ]
+          }
+        ],
+        "stores": [
+          "Whole Foods"
+        ],
+        "category": "Pantry-Staple",
+        "type": "shelf",
+        "matched_routing": true,
+        "is_countable": false,
+        "user_routed": false,
+        "use_count": 1,
+        "days": [
+          "Tuesday"
+        ],
+        "dishes": [
+          "Tacos"
+        ],
+        "dishes_with_days": [
+          "Tacos (Tue)"
+        ],
+        "trip": "Mon",
+        "icon": "🥫",
+        "per_trip": {
+          "Mon": {
+            "uses": 1,
+            "days": [
+              "Tuesday"
+            ],
+            "dishes": [
+              "Tacos"
+            ],
+            "qty_display": ""
+          },
+          "Wed": {
+            "uses": 0,
+            "days": [],
+            "dishes": [],
+            "qty_display": ""
+          }
+        },
+        "total_qty_display": "",
+        "math_mode": "none"
+      },
+      {
+        "canonical_name": "Tamari",
+        "norm": "tamari",
+        "occurrences": [
+          {
+            "day": "Monday",
+            "dish": "Korean Beef Stew",
             "qty_str": "1/4 cup",
             "qty_parsed": [
               0.25,
@@ -1084,13 +2398,13 @@
         "user_routed": false,
         "use_count": 1,
         "days": [
-          "Weekend"
+          "Monday"
         ],
         "dishes": [
-          "Mediterranean Bowl with Lemon-Herb Chicken"
+          "Korean Beef Stew"
         ],
         "dishes_with_days": [
-          "Mediterranean Bowl with Lemon-Herb Chicken (Sat)"
+          "Korean Beef Stew (Mon)"
         ],
         "trip": "Mon",
         "icon": "🥫",
@@ -1098,10 +2412,10 @@
           "Mon": {
             "uses": 1,
             "days": [
-              "Weekend"
+              "Monday"
             ],
             "dishes": [
-              "Mediterranean Bowl with Lemon-Herb Chicken"
+              "Korean Beef Stew"
             ],
             "qty_display": "0.25 cup"
           },
@@ -1116,70 +2430,178 @@
         "math_mode": "summed"
       },
       {
-        "canonical_name": "White sweet potatoes",
-        "norm": "white potato",
+        "canonical_name": "Tomato",
+        "norm": "tomato",
         "occurrences": [
           {
-            "day": "Wednesday",
-            "dish": "Sweet potatoes",
+            "day": "Tuesday",
+            "dish": "Tacos",
+            "qty_str": "1",
+            "qty_parsed": [
+              1.0,
+              ""
+            ]
+          },
+          {
+            "day": "Tuesday",
+            "dish": "Pico",
             "qty_str": null,
             "qty_parsed": [
               null,
               null
+            ]
+          },
+          {
+            "day": "Tuesday",
+            "dish": "Guacamole **Make in AM**",
+            "qty_str": null,
+            "qty_parsed": [
+              null,
+              null
+            ]
+          },
+          {
+            "day": "Friday",
+            "dish": "Smoked Burgers",
+            "qty_str": null,
+            "qty_parsed": [
+              null,
+              null
+            ]
+          },
+          {
+            "day": "Weekend",
+            "dish": "Chicken Tikka Marsala",
+            "qty_str": "1 can",
+            "qty_parsed": [
+              1.0,
+              "can"
             ]
           }
         ],
         "stores": [
           "Whole Foods"
         ],
-        "category": "Produce-Vegetable",
+        "category": "Pantry-Staple",
         "type": "fresh",
         "matched_routing": true,
-        "is_countable": false,
+        "is_countable": true,
         "user_routed": false,
-        "use_count": 1,
+        "use_count": 5,
         "days": [
-          "Wednesday"
+          "Tuesday",
+          "Friday",
+          "Weekend"
         ],
         "dishes": [
-          "Sweet potatoes"
+          "Chicken Tikka Marsala",
+          "Guacamole **Make in AM**",
+          "Pico",
+          "Smoked Burgers",
+          "Tacos"
         ],
         "dishes_with_days": [
-          "Sweet potatoes (Wed)"
+          "Chicken Tikka Marsala (Sat)",
+          "Guacamole **Make in AM** (Tue)",
+          "Pico (Tue)",
+          "Smoked Burgers (Fri)",
+          "Tacos (Tue)"
         ],
-        "trip": "Mon",
+        "trip": "Mon/Wed",
         "icon": "🥬",
         "per_trip": {
           "Mon": {
-            "uses": 1,
+            "uses": 3,
             "days": [
-              "Wednesday"
+              "Tuesday"
             ],
             "dishes": [
-              "Sweet potatoes"
+              "Guacamole **Make in AM**",
+              "Pico",
+              "Tacos"
             ],
-            "qty_display": ""
+            "qty_display": "3"
           },
           "Wed": {
-            "uses": 0,
-            "days": [],
-            "dishes": [],
-            "qty_display": ""
+            "uses": 2,
+            "days": [
+              "Friday",
+              "Weekend"
+            ],
+            "dishes": [
+              "Chicken Tikka Marsala",
+              "Smoked Burgers"
+            ],
+            "qty_display": "1 can"
           }
         },
-        "total_qty_display": "",
-        "math_mode": "none"
+        "total_qty_display": "1 + 1 can",
+        "math_mode": "mixed"
       },
       {
-        "canonical_name": "Yellow onion",
+        "canonical_name": "Onion",
         "norm": "yellow onion",
         "occurrences": [
           {
-            "day": "Thursday",
-            "dish": "Egg Roll in a Bowl",
+            "day": "Monday",
+            "dish": "Korean Beef Stew",
             "qty_str": "1",
             "qty_parsed": [
               1.0,
+              ""
+            ]
+          },
+          {
+            "day": "Tuesday",
+            "dish": "Tacos",
+            "qty_str": null,
+            "qty_parsed": [
+              null,
+              null
+            ]
+          },
+          {
+            "day": "Tuesday",
+            "dish": "Pico",
+            "qty_str": null,
+            "qty_parsed": [
+              null,
+              null
+            ]
+          },
+          {
+            "day": "Wednesday",
+            "dish": "Chicken lettuce Cups & Cucumber",
+            "qty_str": "1",
+            "qty_parsed": [
+              1.0,
+              ""
+            ]
+          },
+          {
+            "day": "Friday",
+            "dish": "Smoked Burgers",
+            "qty_str": null,
+            "qty_parsed": [
+              null,
+              null
+            ]
+          },
+          {
+            "day": "Weekend",
+            "dish": "Chicken Tikka Marsala",
+            "qty_str": "1",
+            "qty_parsed": [
+              1.0,
+              ""
+            ]
+          },
+          {
+            "day": "Weekend",
+            "dish": "Garlic Turmeric Rice",
+            "qty_str": "1/2",
+            "qty_parsed": [
+              0.5,
               ""
             ]
           }
@@ -1192,60 +2614,143 @@
         "matched_routing": true,
         "is_countable": true,
         "user_routed": true,
-        "use_count": 1,
+        "use_count": 7,
         "days": [
-          "Thursday"
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Friday",
+          "Weekend"
         ],
         "dishes": [
-          "Egg Roll in a Bowl"
+          "Chicken Tikka Marsala",
+          "Chicken lettuce Cups & Cucumber",
+          "Garlic Turmeric Rice",
+          "Korean Beef Stew",
+          "Pico",
+          "Smoked Burgers",
+          "Tacos"
         ],
         "dishes_with_days": [
-          "Egg Roll in a Bowl (Thu)"
+          "Chicken Tikka Marsala (Sat)",
+          "Chicken lettuce Cups & Cucumber (Wed)",
+          "Garlic Turmeric Rice (Sat)",
+          "Korean Beef Stew (Mon)",
+          "Pico (Tue)",
+          "Smoked Burgers (Fri)",
+          "Tacos (Tue)"
         ],
-        "trip": "Wed",
+        "trip": "Mon/Wed",
         "icon": "🥬",
         "per_trip": {
           "Mon": {
-            "uses": 0,
-            "days": [],
-            "dishes": [],
-            "qty_display": ""
-          },
-          "Wed": {
-            "uses": 1,
+            "uses": 4,
             "days": [
-              "Thursday"
+              "Monday",
+              "Tuesday",
+              "Wednesday"
             ],
             "dishes": [
-              "Egg Roll in a Bowl"
+              "Chicken lettuce Cups & Cucumber",
+              "Korean Beef Stew",
+              "Pico",
+              "Tacos"
             ],
-            "qty_display": "1"
+            "qty_display": "4"
+          },
+          "Wed": {
+            "uses": 3,
+            "days": [
+              "Friday",
+              "Weekend"
+            ],
+            "dishes": [
+              "Chicken Tikka Marsala",
+              "Garlic Turmeric Rice",
+              "Smoked Burgers"
+            ],
+            "qty_display": "3"
           }
         },
-        "total_qty_display": "1",
+        "total_qty_display": "7",
         "math_mode": "multiplied"
       }
     ],
     "Costco": [
       {
-        "canonical_name": "Baby potatoes",
-        "norm": "baby potato",
+        "canonical_name": "Beef broth",
+        "norm": "beef broth",
         "occurrences": [
           {
-            "day": "Friday",
-            "dish": "🐟 Sheet-Pan Salmon + Roasted Veggies",
-            "qty_str": null,
+            "day": "Monday",
+            "dish": "Korean Beef Stew",
+            "qty_str": "2 cups",
             "qty_parsed": [
-              null,
-              null
+              2.0,
+              "cups"
             ]
           }
         ],
         "stores": [
           "Costco"
         ],
-        "category": "Produce-Vegetable",
-        "type": "fresh",
+        "category": "Pantry-Staple",
+        "type": "shelf",
+        "matched_routing": true,
+        "is_countable": false,
+        "user_routed": false,
+        "use_count": 1,
+        "days": [
+          "Monday"
+        ],
+        "dishes": [
+          "Korean Beef Stew"
+        ],
+        "dishes_with_days": [
+          "Korean Beef Stew (Mon)"
+        ],
+        "trip": "Mon",
+        "icon": "🥫",
+        "per_trip": {
+          "Mon": {
+            "uses": 1,
+            "days": [
+              "Monday"
+            ],
+            "dishes": [
+              "Korean Beef Stew"
+            ],
+            "qty_display": "2 cups"
+          },
+          "Wed": {
+            "uses": 0,
+            "days": [],
+            "dishes": [],
+            "qty_display": ""
+          }
+        },
+        "total_qty_display": "2 cups",
+        "math_mode": "summed"
+      },
+      {
+        "canonical_name": "Beef patties",
+        "norm": "beef patty",
+        "occurrences": [
+          {
+            "day": "Friday",
+            "dish": "Smoked Burgers",
+            "qty_str": "8",
+            "qty_parsed": [
+              8.0,
+              ""
+            ]
+          }
+        ],
+        "stores": [
+          "Costco"
+        ],
+        "category": "Meat",
+        "type": "meat",
         "matched_routing": true,
         "is_countable": false,
         "user_routed": false,
@@ -1254,13 +2759,13 @@
           "Friday"
         ],
         "dishes": [
-          "🐟 Sheet-Pan Salmon + Roasted Veggies"
+          "Smoked Burgers"
         ],
         "dishes_with_days": [
-          "🐟 Sheet-Pan Salmon + Roasted Veggies (Fri)"
+          "Smoked Burgers (Fri)"
         ],
         "trip": "Wed",
-        "icon": "🥬",
+        "icon": "🥩",
         "per_trip": {
           "Mon": {
             "uses": 0,
@@ -1274,24 +2779,24 @@
               "Friday"
             ],
             "dishes": [
-              "🐟 Sheet-Pan Salmon + Roasted Veggies"
+              "Smoked Burgers"
             ],
-            "qty_display": ""
+            "qty_display": "8"
           }
         },
-        "total_qty_display": "",
-        "math_mode": "none"
+        "total_qty_display": "8",
+        "math_mode": "single"
       },
       {
-        "canonical_name": "Beef",
-        "norm": "beef",
+        "canonical_name": "Bone-in short ribs",
+        "norm": "bone-in short rib",
         "occurrences": [
           {
-            "day": "Thursday",
-            "dish": "Egg Roll in a Bowl",
-            "qty_str": "1 lb",
+            "day": "Monday",
+            "dish": "Korean Beef Stew",
+            "qty_str": "1 1/2-2 lb",
             "qty_parsed": [
-              1.0,
+              1.75,
               "lb"
             ]
           }
@@ -1299,7 +2804,62 @@
         "stores": [
           "Costco"
         ],
-        "category": "Meat-Beef",
+        "category": "Unknown",
+        "type": "meat",
+        "matched_routing": true,
+        "is_countable": false,
+        "user_routed": true,
+        "use_count": 1,
+        "days": [
+          "Monday"
+        ],
+        "dishes": [
+          "Korean Beef Stew"
+        ],
+        "dishes_with_days": [
+          "Korean Beef Stew (Mon)"
+        ],
+        "trip": "Mon",
+        "icon": "🥩",
+        "per_trip": {
+          "Mon": {
+            "uses": 1,
+            "days": [
+              "Monday"
+            ],
+            "dishes": [
+              "Korean Beef Stew"
+            ],
+            "qty_display": "1.75 lb"
+          },
+          "Wed": {
+            "uses": 0,
+            "days": [],
+            "dishes": [],
+            "qty_display": ""
+          }
+        },
+        "total_qty_display": "1.75 lb",
+        "math_mode": "summed"
+      },
+      {
+        "canonical_name": "Chicken",
+        "norm": "chicken",
+        "occurrences": [
+          {
+            "day": "Thursday",
+            "dish": "Chicken, Tofu & Cabbage Udon Noodles",
+            "qty_str": null,
+            "qty_parsed": [
+              null,
+              null
+            ]
+          }
+        ],
+        "stores": [
+          "Costco"
+        ],
+        "category": "Meat-Poultry",
         "type": "meat",
         "matched_routing": true,
         "is_countable": false,
@@ -1309,10 +2869,10 @@
           "Thursday"
         ],
         "dishes": [
-          "Egg Roll in a Bowl"
+          "Chicken, Tofu & Cabbage Udon Noodles"
         ],
         "dishes_with_days": [
-          "Egg Roll in a Bowl (Thu)"
+          "Chicken, Tofu & Cabbage Udon Noodles (Thu)"
         ],
         "trip": "Wed",
         "icon": "🥩",
@@ -1329,76 +2889,21 @@
               "Thursday"
             ],
             "dishes": [
-              "Egg Roll in a Bowl"
+              "Chicken, Tofu & Cabbage Udon Noodles"
             ],
-            "qty_display": "1 lb"
-          }
-        },
-        "total_qty_display": "1 lb",
-        "math_mode": "summed"
-      },
-      {
-        "canonical_name": "Boneless skinless chicken breasts",
-        "norm": "boneless skinless chicken breast",
-        "occurrences": [
-          {
-            "day": "Weekend",
-            "dish": "Mediterranean Bowl with Lemon-Herb Chicken",
-            "qty_str": "3",
-            "qty_parsed": [
-              3.0,
-              ""
-            ]
-          }
-        ],
-        "stores": [
-          "Costco"
-        ],
-        "category": "Meat-Poultry",
-        "type": "meat",
-        "matched_routing": true,
-        "is_countable": true,
-        "user_routed": false,
-        "use_count": 1,
-        "days": [
-          "Weekend"
-        ],
-        "dishes": [
-          "Mediterranean Bowl with Lemon-Herb Chicken"
-        ],
-        "dishes_with_days": [
-          "Mediterranean Bowl with Lemon-Herb Chicken (Sat)"
-        ],
-        "trip": "Wed",
-        "icon": "🥩",
-        "per_trip": {
-          "Mon": {
-            "uses": 0,
-            "days": [],
-            "dishes": [],
             "qty_display": ""
-          },
-          "Wed": {
-            "uses": 1,
-            "days": [
-              "Weekend"
-            ],
-            "dishes": [
-              "Mediterranean Bowl with Lemon-Herb Chicken"
-            ],
-            "qty_display": "3"
           }
         },
-        "total_qty_display": "3",
-        "math_mode": "multiplied"
+        "total_qty_display": "",
+        "math_mode": "none"
       },
       {
-        "canonical_name": "Chicken Breast",
+        "canonical_name": "Chicken breast",
         "norm": "chicken breast",
         "occurrences": [
           {
             "day": "Wednesday",
-            "dish": "Chicken Skewers - Grilled or Baked",
+            "dish": "Chicken lettuce Cups & Cucumber",
             "qty_str": "2-3",
             "qty_parsed": [
               2.5,
@@ -1419,10 +2924,10 @@
           "Wednesday"
         ],
         "dishes": [
-          "Chicken Skewers - Grilled or Baked"
+          "Chicken lettuce Cups & Cucumber"
         ],
         "dishes_with_days": [
-          "Chicken Skewers - Grilled or Baked (Wed)"
+          "Chicken lettuce Cups & Cucumber (Wed)"
         ],
         "trip": "Mon",
         "icon": "🥩",
@@ -1433,7 +2938,7 @@
               "Wednesday"
             ],
             "dishes": [
-              "Chicken Skewers - Grilled or Baked"
+              "Chicken lettuce Cups & Cucumber"
             ],
             "qty_display": "3"
           },
@@ -1448,236 +2953,16 @@
         "math_mode": "multiplied"
       },
       {
-        "canonical_name": "Kalamata olives",
-        "norm": "kalamata olive",
+        "canonical_name": "Chuck roast",
+        "norm": "chuck roast",
         "occurrences": [
           {
-            "day": "Weekend",
-            "dish": "Mediterranean Bowl with Lemon-Herb Chicken",
-            "qty_str": "1/2 cup",
+            "day": "Monday",
+            "dish": "Korean Beef Stew",
+            "qty_str": "1 1/2-2 lb",
             "qty_parsed": [
-              0.5,
-              "cup"
-            ]
-          }
-        ],
-        "stores": [
-          "Costco"
-        ],
-        "category": "Unknown",
-        "type": "unknown",
-        "matched_routing": true,
-        "is_countable": false,
-        "user_routed": true,
-        "use_count": 1,
-        "days": [
-          "Weekend"
-        ],
-        "dishes": [
-          "Mediterranean Bowl with Lemon-Herb Chicken"
-        ],
-        "dishes_with_days": [
-          "Mediterranean Bowl with Lemon-Herb Chicken (Sat)"
-        ],
-        "trip": "Wed",
-        "icon": "❓",
-        "per_trip": {
-          "Mon": {
-            "uses": 0,
-            "days": [],
-            "dishes": [],
-            "qty_display": ""
-          },
-          "Wed": {
-            "uses": 1,
-            "days": [
-              "Weekend"
-            ],
-            "dishes": [
-              "Mediterranean Bowl with Lemon-Herb Chicken"
-            ],
-            "qty_display": "0.5 cup"
-          }
-        },
-        "total_qty_display": "0.5 cup",
-        "math_mode": "summed"
-      },
-      {
-        "canonical_name": "Packs Kevin's teriyaki sauce",
-        "norm": "pack kevin s teriyaki sauce",
-        "occurrences": [
-          {
-            "day": "Thursday",
-            "dish": "Egg Roll in a Bowl",
-            "qty_str": "2",
-            "qty_parsed": [
-              2.0,
-              ""
-            ]
-          }
-        ],
-        "stores": [
-          "Costco"
-        ],
-        "category": "Pantry-Staple",
-        "type": "shelf",
-        "matched_routing": true,
-        "is_countable": false,
-        "user_routed": false,
-        "use_count": 1,
-        "days": [
-          "Thursday"
-        ],
-        "dishes": [
-          "Egg Roll in a Bowl"
-        ],
-        "dishes_with_days": [
-          "Egg Roll in a Bowl (Thu)"
-        ],
-        "trip": "Mon",
-        "icon": "🥫",
-        "per_trip": {
-          "Mon": {
-            "uses": 1,
-            "days": [
-              "Thursday"
-            ],
-            "dishes": [
-              "Egg Roll in a Bowl"
-            ],
-            "qty_display": "2"
-          },
-          "Wed": {
-            "uses": 0,
-            "days": [],
-            "dishes": [],
-            "qty_display": ""
-          }
-        },
-        "total_qty_display": "2",
-        "math_mode": "single"
-      },
-      {
-        "canonical_name": "Quinoa",
-        "norm": "quinoa",
-        "occurrences": [
-          {
-            "day": "Weekend",
-            "dish": "Mediterranean Bowl with Lemon-Herb Chicken",
-            "qty_str": "1.5 cups",
-            "qty_parsed": [
-              1.5,
-              "cups"
-            ]
-          }
-        ],
-        "stores": [
-          "Costco"
-        ],
-        "category": "Pantry-Staple",
-        "type": "shelf",
-        "matched_routing": true,
-        "is_countable": false,
-        "user_routed": false,
-        "use_count": 1,
-        "days": [
-          "Weekend"
-        ],
-        "dishes": [
-          "Mediterranean Bowl with Lemon-Herb Chicken"
-        ],
-        "dishes_with_days": [
-          "Mediterranean Bowl with Lemon-Herb Chicken (Sat)"
-        ],
-        "trip": "Mon",
-        "icon": "🥫",
-        "per_trip": {
-          "Mon": {
-            "uses": 1,
-            "days": [
-              "Weekend"
-            ],
-            "dishes": [
-              "Mediterranean Bowl with Lemon-Herb Chicken"
-            ],
-            "qty_display": "1.5 cups"
-          },
-          "Wed": {
-            "uses": 0,
-            "days": [],
-            "dishes": [],
-            "qty_display": ""
-          }
-        },
-        "total_qty_display": "1.5 cups",
-        "math_mode": "summed"
-      },
-      {
-        "canonical_name": "Regular sweet potatoes",
-        "norm": "regular potato",
-        "occurrences": [
-          {
-            "day": "Wednesday",
-            "dish": "Sweet potatoes",
-            "qty_str": null,
-            "qty_parsed": [
-              null,
-              null
-            ]
-          }
-        ],
-        "stores": [
-          "Costco"
-        ],
-        "category": "Produce-Vegetable",
-        "type": "fresh",
-        "matched_routing": true,
-        "is_countable": false,
-        "user_routed": false,
-        "use_count": 1,
-        "days": [
-          "Wednesday"
-        ],
-        "dishes": [
-          "Sweet potatoes"
-        ],
-        "dishes_with_days": [
-          "Sweet potatoes (Wed)"
-        ],
-        "trip": "Mon",
-        "icon": "🥬",
-        "per_trip": {
-          "Mon": {
-            "uses": 1,
-            "days": [
-              "Wednesday"
-            ],
-            "dishes": [
-              "Sweet potatoes"
-            ],
-            "qty_display": ""
-          },
-          "Wed": {
-            "uses": 0,
-            "days": [],
-            "dishes": [],
-            "qty_display": ""
-          }
-        },
-        "total_qty_display": "",
-        "math_mode": "none"
-      },
-      {
-        "canonical_name": "Salmon fillets",
-        "norm": "salmon fillet",
-        "occurrences": [
-          {
-            "day": "Friday",
-            "dish": "🐟 Sheet-Pan Salmon + Roasted Veggies",
-            "qty_str": null,
-            "qty_parsed": [
-              null,
-              null
+              1.75,
+              "lb"
             ]
           }
         ],
@@ -1691,16 +2976,293 @@
         "user_routed": true,
         "use_count": 1,
         "days": [
+          "Monday"
+        ],
+        "dishes": [
+          "Korean Beef Stew"
+        ],
+        "dishes_with_days": [
+          "Korean Beef Stew (Mon)"
+        ],
+        "trip": "Mon",
+        "icon": "🥩",
+        "per_trip": {
+          "Mon": {
+            "uses": 1,
+            "days": [
+              "Monday"
+            ],
+            "dishes": [
+              "Korean Beef Stew"
+            ],
+            "qty_display": "1.75 lb"
+          },
+          "Wed": {
+            "uses": 0,
+            "days": [],
+            "dishes": [],
+            "qty_display": ""
+          }
+        },
+        "total_qty_display": "1.75 lb",
+        "math_mode": "summed"
+      },
+      {
+        "canonical_name": "Frozen edamame in pods",
+        "norm": "edamame in pod",
+        "occurrences": [
+          {
+            "day": "Weekend",
+            "dish": "Edamame",
+            "qty_str": "1 lb",
+            "qty_parsed": [
+              1.0,
+              "lb"
+            ]
+          }
+        ],
+        "stores": [
+          "Costco"
+        ],
+        "category": "Frozen",
+        "type": "shelf",
+        "matched_routing": true,
+        "is_countable": false,
+        "user_routed": false,
+        "use_count": 1,
+        "days": [
+          "Weekend"
+        ],
+        "dishes": [
+          "Edamame"
+        ],
+        "dishes_with_days": [
+          "Edamame (Sat)"
+        ],
+        "trip": "Mon",
+        "icon": "🥫",
+        "per_trip": {
+          "Mon": {
+            "uses": 1,
+            "days": [
+              "Weekend"
+            ],
+            "dishes": [
+              "Edamame"
+            ],
+            "qty_display": "1 lb"
+          },
+          "Wed": {
+            "uses": 0,
+            "days": [],
+            "dishes": [],
+            "qty_display": ""
+          }
+        },
+        "total_qty_display": "1 lb",
+        "math_mode": "summed"
+      },
+      {
+        "canonical_name": "Green Chili Salsa",
+        "norm": "green chili salsa",
+        "occurrences": [
+          {
+            "day": "Tuesday",
+            "dish": "Tacos",
+            "qty_str": null,
+            "qty_parsed": [
+              null,
+              null
+            ]
+          }
+        ],
+        "stores": [
+          "Costco"
+        ],
+        "category": "Unknown",
+        "type": "fresh",
+        "matched_routing": true,
+        "is_countable": false,
+        "user_routed": true,
+        "use_count": 1,
+        "days": [
+          "Tuesday"
+        ],
+        "dishes": [
+          "Tacos"
+        ],
+        "dishes_with_days": [
+          "Tacos (Tue)"
+        ],
+        "trip": "Mon",
+        "icon": "🥬",
+        "per_trip": {
+          "Mon": {
+            "uses": 1,
+            "days": [
+              "Tuesday"
+            ],
+            "dishes": [
+              "Tacos"
+            ],
+            "qty_display": ""
+          },
+          "Wed": {
+            "uses": 0,
+            "days": [],
+            "dishes": [],
+            "qty_display": ""
+          }
+        },
+        "total_qty_display": "",
+        "math_mode": "none"
+      },
+      {
+        "canonical_name": "Hamburger",
+        "norm": "hamburger",
+        "occurrences": [
+          {
+            "day": "Tuesday",
+            "dish": "Tacos",
+            "qty_str": "2 lb",
+            "qty_parsed": [
+              2.0,
+              "lb"
+            ]
+          }
+        ],
+        "stores": [
+          "Costco"
+        ],
+        "category": "Unknown",
+        "type": "meat",
+        "matched_routing": true,
+        "is_countable": false,
+        "user_routed": true,
+        "use_count": 1,
+        "days": [
+          "Tuesday"
+        ],
+        "dishes": [
+          "Tacos"
+        ],
+        "dishes_with_days": [
+          "Tacos (Tue)"
+        ],
+        "trip": "Mon",
+        "icon": "🥩",
+        "per_trip": {
+          "Mon": {
+            "uses": 1,
+            "days": [
+              "Tuesday"
+            ],
+            "dishes": [
+              "Tacos"
+            ],
+            "qty_display": "2 lb"
+          },
+          "Wed": {
+            "uses": 0,
+            "days": [],
+            "dishes": [],
+            "qty_display": ""
+          }
+        },
+        "total_qty_display": "2 lb",
+        "math_mode": "summed"
+      }
+    ],
+    "Sam’s Club": [
+      {
+        "canonical_name": "Black Olives",
+        "norm": "black olive",
+        "occurrences": [
+          {
+            "day": "Tuesday",
+            "dish": "Tacos",
+            "qty_str": "1 can",
+            "qty_parsed": [
+              1.0,
+              "can"
+            ]
+          }
+        ],
+        "stores": [
+          "Sam’s Club"
+        ],
+        "category": "Pantry-Staple",
+        "type": "shelf",
+        "matched_routing": true,
+        "is_countable": false,
+        "user_routed": false,
+        "use_count": 1,
+        "days": [
+          "Tuesday"
+        ],
+        "dishes": [
+          "Tacos"
+        ],
+        "dishes_with_days": [
+          "Tacos (Tue)"
+        ],
+        "trip": "Mon",
+        "icon": "🥫",
+        "per_trip": {
+          "Mon": {
+            "uses": 1,
+            "days": [
+              "Tuesday"
+            ],
+            "dishes": [
+              "Tacos"
+            ],
+            "qty_display": "1 can"
+          },
+          "Wed": {
+            "uses": 0,
+            "days": [],
+            "dishes": [],
+            "qty_display": ""
+          }
+        },
+        "total_qty_display": "1 can",
+        "math_mode": "summed"
+      },
+      {
+        "canonical_name": "Burger buns",
+        "norm": "burger bun",
+        "occurrences": [
+          {
+            "day": "Friday",
+            "dish": "Smoked Burgers",
+            "qty_str": "8",
+            "qty_parsed": [
+              8.0,
+              ""
+            ]
+          }
+        ],
+        "stores": [
+          "Sam’s Club"
+        ],
+        "category": "Unknown",
+        "type": "unknown",
+        "matched_routing": true,
+        "is_countable": false,
+        "user_routed": true,
+        "use_count": 1,
+        "days": [
           "Friday"
         ],
         "dishes": [
-          "🐟 Sheet-Pan Salmon + Roasted Veggies"
+          "Smoked Burgers"
         ],
         "dishes_with_days": [
-          "🐟 Sheet-Pan Salmon + Roasted Veggies (Fri)"
+          "Smoked Burgers (Fri)"
         ],
         "trip": "Wed",
-        "icon": "🥩",
+        "icon": "❓",
         "per_trip": {
           "Mon": {
             "uses": 0,
@@ -1714,27 +3276,91 @@
               "Friday"
             ],
             "dishes": [
-              "🐟 Sheet-Pan Salmon + Roasted Veggies"
+              "Smoked Burgers"
             ],
-            "qty_display": ""
+            "qty_display": "8"
           }
         },
-        "total_qty_display": "",
-        "math_mode": "none"
-      }
-    ],
-    "888 Market / Pan Asia": [
+        "total_qty_display": "8",
+        "math_mode": "single"
+      },
       {
-        "canonical_name": "Chinese vinegar",
-        "norm": "chinese vinegar",
+        "canonical_name": "Fuji apples",
+        "norm": "fuji apple",
         "occurrences": [
           {
             "day": "Thursday",
-            "dish": "Scallion Pancakes",
+            "dish": "Apple Salad",
             "qty_str": "2",
             "qty_parsed": [
               2.0,
               ""
+            ]
+          }
+        ],
+        "stores": [
+          "Sam’s Club"
+        ],
+        "category": "Produce-Fruit",
+        "type": "fresh",
+        "matched_routing": true,
+        "is_countable": true,
+        "user_routed": false,
+        "use_count": 1,
+        "days": [
+          "Thursday"
+        ],
+        "dishes": [
+          "Apple Salad"
+        ],
+        "dishes_with_days": [
+          "Apple Salad (Thu)"
+        ],
+        "trip": "Wed",
+        "icon": "🥬",
+        "per_trip": {
+          "Mon": {
+            "uses": 0,
+            "days": [],
+            "dishes": [],
+            "qty_display": ""
+          },
+          "Wed": {
+            "uses": 1,
+            "days": [
+              "Thursday"
+            ],
+            "dishes": [
+              "Apple Salad"
+            ],
+            "qty_display": "2"
+          }
+        },
+        "total_qty_display": "2",
+        "math_mode": "multiplied"
+      }
+    ],
+    "888 Market / Pan Asia": [
+      {
+        "canonical_name": "Chinese Vinegar",
+        "norm": "chinese vinegar",
+        "occurrences": [
+          {
+            "day": "Wednesday",
+            "dish": "Chicken lettuce Cups & Cucumber",
+            "qty_str": "1 tsp",
+            "qty_parsed": [
+              1.0,
+              "tsp"
+            ]
+          },
+          {
+            "day": "Wednesday",
+            "dish": "Chicken lettuce Cups & Cucumber",
+            "qty_str": "1 tsp",
+            "qty_parsed": [
+              1.0,
+              "tsp"
             ]
           }
         ],
@@ -1746,83 +3372,28 @@
         "matched_routing": true,
         "is_countable": false,
         "user_routed": true,
-        "use_count": 1,
-        "days": [
-          "Thursday"
-        ],
-        "dishes": [
-          "Scallion Pancakes"
-        ],
-        "dishes_with_days": [
-          "Scallion Pancakes (Thu)"
-        ],
-        "trip": "Wed",
-        "icon": "❓",
-        "per_trip": {
-          "Mon": {
-            "uses": 0,
-            "days": [],
-            "dishes": [],
-            "qty_display": ""
-          },
-          "Wed": {
-            "uses": 1,
-            "days": [
-              "Thursday"
-            ],
-            "dishes": [
-              "Scallion Pancakes"
-            ],
-            "qty_display": "2"
-          }
-        },
-        "total_qty_display": "2",
-        "math_mode": "single"
-      },
-      {
-        "canonical_name": "Gai Lan",
-        "norm": "gai lan",
-        "occurrences": [
-          {
-            "day": "Wednesday",
-            "dish": "Gai lan",
-            "qty_str": "1",
-            "qty_parsed": [
-              1.0,
-              ""
-            ]
-          }
-        ],
-        "stores": [
-          "888 Market / Pan Asia"
-        ],
-        "category": "Produce-Vegetable",
-        "type": "fresh",
-        "matched_routing": true,
-        "is_countable": false,
-        "user_routed": false,
-        "use_count": 1,
+        "use_count": 2,
         "days": [
           "Wednesday"
         ],
         "dishes": [
-          "Gai lan"
+          "Chicken lettuce Cups & Cucumber"
         ],
         "dishes_with_days": [
-          "Gai lan (Wed)"
+          "Chicken lettuce Cups & Cucumber (Wed)"
         ],
         "trip": "Mon",
-        "icon": "🥬",
+        "icon": "❓",
         "per_trip": {
           "Mon": {
-            "uses": 1,
+            "uses": 2,
             "days": [
               "Wednesday"
             ],
             "dishes": [
-              "Gai lan"
+              "Chicken lettuce Cups & Cucumber"
             ],
-            "qty_display": "1"
+            "qty_display": "2 tsp"
           },
           "Wed": {
             "uses": 0,
@@ -1831,130 +3402,20 @@
             "qty_display": ""
           }
         },
-        "total_qty_display": "1",
-        "math_mode": "single"
+        "total_qty_display": "2 tsp",
+        "math_mode": "summed"
       },
       {
-        "canonical_name": "Glass noodles",
-        "norm": "glass noodle",
+        "canonical_name": "Coconut cream",
+        "norm": "coconut cream",
         "occurrences": [
           {
-            "day": "Thursday",
-            "dish": "Egg Roll in a Bowl",
-            "qty_str": null,
+            "day": "Wednesday",
+            "dish": "Chicken lettuce Cups & Cucumber",
+            "qty_str": "1/2 C",
             "qty_parsed": [
-              null,
-              null
-            ]
-          }
-        ],
-        "stores": [
-          "888 Market / Pan Asia"
-        ],
-        "category": "Pantry",
-        "type": "unknown",
-        "matched_routing": true,
-        "is_countable": false,
-        "user_routed": false,
-        "use_count": 1,
-        "days": [
-          "Thursday"
-        ],
-        "dishes": [
-          "Egg Roll in a Bowl"
-        ],
-        "dishes_with_days": [
-          "Egg Roll in a Bowl (Thu)"
-        ],
-        "trip": "Wed",
-        "icon": "❓",
-        "per_trip": {
-          "Mon": {
-            "uses": 0,
-            "days": [],
-            "dishes": [],
-            "qty_display": ""
-          },
-          "Wed": {
-            "uses": 1,
-            "days": [
-              "Thursday"
-            ],
-            "dishes": [
-              "Egg Roll in a Bowl"
-            ],
-            "qty_display": ""
-          }
-        },
-        "total_qty_display": "",
-        "math_mode": "none"
-      },
-      {
-        "canonical_name": "Scallion pancakes",
-        "norm": "scallion pancake",
-        "occurrences": [
-          {
-            "day": "Thursday",
-            "dish": "Scallion Pancakes",
-            "qty_str": "2",
-            "qty_parsed": [
-              2.0,
-              ""
-            ]
-          }
-        ],
-        "stores": [
-          "888 Market / Pan Asia"
-        ],
-        "category": "Frozen",
-        "type": "fresh",
-        "matched_routing": true,
-        "is_countable": true,
-        "user_routed": false,
-        "use_count": 1,
-        "days": [
-          "Thursday"
-        ],
-        "dishes": [
-          "Scallion Pancakes"
-        ],
-        "dishes_with_days": [
-          "Scallion Pancakes (Thu)"
-        ],
-        "trip": "Wed",
-        "icon": "🥬",
-        "per_trip": {
-          "Mon": {
-            "uses": 0,
-            "days": [],
-            "dishes": [],
-            "qty_display": ""
-          },
-          "Wed": {
-            "uses": 1,
-            "days": [
-              "Thursday"
-            ],
-            "dishes": [
-              "Scallion Pancakes"
-            ],
-            "qty_display": "2"
-          }
-        },
-        "total_qty_display": "2",
-        "math_mode": "multiplied"
-      },
-      {
-        "canonical_name": "White rice",
-        "norm": "white rice",
-        "occurrences": [
-          {
-            "day": "Weekend",
-            "dish": "Mediterranean Bowl with Lemon-Herb Chicken",
-            "qty_str": "1.5 cups",
-            "qty_parsed": [
-              1.5,
-              "cups"
+              0.5,
+              "c"
             ]
           }
         ],
@@ -1968,13 +3429,13 @@
         "user_routed": false,
         "use_count": 1,
         "days": [
-          "Weekend"
+          "Wednesday"
         ],
         "dishes": [
-          "Mediterranean Bowl with Lemon-Herb Chicken"
+          "Chicken lettuce Cups & Cucumber"
         ],
         "dishes_with_days": [
-          "Mediterranean Bowl with Lemon-Herb Chicken (Sat)"
+          "Chicken lettuce Cups & Cucumber (Wed)"
         ],
         "trip": "Mon",
         "icon": "🥫",
@@ -1982,12 +3443,12 @@
           "Mon": {
             "uses": 1,
             "days": [
-              "Weekend"
+              "Wednesday"
             ],
             "dishes": [
-              "Mediterranean Bowl with Lemon-Herb Chicken"
+              "Chicken lettuce Cups & Cucumber"
             ],
-            "qty_display": "1.5 cups"
+            "qty_display": "1/2 C"
           },
           "Wed": {
             "uses": 0,
@@ -1996,16 +3457,137 @@
             "qty_display": ""
           }
         },
-        "total_qty_display": "1.5 cups",
+        "total_qty_display": "1/2 C",
+        "math_mode": "single"
+      },
+      {
+        "canonical_name": "Lime",
+        "norm": "lime",
+        "occurrences": [
+          {
+            "day": "Tuesday",
+            "dish": "Guacamole **Make in AM**",
+            "qty_str": null,
+            "qty_parsed": [
+              null,
+              null
+            ]
+          }
+        ],
+        "stores": [
+          "888 Market / Pan Asia"
+        ],
+        "category": "Produce-Fruit",
+        "type": "fresh",
+        "matched_routing": true,
+        "is_countable": true,
+        "user_routed": false,
+        "use_count": 1,
+        "days": [
+          "Tuesday"
+        ],
+        "dishes": [
+          "Guacamole **Make in AM**"
+        ],
+        "dishes_with_days": [
+          "Guacamole **Make in AM** (Tue)"
+        ],
+        "trip": "Mon",
+        "icon": "🥬",
+        "per_trip": {
+          "Mon": {
+            "uses": 1,
+            "days": [
+              "Tuesday"
+            ],
+            "dishes": [
+              "Guacamole **Make in AM**"
+            ],
+            "qty_display": "1"
+          },
+          "Wed": {
+            "uses": 0,
+            "days": [],
+            "dishes": [],
+            "qty_display": ""
+          }
+        },
+        "total_qty_display": "1",
+        "math_mode": "multiplied"
+      },
+      {
+        "canonical_name": "Rice",
+        "norm": "rice",
+        "occurrences": [
+          {
+            "day": "Monday",
+            "dish": "🍚 Rice (Simple)",
+            "qty_str": "5 cups",
+            "qty_parsed": [
+              5.0,
+              "cups"
+            ]
+          },
+          {
+            "day": "Wednesday",
+            "dish": "🍚 Rice (Simple)",
+            "qty_str": "5 cups",
+            "qty_parsed": [
+              5.0,
+              "cups"
+            ]
+          }
+        ],
+        "stores": [
+          "888 Market / Pan Asia"
+        ],
+        "category": "Pantry-Staple",
+        "type": "shelf",
+        "matched_routing": true,
+        "is_countable": false,
+        "user_routed": false,
+        "use_count": 2,
+        "days": [
+          "Monday",
+          "Wednesday"
+        ],
+        "dishes": [
+          "🍚 Rice (Simple)"
+        ],
+        "dishes_with_days": [
+          "🍚 Rice (Simple) (Mon, Wed)"
+        ],
+        "trip": "Mon",
+        "icon": "🥫",
+        "per_trip": {
+          "Mon": {
+            "uses": 2,
+            "days": [
+              "Monday",
+              "Wednesday"
+            ],
+            "dishes": [
+              "🍚 Rice (Simple)"
+            ],
+            "qty_display": "10 cups"
+          },
+          "Wed": {
+            "uses": 0,
+            "days": [],
+            "dishes": [],
+            "qty_display": ""
+          }
+        },
+        "total_qty_display": "10 cups",
         "math_mode": "summed"
       },
       {
-        "canonical_name": "Wooden",
-        "norm": "wooden",
+        "canonical_name": "Rice vermicelli noodles",
+        "norm": "rice vermicelli noodle",
         "occurrences": [
           {
             "day": "Wednesday",
-            "dish": "Chicken Skewers - Grilled or Baked",
+            "dish": "Chicken lettuce Cups & Cucumber",
             "qty_str": null,
             "qty_parsed": [
               null,
@@ -2026,10 +3608,10 @@
           "Wednesday"
         ],
         "dishes": [
-          "Chicken Skewers - Grilled or Baked"
+          "Chicken lettuce Cups & Cucumber"
         ],
         "dishes_with_days": [
-          "Chicken Skewers - Grilled or Baked (Wed)"
+          "Chicken lettuce Cups & Cucumber (Wed)"
         ],
         "trip": "Mon",
         "icon": "❓",
@@ -2040,7 +3622,121 @@
               "Wednesday"
             ],
             "dishes": [
-              "Chicken Skewers - Grilled or Baked"
+              "Chicken lettuce Cups & Cucumber"
+            ],
+            "qty_display": ""
+          },
+          "Wed": {
+            "uses": 0,
+            "days": [],
+            "dishes": [],
+            "qty_display": ""
+          }
+        },
+        "total_qty_display": "",
+        "math_mode": "none"
+      }
+    ],
+    "Walmart": [
+      {
+        "canonical_name": "Mi Rancho Organic Yellow Corn Tortilla",
+        "norm": "mi rancho yellow corn tortilla",
+        "occurrences": [
+          {
+            "day": "Tuesday",
+            "dish": "Tacos",
+            "qty_str": null,
+            "qty_parsed": [
+              null,
+              null
+            ]
+          }
+        ],
+        "stores": [
+          "Walmart"
+        ],
+        "category": "Unknown",
+        "type": "fresh",
+        "matched_routing": true,
+        "is_countable": true,
+        "user_routed": true,
+        "use_count": 1,
+        "days": [
+          "Tuesday"
+        ],
+        "dishes": [
+          "Tacos"
+        ],
+        "dishes_with_days": [
+          "Tacos (Tue)"
+        ],
+        "trip": "Mon",
+        "icon": "🥬",
+        "per_trip": {
+          "Mon": {
+            "uses": 1,
+            "days": [
+              "Tuesday"
+            ],
+            "dishes": [
+              "Tacos"
+            ],
+            "qty_display": "1"
+          },
+          "Wed": {
+            "uses": 0,
+            "days": [],
+            "dishes": [],
+            "qty_display": ""
+          }
+        },
+        "total_qty_display": "1",
+        "math_mode": "multiplied"
+      }
+    ],
+    "Amazon": [
+      {
+        "canonical_name": "Taco Seasoning",
+        "norm": "taco seasoning",
+        "occurrences": [
+          {
+            "day": "Tuesday",
+            "dish": "Tacos",
+            "qty_str": null,
+            "qty_parsed": [
+              null,
+              null
+            ]
+          }
+        ],
+        "stores": [
+          "Amazon"
+        ],
+        "category": "Unknown",
+        "type": "unknown",
+        "matched_routing": true,
+        "is_countable": false,
+        "user_routed": true,
+        "use_count": 1,
+        "days": [
+          "Tuesday"
+        ],
+        "dishes": [
+          "Tacos"
+        ],
+        "dishes_with_days": [
+          "Tacos (Tue)"
+        ],
+        "trip": "Mon",
+        "icon": "❓",
+        "per_trip": {
+          "Mon": {
+            "uses": 1,
+            "days": [
+              "Tuesday"
+            ],
+            "dishes": [
+              "Tacos"
             ],
             "qty_display": ""
           },
@@ -2058,12 +3754,237 @@
   },
   "multi_store": [
     {
-      "canonical_name": "Broccoli",
-      "norm": "broccoli",
+      "canonical_name": "Cake mix",
+      "norm": "cake mix",
+      "occurrences": [
+        {
+          "day": "Tuesday",
+          "dish": "Andes Mint Cookies",
+          "qty_str": "15.25 ounces",
+          "qty_parsed": [
+            15.25,
+            "ounces"
+          ]
+        }
+      ],
+      "stores": [
+        "Walmart",
+        "Sam’s Club",
+        "Costco"
+      ],
+      "category": "Pantry-Staple",
+      "type": "shelf",
+      "matched_routing": true,
+      "is_countable": false,
+      "user_routed": false,
+      "use_count": 1,
+      "days": [
+        "Tuesday"
+      ],
+      "dishes": [
+        "Andes Mint Cookies"
+      ],
+      "dishes_with_days": [
+        "Andes Mint Cookies (Tue)"
+      ],
+      "trip": "Mon",
+      "icon": "🥫",
+      "per_trip": {
+        "Mon": {
+          "uses": 1,
+          "days": [
+            "Tuesday"
+          ],
+          "dishes": [
+            "Andes Mint Cookies"
+          ],
+          "qty_display": "15.25 ounces"
+        },
+        "Wed": {
+          "uses": 0,
+          "days": [],
+          "dishes": [],
+          "qty_display": ""
+        }
+      },
+      "total_qty_display": "15.25 ounces",
+      "math_mode": "summed"
+    },
+    {
+      "canonical_name": "Carrots",
+      "norm": "carrot",
+      "occurrences": [
+        {
+          "day": "Monday",
+          "dish": "Korean Beef Stew",
+          "qty_str": "1 lb",
+          "qty_parsed": [
+            1.0,
+            "lb"
+          ]
+        },
+        {
+          "day": "Wednesday",
+          "dish": "Chicken lettuce Cups & Cucumber",
+          "qty_str": "4-5",
+          "qty_parsed": [
+            4.5,
+            ""
+          ]
+        },
+        {
+          "day": "Thursday",
+          "dish": "Chicken, Tofu & Cabbage Udon Noodles",
+          "qty_str": null,
+          "qty_parsed": [
+            null,
+            null
+          ]
+        },
+        {
+          "day": "Thursday",
+          "dish": "Apple Salad",
+          "qty_str": "1 cup",
+          "qty_parsed": [
+            1.0,
+            "cup"
+          ]
+        },
+        {
+          "day": "Weekend",
+          "dish": "Chicken Tikka Marsala",
+          "qty_str": "1 cup",
+          "qty_parsed": [
+            1.0,
+            "cup"
+          ]
+        }
+      ],
+      "stores": [
+        "Sam’s Club",
+        "Costco"
+      ],
+      "category": "Produce-Vegetable",
+      "type": "fresh",
+      "matched_routing": true,
+      "is_countable": false,
+      "user_routed": false,
+      "use_count": 5,
+      "days": [
+        "Monday",
+        "Wednesday",
+        "Thursday",
+        "Weekend"
+      ],
+      "dishes": [
+        "Apple Salad",
+        "Chicken Tikka Marsala",
+        "Chicken lettuce Cups & Cucumber",
+        "Chicken, Tofu & Cabbage Udon Noodles",
+        "Korean Beef Stew"
+      ],
+      "dishes_with_days": [
+        "Apple Salad (Thu)",
+        "Chicken Tikka Marsala (Sat)",
+        "Chicken lettuce Cups & Cucumber (Wed)",
+        "Chicken, Tofu & Cabbage Udon Noodles (Thu)",
+        "Korean Beef Stew (Mon)"
+      ],
+      "trip": "Mon/Wed",
+      "icon": "🥬",
+      "per_trip": {
+        "Mon": {
+          "uses": 2,
+          "days": [
+            "Monday",
+            "Wednesday"
+          ],
+          "dishes": [
+            "Chicken lettuce Cups & Cucumber",
+            "Korean Beef Stew"
+          ],
+          "qty_display": "5.5 lb"
+        },
+        "Wed": {
+          "uses": 3,
+          "days": [
+            "Thursday",
+            "Weekend"
+          ],
+          "dishes": [
+            "Apple Salad",
+            "Chicken Tikka Marsala",
+            "Chicken, Tofu & Cabbage Udon Noodles"
+          ],
+          "qty_display": "2 cups"
+        }
+      },
+      "total_qty_display": "2 lb",
+      "math_mode": "summed"
+    },
+    {
+      "canonical_name": "Corn",
+      "norm": "corn",
+      "occurrences": [
+        {
+          "day": "Weekend",
+          "dish": "Garlic Turmeric Rice",
+          "qty_str": "1/4 cup",
+          "qty_parsed": [
+            0.25,
+            "cup"
+          ]
+        }
+      ],
+      "stores": [
+        "Sam’s Club",
+        "Whole Foods"
+      ],
+      "category": "Produce-Vegetable",
+      "type": "fresh",
+      "matched_routing": true,
+      "is_countable": true,
+      "user_routed": false,
+      "use_count": 1,
+      "days": [
+        "Weekend"
+      ],
+      "dishes": [
+        "Garlic Turmeric Rice"
+      ],
+      "dishes_with_days": [
+        "Garlic Turmeric Rice (Sat)"
+      ],
+      "trip": "Wed",
+      "icon": "🥬",
+      "per_trip": {
+        "Mon": {
+          "uses": 0,
+          "days": [],
+          "dishes": [],
+          "qty_display": ""
+        },
+        "Wed": {
+          "uses": 1,
+          "days": [
+            "Weekend"
+          ],
+          "dishes": [
+            "Garlic Turmeric Rice"
+          ],
+          "qty_display": "0.25 cup"
+        }
+      },
+      "total_qty_display": "0.25 cup",
+      "math_mode": "summed"
+    },
+    {
+      "canonical_name": "Pickles",
+      "norm": "pickle",
       "occurrences": [
         {
           "day": "Friday",
-          "dish": "🐟 Sheet-Pan Salmon + Roasted Veggies",
+          "dish": "Smoked Burgers",
           "qty_str": null,
           "qty_parsed": [
             null,
@@ -2075,7 +3996,7 @@
         "Costco",
         "Whole Foods"
       ],
-      "category": "Produce-Vegetable",
+      "category": "Dairy",
       "type": "fresh",
       "matched_routing": true,
       "is_countable": false,
@@ -2085,10 +4006,10 @@
         "Friday"
       ],
       "dishes": [
-        "🐟 Sheet-Pan Salmon + Roasted Veggies"
+        "Smoked Burgers"
       ],
       "dishes_with_days": [
-        "🐟 Sheet-Pan Salmon + Roasted Veggies (Fri)"
+        "Smoked Burgers (Fri)"
       ],
       "trip": "Wed",
       "icon": "🥬",
@@ -2105,7 +4026,7 @@
             "Friday"
           ],
           "dishes": [
-            "🐟 Sheet-Pan Salmon + Roasted Veggies"
+            "Smoked Burgers"
           ],
           "qty_display": ""
         }
@@ -2114,26 +4035,294 @@
       "math_mode": "none"
     },
     {
-      "canonical_name": "Carrots",
-      "norm": "carrot",
+      "canonical_name": "Sour Cream",
+      "norm": "sour cream",
       "occurrences": [
         {
-          "day": "Thursday",
-          "dish": "Egg Roll in a Bowl",
-          "qty_str": "4",
+          "day": "Tuesday",
+          "dish": "Tacos",
+          "qty_str": null,
           "qty_parsed": [
-            4.0,
-            ""
+            null,
+            null
           ]
         }
       ],
       "stores": [
         "Sam’s Club",
-        "Costco"
+        "Costco",
+        "Whole Foods"
       ],
-      "category": "Produce-Vegetable",
+      "category": "Dairy",
       "type": "fresh",
       "matched_routing": true,
+      "is_countable": false,
+      "user_routed": false,
+      "use_count": 1,
+      "days": [
+        "Tuesday"
+      ],
+      "dishes": [
+        "Tacos"
+      ],
+      "dishes_with_days": [
+        "Tacos (Tue)"
+      ],
+      "trip": "Mon",
+      "icon": "🥬",
+      "per_trip": {
+        "Mon": {
+          "uses": 1,
+          "days": [
+            "Tuesday"
+          ],
+          "dishes": [
+            "Tacos"
+          ],
+          "qty_display": ""
+        },
+        "Wed": {
+          "uses": 0,
+          "days": [],
+          "dishes": [],
+          "qty_display": ""
+        }
+      },
+      "total_qty_display": "",
+      "math_mode": "none"
+    }
+  ],
+  "no_store_match": [
+    {
+      "canonical_name": "▢ 30 Andes Mints",
+      "norm": "30 ande mint",
+      "occurrences": [
+        {
+          "day": "Tuesday",
+          "dish": "Andes Mint Cookies",
+          "qty_str": null,
+          "qty_parsed": [
+            null,
+            null
+          ]
+        }
+      ],
+      "stores": [],
+      "category": "Unknown",
+      "type": "fresh",
+      "matched_routing": false,
+      "is_countable": false,
+      "user_routed": false,
+      "use_count": 1,
+      "days": [
+        "Tuesday"
+      ],
+      "dishes": [
+        "Andes Mint Cookies"
+      ],
+      "dishes_with_days": [
+        "Andes Mint Cookies (Tue)"
+      ],
+      "trip": "Mon",
+      "icon": "🥬",
+      "per_trip": {
+        "Mon": {
+          "uses": 1,
+          "days": [
+            "Tuesday"
+          ],
+          "dishes": [
+            "Andes Mint Cookies"
+          ],
+          "qty_display": ""
+        },
+        "Wed": {
+          "uses": 0,
+          "days": [],
+          "dishes": [],
+          "qty_display": ""
+        }
+      },
+      "total_qty_display": "",
+      "math_mode": "none"
+    },
+    {
+      "canonical_name": "Balsamic",
+      "norm": "balsamic",
+      "occurrences": [
+        {
+          "day": "Friday",
+          "dish": "🥗 Simple Greens Salad",
+          "qty_str": "2",
+          "qty_parsed": [
+            2.0,
+            ""
+          ]
+        }
+      ],
+      "stores": [],
+      "category": "Unknown",
+      "type": "unknown",
+      "matched_routing": false,
+      "is_countable": false,
+      "user_routed": false,
+      "use_count": 1,
+      "days": [
+        "Friday"
+      ],
+      "dishes": [
+        "🥗 Simple Greens Salad"
+      ],
+      "dishes_with_days": [
+        "🥗 Simple Greens Salad (Fri)"
+      ],
+      "trip": "Wed",
+      "icon": "❓",
+      "per_trip": {
+        "Mon": {
+          "uses": 0,
+          "days": [],
+          "dishes": [],
+          "qty_display": ""
+        },
+        "Wed": {
+          "uses": 1,
+          "days": [
+            "Friday"
+          ],
+          "dishes": [
+            "🥗 Simple Greens Salad"
+          ],
+          "qty_display": "2"
+        }
+      },
+      "total_qty_display": "2",
+      "math_mode": "single"
+    },
+    {
+      "canonical_name": "Basmati rice",
+      "norm": "basmati rice",
+      "occurrences": [
+        {
+          "day": "Weekend",
+          "dish": "Garlic Turmeric Rice",
+          "qty_str": "1 1/2 cups",
+          "qty_parsed": [
+            1.5,
+            "cups"
+          ]
+        }
+      ],
+      "stores": [],
+      "category": "Unknown",
+      "type": "unknown",
+      "matched_routing": false,
+      "is_countable": false,
+      "user_routed": false,
+      "use_count": 1,
+      "days": [
+        "Weekend"
+      ],
+      "dishes": [
+        "Garlic Turmeric Rice"
+      ],
+      "dishes_with_days": [
+        "Garlic Turmeric Rice (Sat)"
+      ],
+      "trip": "Wed",
+      "icon": "❓",
+      "per_trip": {
+        "Mon": {
+          "uses": 0,
+          "days": [],
+          "dishes": [],
+          "qty_display": ""
+        },
+        "Wed": {
+          "uses": 1,
+          "days": [
+            "Weekend"
+          ],
+          "dishes": [
+            "Garlic Turmeric Rice"
+          ],
+          "qty_display": "1.5 cups"
+        }
+      },
+      "total_qty_display": "1.5 cups",
+      "math_mode": "summed"
+    },
+    {
+      "canonical_name": "Boneless",
+      "norm": "boneless",
+      "occurrences": [
+        {
+          "day": "Weekend",
+          "dish": "Chicken Tikka Marsala",
+          "qty_str": "1.5 lbs",
+          "qty_parsed": [
+            1.5,
+            "lbs"
+          ]
+        }
+      ],
+      "stores": [],
+      "category": "Unknown",
+      "type": "unknown",
+      "matched_routing": false,
+      "is_countable": false,
+      "user_routed": false,
+      "use_count": 1,
+      "days": [
+        "Weekend"
+      ],
+      "dishes": [
+        "Chicken Tikka Marsala"
+      ],
+      "dishes_with_days": [
+        "Chicken Tikka Marsala (Sat)"
+      ],
+      "trip": "Wed",
+      "icon": "❓",
+      "per_trip": {
+        "Mon": {
+          "uses": 0,
+          "days": [],
+          "dishes": [],
+          "qty_display": ""
+        },
+        "Wed": {
+          "uses": 1,
+          "days": [
+            "Weekend"
+          ],
+          "dishes": [
+            "Chicken Tikka Marsala"
+          ],
+          "qty_display": "1.5 lbs"
+        }
+      },
+      "total_qty_display": "1.5 lbs",
+      "math_mode": "summed"
+    },
+    {
+      "canonical_name": "Chinese (napa) cabbage: about 350 g",
+      "norm": "chinese cabbage 350 g",
+      "occurrences": [
+        {
+          "day": "Thursday",
+          "dish": "Chicken, Tofu & Cabbage Udon Noodles",
+          "qty_str": null,
+          "qty_parsed": [
+            null,
+            null
+          ]
+        }
+      ],
+      "stores": [],
+      "category": "Unknown",
+      "type": "fresh",
+      "matched_routing": false,
       "is_countable": false,
       "user_routed": false,
       "use_count": 1,
@@ -2141,10 +4330,10 @@
         "Thursday"
       ],
       "dishes": [
-        "Egg Roll in a Bowl"
+        "Chicken, Tofu & Cabbage Udon Noodles"
       ],
       "dishes_with_days": [
-        "Egg Roll in a Bowl (Thu)"
+        "Chicken, Tofu & Cabbage Udon Noodles (Thu)"
       ],
       "trip": "Wed",
       "icon": "🥬",
@@ -2161,233 +4350,1127 @@
             "Thursday"
           ],
           "dishes": [
-            "Egg Roll in a Bowl"
+            "Chicken, Tofu & Cabbage Udon Noodles"
           ],
-          "qty_display": "4"
+          "qty_display": ""
         }
       },
-      "total_qty_display": "4",
-      "math_mode": "single"
+      "total_qty_display": "",
+      "math_mode": "none"
+    },
+    {
+      "canonical_name": "Extra-firm tofu: 1 block",
+      "norm": "extra-firm tofu 1 block",
+      "occurrences": [
+        {
+          "day": "Thursday",
+          "dish": "Chicken, Tofu & Cabbage Udon Noodles",
+          "qty_str": null,
+          "qty_parsed": [
+            null,
+            null
+          ]
+        }
+      ],
+      "stores": [],
+      "category": "Unknown",
+      "type": "unknown",
+      "matched_routing": false,
+      "is_countable": false,
+      "user_routed": false,
+      "use_count": 1,
+      "days": [
+        "Thursday"
+      ],
+      "dishes": [
+        "Chicken, Tofu & Cabbage Udon Noodles"
+      ],
+      "dishes_with_days": [
+        "Chicken, Tofu & Cabbage Udon Noodles (Thu)"
+      ],
+      "trip": "Wed",
+      "icon": "❓",
+      "per_trip": {
+        "Mon": {
+          "uses": 0,
+          "days": [],
+          "dishes": [],
+          "qty_display": ""
+        },
+        "Wed": {
+          "uses": 1,
+          "days": [
+            "Thursday"
+          ],
+          "dishes": [
+            "Chicken, Tofu & Cabbage Udon Noodles"
+          ],
+          "qty_display": ""
+        }
+      },
+      "total_qty_display": "",
+      "math_mode": "none"
+    },
+    {
+      "canonical_name": "Freeze dried apples",
+      "norm": "freeze apple",
+      "occurrences": [
+        {
+          "day": "Thursday",
+          "dish": "Apple Salad",
+          "qty_str": "1/4 cup",
+          "qty_parsed": [
+            0.25,
+            "cup"
+          ]
+        }
+      ],
+      "stores": [],
+      "category": "Unknown",
+      "type": "unknown",
+      "matched_routing": false,
+      "is_countable": true,
+      "user_routed": false,
+      "use_count": 1,
+      "days": [
+        "Thursday"
+      ],
+      "dishes": [
+        "Apple Salad"
+      ],
+      "dishes_with_days": [
+        "Apple Salad (Thu)"
+      ],
+      "trip": "Wed",
+      "icon": "❓",
+      "per_trip": {
+        "Mon": {
+          "uses": 0,
+          "days": [],
+          "dishes": [],
+          "qty_display": ""
+        },
+        "Wed": {
+          "uses": 1,
+          "days": [
+            "Thursday"
+          ],
+          "dishes": [
+            "Apple Salad"
+          ],
+          "qty_display": "0.25 cup"
+        }
+      },
+      "total_qty_display": "0.25 cup",
+      "math_mode": "summed"
+    },
+    {
+      "canonical_name": "Guac seasoning",
+      "norm": "guac seasoning",
+      "occurrences": [
+        {
+          "day": "Tuesday",
+          "dish": "Guacamole **Make in AM**",
+          "qty_str": null,
+          "qty_parsed": [
+            null,
+            null
+          ]
+        }
+      ],
+      "stores": [],
+      "category": "Unknown",
+      "type": "unknown",
+      "matched_routing": false,
+      "is_countable": false,
+      "user_routed": false,
+      "use_count": 1,
+      "days": [
+        "Tuesday"
+      ],
+      "dishes": [
+        "Guacamole **Make in AM**"
+      ],
+      "dishes_with_days": [
+        "Guacamole **Make in AM** (Tue)"
+      ],
+      "trip": "Mon",
+      "icon": "❓",
+      "per_trip": {
+        "Mon": {
+          "uses": 1,
+          "days": [
+            "Tuesday"
+          ],
+          "dishes": [
+            "Guacamole **Make in AM**"
+          ],
+          "qty_display": ""
+        },
+        "Wed": {
+          "uses": 0,
+          "days": [],
+          "dishes": [],
+          "qty_display": ""
+        }
+      },
+      "total_qty_display": "",
+      "math_mode": "none"
+    },
+    {
+      "canonical_name": "Hoisin",
+      "norm": "hoisin",
+      "occurrences": [
+        {
+          "day": "Thursday",
+          "dish": "Chicken, Tofu & Cabbage Udon Noodles",
+          "qty_str": null,
+          "qty_parsed": [
+            null,
+            null
+          ]
+        }
+      ],
+      "stores": [],
+      "category": "Unknown",
+      "type": "unknown",
+      "matched_routing": false,
+      "is_countable": false,
+      "user_routed": false,
+      "use_count": 1,
+      "days": [
+        "Thursday"
+      ],
+      "dishes": [
+        "Chicken, Tofu & Cabbage Udon Noodles"
+      ],
+      "dishes_with_days": [
+        "Chicken, Tofu & Cabbage Udon Noodles (Thu)"
+      ],
+      "trip": "Wed",
+      "icon": "❓",
+      "per_trip": {
+        "Mon": {
+          "uses": 0,
+          "days": [],
+          "dishes": [],
+          "qty_display": ""
+        },
+        "Wed": {
+          "uses": 1,
+          "days": [
+            "Thursday"
+          ],
+          "dishes": [
+            "Chicken, Tofu & Cabbage Udon Noodles"
+          ],
+          "qty_display": ""
+        }
+      },
+      "total_qty_display": "",
+      "math_mode": "none"
+    },
+    {
+      "canonical_name": "Ingredients:",
+      "norm": "ingredient",
+      "occurrences": [
+        {
+          "day": "Weekend",
+          "dish": "Garlic Turmeric Rice",
+          "qty_str": null,
+          "qty_parsed": [
+            null,
+            null
+          ]
+        }
+      ],
+      "stores": [],
+      "category": "Unknown",
+      "type": "unknown",
+      "matched_routing": false,
+      "is_countable": false,
+      "user_routed": false,
+      "use_count": 1,
+      "days": [
+        "Weekend"
+      ],
+      "dishes": [
+        "Garlic Turmeric Rice"
+      ],
+      "dishes_with_days": [
+        "Garlic Turmeric Rice (Sat)"
+      ],
+      "trip": "Wed",
+      "icon": "❓",
+      "per_trip": {
+        "Mon": {
+          "uses": 0,
+          "days": [],
+          "dishes": [],
+          "qty_display": ""
+        },
+        "Wed": {
+          "uses": 1,
+          "days": [
+            "Weekend"
+          ],
+          "dishes": [
+            "Garlic Turmeric Rice"
+          ],
+          "qty_display": ""
+        }
+      },
+      "total_qty_display": "",
+      "math_mode": "none"
+    },
+    {
+      "canonical_name": "Italian herbs",
+      "norm": "italian herb",
+      "occurrences": [
+        {
+          "day": "Friday",
+          "dish": "🥔 Roasted Potato Wedges",
+          "qty_str": "1 tsp",
+          "qty_parsed": [
+            1.0,
+            "tsp"
+          ]
+        }
+      ],
+      "stores": [],
+      "category": "Unknown",
+      "type": "unknown",
+      "matched_routing": false,
+      "is_countable": false,
+      "user_routed": false,
+      "use_count": 1,
+      "days": [
+        "Friday"
+      ],
+      "dishes": [
+        "🥔 Roasted Potato Wedges"
+      ],
+      "dishes_with_days": [
+        "🥔 Roasted Potato Wedges (Fri)"
+      ],
+      "trip": "Wed",
+      "icon": "❓",
+      "per_trip": {
+        "Mon": {
+          "uses": 0,
+          "days": [],
+          "dishes": [],
+          "qty_display": ""
+        },
+        "Wed": {
+          "uses": 1,
+          "days": [
+            "Friday"
+          ],
+          "dishes": [
+            "🥔 Roasted Potato Wedges"
+          ],
+          "qty_display": "1 tsp"
+        }
+      },
+      "total_qty_display": "1 tsp",
+      "math_mode": "summed"
+    },
+    {
+      "canonical_name": "Jalapeño",
+      "norm": "jalapeno",
+      "occurrences": [
+        {
+          "day": "Tuesday",
+          "dish": "Pico",
+          "qty_str": null,
+          "qty_parsed": [
+            null,
+            null
+          ]
+        }
+      ],
+      "stores": [],
+      "category": "Unknown",
+      "type": "unknown",
+      "matched_routing": false,
+      "is_countable": true,
+      "user_routed": false,
+      "use_count": 1,
+      "days": [
+        "Tuesday"
+      ],
+      "dishes": [
+        "Pico"
+      ],
+      "dishes_with_days": [
+        "Pico (Tue)"
+      ],
+      "trip": "Mon",
+      "icon": "❓",
+      "per_trip": {
+        "Mon": {
+          "uses": 1,
+          "days": [
+            "Tuesday"
+          ],
+          "dishes": [
+            "Pico"
+          ],
+          "qty_display": "1"
+        },
+        "Wed": {
+          "uses": 0,
+          "days": [],
+          "dishes": [],
+          "qty_display": ""
+        }
+      },
+      "total_qty_display": "1",
+      "math_mode": "multiplied"
+    },
+    {
+      "canonical_name": "Toasted nuts",
+      "norm": "nut",
+      "occurrences": [
+        {
+          "day": "Friday",
+          "dish": "🥗 Simple Greens Salad",
+          "qty_str": "1/4 cup",
+          "qty_parsed": [
+            0.25,
+            "cup"
+          ]
+        }
+      ],
+      "stores": [],
+      "category": "Unknown",
+      "type": "unknown",
+      "matched_routing": false,
+      "is_countable": false,
+      "user_routed": false,
+      "use_count": 1,
+      "days": [
+        "Friday"
+      ],
+      "dishes": [
+        "🥗 Simple Greens Salad"
+      ],
+      "dishes_with_days": [
+        "🥗 Simple Greens Salad (Fri)"
+      ],
+      "trip": "Wed",
+      "icon": "❓",
+      "per_trip": {
+        "Mon": {
+          "uses": 0,
+          "days": [],
+          "dishes": [],
+          "qty_display": ""
+        },
+        "Wed": {
+          "uses": 1,
+          "days": [
+            "Friday"
+          ],
+          "dishes": [
+            "🥗 Simple Greens Salad"
+          ],
+          "qty_display": "0.25 cup"
+        }
+      },
+      "total_qty_display": "0.25 cup",
+      "math_mode": "summed"
+    },
+    {
+      "canonical_name": "Persian cucumber",
+      "norm": "persian cucumber",
+      "occurrences": [
+        {
+          "day": "Thursday",
+          "dish": "Apple Salad",
+          "qty_str": "1",
+          "qty_parsed": [
+            1.0,
+            ""
+          ]
+        }
+      ],
+      "stores": [],
+      "category": "Unknown",
+      "type": "fresh",
+      "matched_routing": false,
+      "is_countable": true,
+      "user_routed": false,
+      "use_count": 1,
+      "days": [
+        "Thursday"
+      ],
+      "dishes": [
+        "Apple Salad"
+      ],
+      "dishes_with_days": [
+        "Apple Salad (Thu)"
+      ],
+      "trip": "Wed",
+      "icon": "🥬",
+      "per_trip": {
+        "Mon": {
+          "uses": 0,
+          "days": [],
+          "dishes": [],
+          "qty_display": ""
+        },
+        "Wed": {
+          "uses": 1,
+          "days": [
+            "Thursday"
+          ],
+          "dishes": [
+            "Apple Salad"
+          ],
+          "qty_display": "1"
+        }
+      },
+      "total_qty_display": "1",
+      "math_mode": "multiplied"
+    },
+    {
+      "canonical_name": "Ready to eat avocados",
+      "norm": "ready to eat avocado",
+      "occurrences": [
+        {
+          "day": "Thursday",
+          "dish": "Apple Salad",
+          "qty_str": "2",
+          "qty_parsed": [
+            2.0,
+            ""
+          ]
+        }
+      ],
+      "stores": [],
+      "category": "Unknown",
+      "type": "fresh",
+      "matched_routing": false,
+      "is_countable": true,
+      "user_routed": false,
+      "use_count": 1,
+      "days": [
+        "Thursday"
+      ],
+      "dishes": [
+        "Apple Salad"
+      ],
+      "dishes_with_days": [
+        "Apple Salad (Thu)"
+      ],
+      "trip": "Wed",
+      "icon": "🥬",
+      "per_trip": {
+        "Mon": {
+          "uses": 0,
+          "days": [],
+          "dishes": [],
+          "qty_display": ""
+        },
+        "Wed": {
+          "uses": 1,
+          "days": [
+            "Thursday"
+          ],
+          "dishes": [
+            "Apple Salad"
+          ],
+          "qty_display": "2"
+        }
+      },
+      "total_qty_display": "2",
+      "math_mode": "multiplied"
+    },
+    {
+      "canonical_name": "Red onion: 1 large",
+      "norm": "red onion 1",
+      "occurrences": [
+        {
+          "day": "Thursday",
+          "dish": "Chicken, Tofu & Cabbage Udon Noodles",
+          "qty_str": null,
+          "qty_parsed": [
+            null,
+            null
+          ]
+        }
+      ],
+      "stores": [],
+      "category": "Unknown",
+      "type": "fresh",
+      "matched_routing": false,
+      "is_countable": true,
+      "user_routed": false,
+      "use_count": 1,
+      "days": [
+        "Thursday"
+      ],
+      "dishes": [
+        "Chicken, Tofu & Cabbage Udon Noodles"
+      ],
+      "dishes_with_days": [
+        "Chicken, Tofu & Cabbage Udon Noodles (Thu)"
+      ],
+      "trip": "Wed",
+      "icon": "🥬",
+      "per_trip": {
+        "Mon": {
+          "uses": 0,
+          "days": [],
+          "dishes": [],
+          "qty_display": ""
+        },
+        "Wed": {
+          "uses": 1,
+          "days": [
+            "Thursday"
+          ],
+          "dishes": [
+            "Chicken, Tofu & Cabbage Udon Noodles"
+          ],
+          "qty_display": "1"
+        }
+      },
+      "total_qty_display": "1",
+      "math_mode": "multiplied"
+    },
+    {
+      "canonical_name": "Udon noodles: about 1 kg / 2.2 lb",
+      "norm": "udon noodle 1 kg 2 2 lb",
+      "occurrences": [
+        {
+          "day": "Thursday",
+          "dish": "Chicken, Tofu & Cabbage Udon Noodles",
+          "qty_str": null,
+          "qty_parsed": [
+            null,
+            null
+          ]
+        }
+      ],
+      "stores": [],
+      "category": "Unknown",
+      "type": "unknown",
+      "matched_routing": false,
+      "is_countable": false,
+      "user_routed": false,
+      "use_count": 1,
+      "days": [
+        "Thursday"
+      ],
+      "dishes": [
+        "Chicken, Tofu & Cabbage Udon Noodles"
+      ],
+      "dishes_with_days": [
+        "Chicken, Tofu & Cabbage Udon Noodles (Thu)"
+      ],
+      "trip": "Wed",
+      "icon": "❓",
+      "per_trip": {
+        "Mon": {
+          "uses": 0,
+          "days": [],
+          "dishes": [],
+          "qty_display": ""
+        },
+        "Wed": {
+          "uses": 1,
+          "days": [
+            "Thursday"
+          ],
+          "dishes": [
+            "Chicken, Tofu & Cabbage Udon Noodles"
+          ],
+          "qty_display": ""
+        }
+      },
+      "total_qty_display": "",
+      "math_mode": "none"
     }
   ],
-  "no_store_match": [],
   "skipped_staples": [
     {
-      "day": "Wednesday",
-      "dish": "Chicken Skewers - Grilled or Baked",
-      "name": "olive oil",
-      "quantity": "1/4 cup",
-      "original": "1/4 cup olive oil"
-    },
-    {
-      "day": "Wednesday",
-      "dish": "Chicken Skewers - Grilled or Baked",
-      "name": "paprika",
-      "quantity": "1 tsp",
-      "original": "1 tsp paprika"
-    },
-    {
-      "day": "Wednesday",
-      "dish": "Chicken Skewers - Grilled or Baked",
-      "name": "dried oregano",
-      "quantity": "1 tsp",
-      "original": "1 tsp dried oregano (or thyme)"
-    },
-    {
-      "day": "Wednesday",
-      "dish": "Chicken Skewers - Grilled or Baked",
-      "name": "ground cumin (optional",
-      "quantity": "1 tsp",
-      "original": "1 tsp ground cumin (optional, for extra flavor)"
-    },
-    {
-      "day": "Wednesday",
-      "dish": "Chicken Skewers - Grilled or Baked",
-      "name": "salt",
-      "quantity": "1/2 tsp",
-      "original": "1/2 tsp salt"
-    },
-    {
-      "day": "Wednesday",
-      "dish": "Chicken Skewers - Grilled or Baked",
-      "name": "black pepper",
-      "quantity": "1/2 tsp",
-      "original": "1/2 tsp black pepper"
-    },
-    {
-      "day": "Wednesday",
-      "dish": "Sweet potatoes",
-      "name": "Salt",
-      "quantity": null,
-      "original": "Salt"
-    },
-    {
-      "day": "Wednesday",
-      "dish": "Sweet potatoes",
-      "name": "Avocado oil",
-      "quantity": null,
-      "original": "Avocado oil"
-    },
-    {
-      "day": "Wednesday",
-      "dish": "Gai lan",
-      "name": "Tbs oyster sauce",
+      "day": "Monday",
+      "dish": "Korean Beef Stew",
+      "name": "-inch ginger",
       "quantity": "1",
-      "original": "1 Tbs oyster sauce"
+      "original": "1-inch ginger, grated"
     },
     {
-      "day": "Wednesday",
-      "dish": "Gai lan",
-      "name": "soy sauce",
-      "quantity": "2 tsp",
-      "original": "2 tsp soy sauce (light soy for flavor)"
+      "day": "Monday",
+      "dish": "Korean Beef Stew",
+      "name": "Tbs honey",
+      "quantity": "1",
+      "original": "1 Tbs honey or brown sugar"
     },
     {
-      "day": "Wednesday",
-      "dish": "Gai lan",
-      "name": "dark soy sauce (for color",
-      "quantity": "1 tsp",
-      "original": "1 tsp dark soy sauce (for color, optional)"
-    },
-    {
-      "day": "Wednesday",
-      "dish": "Gai lan",
-      "name": "sugar",
-      "quantity": "1/2 tsp",
-      "original": "1/2 tsp sugar (balances bitterness)"
-    },
-    {
-      "day": "Wednesday",
-      "dish": "Gai lan",
-      "name": "white pepper",
-      "quantity": "1/4 tsp",
-      "original": "1/4 tsp white pepper (optional)"
-    },
-    {
-      "day": "Wednesday",
-      "dish": "Gai lan",
-      "name": "Tbs water",
-      "quantity": "2",
-      "original": "2 Tbs water"
-    },
-    {
-      "day": "Wednesday",
-      "dish": "Gai lan",
-      "name": "olive oil",
-      "quantity": "1 tsp",
-      "original": "1 tsp olive oil (for finishing)"
-    },
-    {
-      "day": "Thursday",
-      "dish": "Egg Roll in a Bowl",
+      "day": "Monday",
+      "dish": "Korean Beef Stew",
       "name": "Tbs olive oil",
       "quantity": "2",
-      "original": "2 Tbs olive oil"
+      "original": "2 Tbs olive oil or avocado oil"
     },
     {
-      "day": "Thursday",
-      "dish": "Egg Roll in a Bowl",
-      "name": "Tbs ginger",
+      "day": "Monday",
+      "dish": "Korean Beef Stew",
+      "name": "Tbs rice vinegar (optional",
       "quantity": "1",
-      "original": "1 Tbs ginger, peeled and grated"
+      "original": "1 Tbs rice vinegar (optional, at the end)"
     },
     {
-      "day": "Thursday",
-      "dish": "Scallion Pancakes",
-      "name": "Tbs light soy sauce",
-      "quantity": "4",
-      "original": "4 Tbs light soy sauce"
-    },
-    {
-      "day": "Thursday",
-      "dish": "Scallion Pancakes",
-      "name": "sesame oil",
-      "quantity": "1 tsp",
-      "original": "1 tsp sesame oil"
-    },
-    {
-      "day": "Thursday",
-      "dish": "Scallion Pancakes",
-      "name": "Tbs sugar (taste first",
-      "quantity": "1",
-      "original": "1 Tbs sugar (taste first, can add up to 1.5 more)"
-    },
-    {
-      "day": "Thursday",
-      "dish": "Scallion Pancakes",
-      "name": "Tbs water",
-      "quantity": "1",
-      "original": "1 Tbs water"
-    },
-    {
-      "day": "Friday",
-      "dish": "🐟 Sheet-Pan Salmon + Roasted Veggies",
-      "name": "Olive oil",
+      "day": "Monday",
+      "dish": "Korean Beef Stew",
+      "name": "Salt and black pepper",
       "quantity": null,
-      "original": "Olive oil"
+      "original": "Salt and black pepper"
     },
     {
-      "day": "Weekend",
-      "dish": "Mediterranean Bowl with Lemon-Herb Chicken",
-      "name": "Tbs extra-virgin olive oil",
+      "day": "Monday",
+      "dish": "🍚 Rice (Simple)",
+      "name": "water",
+      "quantity": "10 cups",
+      "original": "10 cups water"
+    },
+    {
+      "day": "Tuesday",
+      "dish": "Guacamole **Make in AM**",
+      "name": "salt",
+      "quantity": null,
+      "original": "salt"
+    },
+    {
+      "day": "Tuesday",
+      "dish": "Andes Mint Cookies",
+      "name": "▢ 1/2 cup vegetable oil",
+      "quantity": null,
+      "original": "▢ 1/2 cup vegetable oil"
+    },
+    {
+      "day": "Wednesday",
+      "dish": "Chicken lettuce Cups & Cucumber",
+      "name": "Tbs Honey",
       "quantity": "3",
-      "original": "3 Tbs extra-virgin olive oil"
+      "original": "3 Tbs Honey"
     },
     {
-      "day": "Weekend",
-      "dish": "Mediterranean Bowl with Lemon-Herb Chicken",
-      "name": "dried oregano",
+      "day": "Wednesday",
+      "dish": "Chicken lettuce Cups & Cucumber",
+      "name": "Salt",
+      "quantity": "1/4 tsp",
+      "original": "1/4 tsp Salt"
+    },
+    {
+      "day": "Wednesday",
+      "dish": "Chicken lettuce Cups & Cucumber",
+      "name": "Tbs Soy Sauce",
+      "quantity": "2",
+      "original": "2 Tbs Soy Sauce"
+    },
+    {
+      "day": "Wednesday",
+      "dish": "Chicken lettuce Cups & Cucumber",
+      "name": "Tbs Hoisin Sauce",
+      "quantity": "1",
+      "original": "1 Tbs Hoisin Sauce"
+    },
+    {
+      "day": "Wednesday",
+      "dish": "Chicken lettuce Cups & Cucumber",
+      "name": "Tbs Oyster Sauce",
+      "quantity": "1",
+      "original": "1 Tbs Oyster Sauce"
+    },
+    {
+      "day": "Wednesday",
+      "dish": "Chicken lettuce Cups & Cucumber",
+      "name": "Sugar",
       "quantity": "1 tsp",
-      "original": "1 tsp dried oregano"
+      "original": "1 tsp Sugar"
     },
     {
-      "day": "Weekend",
-      "dish": "Mediterranean Bowl with Lemon-Herb Chicken",
-      "name": "dried thyme",
-      "quantity": "1 tsp",
-      "original": "1 tsp dried thyme or Italian seasoning"
+      "day": "Wednesday",
+      "dish": "Chicken lettuce Cups & Cucumber",
+      "name": "Tbs Rice Vinegar",
+      "quantity": "3",
+      "original": "3 Tbs Rice Vinegar"
     },
     {
-      "day": "Weekend",
-      "dish": "Mediterranean Bowl with Lemon-Herb Chicken",
+      "day": "Wednesday",
+      "dish": "Chicken lettuce Cups & Cucumber",
+      "name": "Tbs Sugar",
+      "quantity": "1",
+      "original": "1 Tbs Sugar"
+    },
+    {
+      "day": "Wednesday",
+      "dish": "Chicken lettuce Cups & Cucumber",
+      "name": "Ginger",
+      "quantity": null,
+      "original": "Ginger"
+    },
+    {
+      "day": "Wednesday",
+      "dish": "Chicken lettuce Cups & Cucumber",
+      "name": "Tbs soy sauce",
+      "quantity": "1",
+      "original": "1 Tbs soy sauce"
+    },
+    {
+      "day": "Wednesday",
+      "dish": "Chicken lettuce Cups & Cucumber",
+      "name": "Peanut Butter",
+      "quantity": "1/3 C",
+      "original": "1/3 C Peanut Butter"
+    },
+    {
+      "day": "Wednesday",
+      "dish": "Chicken lettuce Cups & Cucumber",
+      "name": "Tbs Hoisin Sauce",
+      "quantity": "2",
+      "original": "2 Tbs Hoisin Sauce"
+    },
+    {
+      "day": "Wednesday",
+      "dish": "Chicken lettuce Cups & Cucumber",
+      "name": "warm Water to thin",
+      "quantity": null,
+      "original": "warm Water to thin"
+    },
+    {
+      "day": "Wednesday",
+      "dish": "Chicken lettuce Cups & Cucumber",
+      "name": "Sugar to taste",
+      "quantity": "2 tsp",
+      "original": "2 tsp Sugar to taste"
+    },
+    {
+      "day": "Wednesday",
+      "dish": "Chicken lettuce Cups & Cucumber",
+      "name": "Tbs EVOO",
+      "quantity": "2",
+      "original": "2 Tbs EVOO"
+    },
+    {
+      "day": "Wednesday",
+      "dish": "Chicken lettuce Cups & Cucumber",
+      "name": "honey",
+      "quantity": "1/2 tsp",
+      "original": "1/2 tsp honey"
+    },
+    {
+      "day": "Wednesday",
+      "dish": "Chicken lettuce Cups & Cucumber",
+      "name": "salt",
+      "quantity": "1/4 tsp",
+      "original": "1/4 tsp salt"
+    },
+    {
+      "day": "Wednesday",
+      "dish": "Chicken lettuce Cups & Cucumber",
+      "name": "pepper",
+      "quantity": "1/4 tsp",
+      "original": "1/4 tsp pepper"
+    },
+    {
+      "day": "Wednesday",
+      "dish": "Chicken lettuce Cups & Cucumber",
+      "name": "EVOO",
+      "quantity": null,
+      "original": "EVOO"
+    },
+    {
+      "day": "Wednesday",
+      "dish": "Chicken lettuce Cups & Cucumber",
+      "name": "Tbs Ginger",
+      "quantity": "1.5",
+      "original": "1.5 Tbs Ginger"
+    },
+    {
+      "day": "Wednesday",
+      "dish": "🍚 Rice (Simple)",
+      "name": "water",
+      "quantity": "10 cups",
+      "original": "10 cups water"
+    },
+    {
+      "day": "Thursday",
+      "dish": "Chicken, Tofu & Cabbage Udon Noodles",
+      "name": "Avocado oil",
+      "quantity": null,
+      "original": "Avocado oil (about 2 Tbsp + 1 tsp)"
+    },
+    {
+      "day": "Thursday",
+      "dish": "Chicken, Tofu & Cabbage Udon Noodles",
+      "name": "Soy sauce",
+      "quantity": null,
+      "original": "Soy sauce or tamari (about 5 Tbsp total)"
+    },
+    {
+      "day": "Thursday",
+      "dish": "Chicken, Tofu & Cabbage Udon Noodles",
+      "name": "Dark soy sauce",
+      "quantity": null,
+      "original": "Dark soy sauce (about 5 tsp total)"
+    },
+    {
+      "day": "Thursday",
+      "dish": "Chicken, Tofu & Cabbage Udon Noodles",
+      "name": "White pepper",
+      "quantity": null,
+      "original": "White pepper, 1 tsp (or black pepper)"
+    },
+    {
+      "day": "Thursday",
+      "dish": "Chicken, Tofu & Cabbage Udon Noodles",
+      "name": "Optional: toasted sesame oil",
+      "quantity": null,
+      "original": "Optional: toasted sesame oil (1 tsp drizzle), white sesame seeds, sriracha, chili flakes"
+    },
+    {
+      "day": "Thursday",
+      "dish": "Apple Salad",
+      "name": "extra-virgin olive oil",
+      "quantity": "1/4 cup",
+      "original": "1/4 cup extra-virgin olive oil"
+    },
+    {
+      "day": "Thursday",
+      "dish": "Apple Salad",
+      "name": "Tbs raw apple cider vinegar",
+      "quantity": "3",
+      "original": "3 Tbs raw apple cider vinegar"
+    },
+    {
+      "day": "Thursday",
+      "dish": "Apple Salad",
+      "name": "Tbs pure maple syrup",
+      "quantity": "1",
+      "original": "1 Tbs pure maple syrup"
+    },
+    {
+      "day": "Thursday",
+      "dish": "Apple Salad",
       "name": "sea salt",
       "quantity": "1/2 tsp",
       "original": "1/2 tsp sea salt"
     },
     {
-      "day": "Weekend",
-      "dish": "Mediterranean Bowl with Lemon-Herb Chicken",
+      "day": "Thursday",
+      "dish": "Apple Salad",
       "name": "black pepper",
       "quantity": "1/4 tsp",
       "original": "1/4 tsp black pepper"
     },
     {
-      "day": "Weekend",
-      "dish": "Mediterranean Bowl with Lemon-Herb Chicken",
-      "name": "Tbs extra-virgin olive oil",
-      "quantity": "2",
-      "original": "2 Tbs extra-virgin olive oil"
-    },
-    {
-      "day": "Weekend",
-      "dish": "Mediterranean Bowl with Lemon-Herb Chicken",
-      "name": "Tbs water",
-      "quantity": "2-4",
-      "original": "2-4 Tbs water (to thin)"
-    },
-    {
-      "day": "Weekend",
-      "dish": "Mediterranean Bowl with Lemon-Herb Chicken",
-      "name": "sea salt",
-      "quantity": "1/2 tsp",
-      "original": "1/2 tsp sea salt"
-    },
-    {
-      "day": "Weekend",
-      "dish": "Mediterranean Bowl with Lemon-Herb Chicken",
-      "name": "Pinch black pepper",
+      "day": "Thursday",
+      "dish": "Apple Salad",
+      "name": "Pinch ground cinnamon",
       "quantity": null,
-      "original": "Pinch black pepper"
+      "original": "Pinch ground cinnamon (optional fall warmth)"
+    },
+    {
+      "day": "Friday",
+      "dish": "🥔 Roasted Potato Wedges",
+      "name": "Tbs olive oil",
+      "quantity": "3",
+      "original": "3 Tbs olive oil"
+    },
+    {
+      "day": "Friday",
+      "dish": "🥔 Roasted Potato Wedges",
+      "name": "salt",
+      "quantity": "1 tsp",
+      "original": "1 tsp salt"
+    },
+    {
+      "day": "Friday",
+      "dish": "🥔 Roasted Potato Wedges",
+      "name": "black pepper",
+      "quantity": "1/2 tsp",
+      "original": "½ tsp black pepper"
+    },
+    {
+      "day": "Friday",
+      "dish": "🥔 Roasted Potato Wedges",
+      "name": "garlic powder",
+      "quantity": "1 tsp",
+      "original": "1 tsp garlic powder"
+    },
+    {
+      "day": "Friday",
+      "dish": "🥔 Roasted Potato Wedges",
+      "name": "smoked paprika",
+      "quantity": "1 tsp",
+      "original": "1 tsp smoked paprika"
+    },
+    {
+      "day": "Friday",
+      "dish": "🥗 Simple Greens Salad",
+      "name": "olive oil",
+      "quantity": "1/4 cup",
+      "original": "¼ cup olive oil"
+    },
+    {
+      "day": "Friday",
+      "dish": "🥗 Simple Greens Salad",
+      "name": "salt",
+      "quantity": "1/2 tsp",
+      "original": "½ tsp salt"
+    },
+    {
+      "day": "Friday",
+      "dish": "🥗 Simple Greens Salad",
+      "name": "pepper",
+      "quantity": "1/4 tsp",
+      "original": "¼ tsp pepper"
+    },
+    {
+      "day": "Weekend",
+      "dish": "Chicken Tikka Marsala",
+      "name": "-inch ginger",
+      "quantity": "1",
+      "original": "1-inch ginger, grated"
+    },
+    {
+      "day": "Weekend",
+      "dish": "Chicken Tikka Marsala",
+      "name": "ground cumin",
+      "quantity": "1 tsp",
+      "original": "1 tsp ground cumin"
+    },
+    {
+      "day": "Weekend",
+      "dish": "Chicken Tikka Marsala",
+      "name": "ground coriander",
+      "quantity": "1 tsp",
+      "original": "1 tsp ground coriander"
+    },
+    {
+      "day": "Weekend",
+      "dish": "Chicken Tikka Marsala",
+      "name": "smoked paprika",
+      "quantity": "1 tsp",
+      "original": "1 tsp smoked paprika"
+    },
+    {
+      "day": "Weekend",
+      "dish": "Chicken Tikka Marsala",
+      "name": "ground turmeric",
+      "quantity": "1/2 tsp",
+      "original": "1/2 tsp ground turmeric"
+    },
+    {
+      "day": "Weekend",
+      "dish": "Chicken Tikka Marsala",
+      "name": "cayenne pepper",
+      "quantity": "1/2 tsp",
+      "original": "1/2 tsp cayenne pepper (adjust for heat)"
+    },
+    {
+      "day": "Weekend",
+      "dish": "Chicken Tikka Marsala",
+      "name": "sea salt",
+      "quantity": "1 tsp",
+      "original": "1 tsp sea salt"
+    },
+    {
+      "day": "Weekend",
+      "dish": "Chicken Tikka Marsala",
+      "name": "Tbs olive oil (seed-oil-free",
+      "quantity": "2",
+      "original": "2 Tbs olive oil (seed-oil-free, per your preference)"
+    },
+    {
+      "day": "Weekend",
+      "dish": "Chicken Tikka Marsala",
+      "name": "Tbs olive oil",
+      "quantity": "2",
+      "original": "2 Tbs olive oil or avocado oil (seed-oil-free, per your cake query)"
+    },
+    {
+      "day": "Weekend",
+      "dish": "Chicken Tikka Marsala",
+      "name": "-inch ginger",
+      "quantity": "1",
+      "original": "1-inch ginger, grated"
+    },
+    {
+      "day": "Weekend",
+      "dish": "Chicken Tikka Marsala",
+      "name": "ground cumin",
+      "quantity": "1 tsp",
+      "original": "1 tsp ground cumin"
+    },
+    {
+      "day": "Weekend",
+      "dish": "Chicken Tikka Marsala",
+      "name": "ground coriander",
+      "quantity": "1 tsp",
+      "original": "1 tsp ground coriander"
+    },
+    {
+      "day": "Weekend",
+      "dish": "Chicken Tikka Marsala",
+      "name": "smoked paprika",
+      "quantity": "1 tsp",
+      "original": "1 tsp smoked paprika"
+    },
+    {
+      "day": "Weekend",
+      "dish": "Chicken Tikka Marsala",
+      "name": "cayenne pepper",
+      "quantity": "1/2 tsp",
+      "original": "1/2 tsp cayenne pepper (adjust for heat)"
+    },
+    {
+      "day": "Weekend",
+      "dish": "Chicken Tikka Marsala",
+      "name": "Salt and black pepper",
+      "quantity": null,
+      "original": "Salt and black pepper, to taste"
+    },
+    {
+      "day": "Weekend",
+      "dish": "Garlic Turmeric Rice",
+      "name": "Tbs avocado oil",
+      "quantity": "3",
+      "original": "3 Tbs avocado oil"
+    },
+    {
+      "day": "Weekend",
+      "dish": "Garlic Turmeric Rice",
+      "name": "pinch crushed pepper flakes",
+      "quantity": null,
+      "original": "pinch crushed pepper flakes"
+    },
+    {
+      "day": "Weekend",
+      "dish": "Garlic Turmeric Rice",
+      "name": "turmeric",
+      "quantity": "1 tsp",
+      "original": "1 tsp turmeric"
+    },
+    {
+      "day": "Weekend",
+      "dish": "Garlic Turmeric Rice",
+      "name": "pinch of salt",
+      "quantity": null,
+      "original": "pinch of salt"
+    },
+    {
+      "day": "Weekend",
+      "dish": "Edamame",
+      "name": "Flaky sea salt",
+      "quantity": null,
+      "original": "Flaky sea salt (like Maldon), to taste (~1 tsp total)"
     }
   ],
   "unresolved_variants": [],

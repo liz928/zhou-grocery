@@ -1,156 +1,311 @@
 {
-  "generated_at": "2026-12-13T00:28:41.640820",
+  "generated_at": "2026-12-15T16:22:36.024502",
   "source": "Trello 2 Week Meal Plan",
   "days": {
-    "Wednesday": {
+    "Monday": {
       "dishes": [
         {
-          "card_id": "673a6f7f50a03a29c585e39f",
-          "name": "Chicken Skewers - Grilled or Baked",
+          "card_id": "664269b3196032de3ee6b335",
+          "name": "Korean Beef Stew",
           "ingredients": [
             {
-              "original": "1/4 cup olive oil",
-              "quantity": "1/4 cup",
-              "name": "olive oil",
+              "original": "1 1/2 - 2 lb bone-in short ribs",
+              "quantity": "1 1/2-2 lb",
+              "name": "bone-in short ribs",
               "notes": "",
-              "checked": false,
-              "checklist": "Ingredients - Marinade for Chicken:"
+              "checked": true,
+              "checklist": "Ingredients"
             },
             {
-              "original": "2 Tbs lemon juice",
-              "quantity": "2",
-              "name": "Tbs lemon juice",
-              "notes": "",
-              "checked": false,
-              "checklist": "Ingredients - Marinade for Chicken:"
+              "original": "1 1/2 - 2 lb chuck roast, cut into 2-inch cubes",
+              "quantity": "1 1/2-2 lb",
+              "name": "chuck roast",
+              "notes": "cut into 2-inch cubes",
+              "checked": true,
+              "checklist": "Ingredients"
             },
             {
-              "original": "3 cloves garlic, minced",
-              "quantity": "3 cloves",
-              "name": "garlic",
+              "original": "1 large onion, sliced",
+              "quantity": "1",
+              "name": "large onion",
+              "notes": "sliced",
+              "checked": true,
+              "checklist": "Ingredients"
+            },
+            {
+              "original": "1-2 Tbs gochujang (1 Tbs mild, 2 Tbs medium)",
+              "quantity": "1-2",
+              "name": "Tbs gochujang (1 Tbs mild",
+              "notes": "2 Tbs medium)",
+              "checked": true,
+              "checklist": "Ingredients"
+            },
+            {
+              "original": "1 1/2 lb potatoes, cut into large chunks",
+              "quantity": "1 1/2 lb",
+              "name": "potatoes",
+              "notes": "cut into large chunks",
+              "checked": true,
+              "checklist": "Ingredients"
+            },
+            {
+              "original": "1 lb carrots, cut into 2-inch pieces",
+              "quantity": "1 lb",
+              "name": "carrots",
+              "notes": "cut into 2-inch pieces",
+              "checked": true,
+              "checklist": "Ingredients"
+            },
+            {
+              "original": "4 garlic cloves, minced",
+              "quantity": "4",
+              "name": "garlic cloves",
               "notes": "minced",
-              "checked": false,
-              "checklist": "Ingredients - Marinade for Chicken:"
+              "checked": true,
+              "checklist": "Ingredients"
             },
             {
-              "original": "1 tsp paprika",
-              "quantity": "1 tsp",
-              "name": "paprika",
+              "original": "1-inch ginger, grated",
+              "quantity": "1",
+              "name": "-inch ginger",
+              "notes": "grated",
+              "checked": true,
+              "checklist": "Ingredients"
+            },
+            {
+              "original": "1/4 cup tamari or coconut aminos",
+              "quantity": "1/4 cup",
+              "name": "tamari",
+              "notes": "coconut aminos",
+              "checked": true,
+              "checklist": "Ingredients"
+            },
+            {
+              "original": "1 Tbs honey or brown sugar",
+              "quantity": "1",
+              "name": "Tbs honey",
+              "notes": "brown sugar",
+              "checked": true,
+              "checklist": "Ingredients"
+            },
+            {
+              "original": "2 cups beef broth",
+              "quantity": "2 cups",
+              "name": "beef broth",
               "notes": "",
-              "checked": false,
-              "checklist": "Ingredients - Marinade for Chicken:"
+              "checked": true,
+              "checklist": "Ingredients"
             },
             {
-              "original": "1 tsp dried oregano (or thyme)",
-              "quantity": "1 tsp",
-              "name": "dried oregano",
-              "notes": "",
-              "checked": false,
-              "checklist": "Ingredients - Marinade for Chicken:"
+              "original": "2 Tbs olive oil or avocado oil",
+              "quantity": "2",
+              "name": "Tbs olive oil",
+              "notes": "avocado oil",
+              "checked": true,
+              "checklist": "Ingredients"
             },
             {
-              "original": "1 tsp ground cumin (optional, for extra flavor)",
-              "quantity": "1 tsp",
-              "name": "ground cumin (optional",
-              "notes": "for extra flavor)",
-              "checked": false,
-              "checklist": "Ingredients - Marinade for Chicken:"
+              "original": "1 Tbs rice vinegar (optional, at the end)",
+              "quantity": "1",
+              "name": "Tbs rice vinegar (optional",
+              "notes": "at the end)",
+              "checked": true,
+              "checklist": "Ingredients"
             },
             {
-              "original": "1/2 tsp salt",
-              "quantity": "1/2 tsp",
-              "name": "salt",
-              "notes": "",
-              "checked": false,
-              "checklist": "Ingredients - Marinade for Chicken:"
-            },
-            {
-              "original": "1/2 tsp black pepper",
-              "quantity": "1/2 tsp",
-              "name": "black pepper",
-              "notes": "",
-              "checked": false,
-              "checklist": "Ingredients - Marinade for Chicken:"
-            },
-            {
-              "original": "1/2 tsp red pepper flakes (optional, for heat)",
-              "quantity": "1/2 tsp",
-              "name": "red pepper flakes (optional",
-              "notes": "for heat)",
-              "checked": false,
-              "checklist": "Ingredients - Marinade for Chicken:"
-            },
-            {
-              "original": "2-3 Chicken Breast, cubed into 1 inch chunks",
-              "quantity": "2-3",
-              "name": "Chicken Breast",
-              "notes": "cubed into 1 inch chunks",
-              "checked": false,
-              "checklist": "Ingredients - Main Dish"
-            },
-            {
-              "original": "Wooden or metal skewers (if using wooden skewers, soak them in water for 30 minutes)",
+              "original": "Salt and black pepper",
               "quantity": null,
-              "name": "Wooden",
-              "notes": "metal skewers (if using wooden skewers, soak them in water for 30 minutes)",
+              "name": "Salt and black pepper",
+              "notes": "",
+              "checked": true,
+              "checklist": "Ingredients"
+            },
+            {
+              "original": "Fresh parsley, chopped (garnish)",
+              "quantity": null,
+              "name": "Fresh parsley",
+              "notes": "chopped (garnish)",
+              "checked": true,
+              "checklist": "Ingredients"
+            }
+          ],
+          "is_multi_variant": false
+        },
+        {
+          "card_id": "6b04b741af624a7e6c1fa30e",
+          "name": "🍚 Rice (Simple)",
+          "ingredients": [
+            {
+              "original": "5 cups rice (white/jasmine/basmati)",
+              "quantity": "5 cups",
+              "name": "rice",
+              "notes": "",
               "checked": false,
-              "checklist": "Ingredients - Main Dish"
+              "checklist": "Ingredients"
+            },
+            {
+              "original": "10 cups water",
+              "quantity": "10 cups",
+              "name": "water",
+              "notes": "",
+              "checked": false,
+              "checklist": "Ingredients"
+            }
+          ],
+          "is_multi_variant": false
+        }
+      ],
+      "dish_count": 2
+    },
+    "Tuesday": {
+      "dishes": [
+        {
+          "card_id": "665b6638d8cb1e1c36306cda",
+          "name": "Tacos",
+          "ingredients": [
+            {
+              "original": "2 lb Hamburger",
+              "quantity": "2 lb",
+              "name": "Hamburger",
+              "notes": "",
+              "checked": false,
+              "checklist": "Ingredients "
+            },
+            {
+              "original": "Onion",
+              "quantity": null,
+              "name": "Onion",
+              "notes": "",
+              "checked": false,
+              "checklist": "Ingredients "
+            },
+            {
+              "original": "Taco Seasoning",
+              "quantity": null,
+              "name": "Taco Seasoning",
+              "notes": "",
+              "checked": false,
+              "checklist": "Ingredients "
+            },
+            {
+              "original": "Taco Shells",
+              "quantity": null,
+              "name": "Taco Shells",
+              "notes": "",
+              "checked": false,
+              "checklist": "Ingredients "
+            },
+            {
+              "original": "Mi Rancho Organic Yellow Corn Tortilla",
+              "quantity": null,
+              "name": "Mi Rancho Organic Yellow Corn Tortilla",
+              "notes": "",
+              "checked": false,
+              "checklist": "Ingredients "
+            },
+            {
+              "original": "1 Tomato",
+              "quantity": "1",
+              "name": "Tomato",
+              "notes": "",
+              "checked": false,
+              "checklist": "Ingredients - Toppings"
+            },
+            {
+              "original": "2 Avacado or Guacamole",
+              "quantity": "2",
+              "name": "Avacado",
+              "notes": "Guacamole",
+              "checked": false,
+              "checklist": "Ingredients - Toppings"
+            },
+            {
+              "original": "1 can Black Olives",
+              "quantity": "1 can",
+              "name": "Black Olives",
+              "notes": "",
+              "checked": false,
+              "checklist": "Ingredients - Toppings"
+            },
+            {
+              "original": "Cheese, shredded",
+              "quantity": null,
+              "name": "Cheese",
+              "notes": "shredded",
+              "checked": false,
+              "checklist": "Ingredients - Toppings"
+            },
+            {
+              "original": "Sour Cream",
+              "quantity": null,
+              "name": "Sour Cream",
+              "notes": "",
+              "checked": false,
+              "checklist": "Ingredients - Toppings"
+            },
+            {
+              "original": "Green Chili Salsa",
+              "quantity": null,
+              "name": "Green Chili Salsa",
+              "notes": "",
+              "checked": false,
+              "checklist": "Ingredients - Toppings"
+            },
+            {
+              "original": "Salsa",
+              "quantity": null,
+              "name": "Salsa",
+              "notes": "",
+              "checked": false,
+              "checklist": "Ingredients - Toppings"
             }
           ],
           "is_multi_variant": false,
           "combined_components": [
-            "Ingredients - Marinade for Chicken:",
-            "Ingredients - Main Dish"
+            "Ingredients ",
+            "Ingredients - Toppings"
           ]
         },
         {
-          "card_id": "6732dc31e7b59724d75b9331",
-          "name": "Sweet potatoes",
+          "card_id": "67932a90367f9c794196feaf",
+          "name": "Pico",
           "ingredients": [
             {
-              "original": "Purple sweet potatoes",
+              "original": "tomato",
               "quantity": null,
-              "name": "Purple sweet potatoes",
+              "name": "tomato",
               "notes": "",
               "checked": false,
               "checklist": "Ingredients"
             },
             {
-              "original": "White sweet potatoes",
+              "original": "onion (red)",
               "quantity": null,
-              "name": "White sweet potatoes",
+              "name": "onion",
               "notes": "",
               "checked": false,
               "checklist": "Ingredients"
             },
             {
-              "original": "Regular sweet potatoes",
+              "original": "cilantro",
               "quantity": null,
-              "name": "Regular sweet potatoes",
+              "name": "cilantro",
               "notes": "",
               "checked": false,
               "checklist": "Ingredients"
             },
             {
-              "original": "Ranchers rub",
+              "original": "jalapeno",
               "quantity": null,
-              "name": "Ranchers rub",
+              "name": "jalapeno",
               "notes": "",
               "checked": false,
               "checklist": "Ingredients"
             },
             {
-              "original": "Salt",
+              "original": "lime juice",
               "quantity": null,
-              "name": "Salt",
-              "notes": "",
-              "checked": false,
-              "checklist": "Ingredients"
-            },
-            {
-              "original": "Avocado oil",
-              "quantity": null,
-              "name": "Avocado oil",
+              "name": "lime juice",
               "notes": "",
               "checked": false,
               "checklist": "Ingredients"
@@ -159,77 +314,982 @@
           "is_multi_variant": false
         },
         {
-          "card_id": "674a921554beda6f196a7b2b",
-          "name": "Gai lan",
+          "card_id": "6895121ec45ce43b3e2eb125",
+          "name": "Guacamole **Make in AM**",
           "ingredients": [
             {
-              "original": "1 bunch Gai Lan (Chinese Broccoli), washed and trimmed",
-              "quantity": "1",
-              "name": "bunch Gai Lan",
-              "notes": "washed and trimmed",
-              "checked": false,
-              "checklist": "Ingredients"
-            },
-            {
-              "original": "2 cloves garlic, minced",
-              "quantity": "2 cloves",
-              "name": "garlic",
-              "notes": "minced",
-              "checked": false,
-              "checklist": "Ingredients"
-            },
-            {
-              "original": "1 Tbs oyster sauce",
-              "quantity": "1",
-              "name": "Tbs oyster sauce",
+              "original": "8 avocados",
+              "quantity": "8",
+              "name": "avocados",
               "notes": "",
               "checked": false,
               "checklist": "Ingredients"
             },
             {
-              "original": "2 tsp soy sauce (light soy for flavor)",
-              "quantity": "2 tsp",
-              "name": "soy sauce",
+              "original": "Cilantro",
+              "quantity": null,
+              "name": "Cilantro",
               "notes": "",
               "checked": false,
               "checklist": "Ingredients"
             },
             {
-              "original": "1 tsp dark soy sauce (for color, optional)",
-              "quantity": "1 tsp",
-              "name": "dark soy sauce (for color",
-              "notes": "optional)",
-              "checked": false,
-              "checklist": "Ingredients"
-            },
-            {
-              "original": "1/2 tsp sugar (balances bitterness)",
-              "quantity": "1/2 tsp",
-              "name": "sugar",
+              "original": "red onion",
+              "quantity": null,
+              "name": "red onion",
               "notes": "",
               "checked": false,
               "checklist": "Ingredients"
             },
             {
-              "original": "1/4 tsp white pepper (optional)",
+              "original": "tomato",
+              "quantity": null,
+              "name": "tomato",
+              "notes": "",
+              "checked": false,
+              "checklist": "Ingredients"
+            },
+            {
+              "original": "guac seasoning",
+              "quantity": null,
+              "name": "guac seasoning",
+              "notes": "",
+              "checked": false,
+              "checklist": "Ingredients"
+            },
+            {
+              "original": "lime",
+              "quantity": null,
+              "name": "lime",
+              "notes": "",
+              "checked": false,
+              "checklist": "Ingredients"
+            },
+            {
+              "original": "salt",
+              "quantity": null,
+              "name": "salt",
+              "notes": "",
+              "checked": false,
+              "checklist": "Ingredients"
+            },
+            {
+              "original": "Jalapeño",
+              "quantity": null,
+              "name": "Jalapeño",
+              "notes": "",
+              "checked": false,
+              "checklist": "Ingredients"
+            }
+          ],
+          "is_multi_variant": false
+        },
+        {
+          "card_id": "6b20572f518c886c6f97fdc2",
+          "name": "Andes Mint Cookies",
+          "ingredients": [
+            {
+              "original": "15.25 ounces cake mix, (Devils Food Cake Mix)",
+              "quantity": "15.25 ounces",
+              "name": "cake mix",
+              "notes": "(Devils Food Cake Mix)",
+              "checked": false,
+              "checklist": "Ingredients"
+            },
+            {
+              "original": "▢ 1/2 cup vegetable oil",
+              "quantity": null,
+              "name": "▢ 1/2 cup vegetable oil",
+              "notes": "",
+              "checked": false,
+              "checklist": "Ingredients"
+            },
+            {
+              "original": "▢ 2 eggs",
+              "quantity": null,
+              "name": "▢ 2 eggs",
+              "notes": "",
+              "checked": false,
+              "checklist": "Ingredients"
+            },
+            {
+              "original": "▢ 30 Andes Mints",
+              "quantity": null,
+              "name": "▢ 30 Andes Mints",
+              "notes": "",
+              "checked": false,
+              "checklist": "Ingredients"
+            }
+          ],
+          "is_multi_variant": false
+        },
+        {
+          "card_id": "6b205743db9271dd6b4a2e3d",
+          "name": "Gooey Butter Cookies",
+          "ingredients": [],
+          "is_multi_variant": false
+        }
+      ],
+      "dish_count": 5
+    },
+    "Wednesday": {
+      "dishes": [
+        {
+          "card_id": "66291db7575fdcfcb7710b9f",
+          "name": "Chicken lettuce Cups & Cucumber",
+          "ingredients": [
+            {
+              "original": "2-3 chicken breast (1 package)",
+              "quantity": "2-3",
+              "name": "chicken breast",
+              "notes": "",
+              "checked": false,
+              "checklist": "Ingredients - Chicken Marinade"
+            },
+            {
+              "original": "3 Tbs Honey",
+              "quantity": "3",
+              "name": "Tbs Honey",
+              "notes": "",
+              "checked": false,
+              "checklist": "Ingredients - Chicken Marinade"
+            },
+            {
+              "original": "1/4 tsp Salt",
               "quantity": "1/4 tsp",
-              "name": "white pepper",
+              "name": "Salt",
               "notes": "",
               "checked": false,
-              "checklist": "Ingredients"
+              "checklist": "Ingredients - Chicken Marinade"
             },
             {
-              "original": "2 Tbs water",
+              "original": "2 Tbs Soy Sauce",
               "quantity": "2",
-              "name": "Tbs water",
+              "name": "Tbs Soy Sauce",
+              "notes": "",
+              "checked": false,
+              "checklist": "Ingredients - Chicken Marinade"
+            },
+            {
+              "original": "1 Tbs Ketchup",
+              "quantity": "1",
+              "name": "Tbs Ketchup",
+              "notes": "",
+              "checked": false,
+              "checklist": "Ingredients - Chicken Marinade"
+            },
+            {
+              "original": "1 tsp Chinese Vinegar",
+              "quantity": "1 tsp",
+              "name": "Chinese Vinegar",
+              "notes": "",
+              "checked": false,
+              "checklist": "Ingredients - Chicken Marinade"
+            },
+            {
+              "original": "1 Tbs Hoisin Sauce",
+              "quantity": "1",
+              "name": "Tbs Hoisin Sauce",
+              "notes": "",
+              "checked": false,
+              "checklist": "Ingredients - Chicken Marinade"
+            },
+            {
+              "original": "1 Tbs Oyster Sauce",
+              "quantity": "1",
+              "name": "Tbs Oyster Sauce",
+              "notes": "",
+              "checked": false,
+              "checklist": "Ingredients - Chicken Marinade"
+            },
+            {
+              "original": "1 tsp Sugar",
+              "quantity": "1 tsp",
+              "name": "Sugar",
+              "notes": "",
+              "checked": false,
+              "checklist": "Ingredients - Chicken Marinade"
+            },
+            {
+              "original": "1 lb mini cucumbers",
+              "quantity": "1 lb",
+              "name": "mini cucumbers",
+              "notes": "",
+              "checked": false,
+              "checklist": "Ingredients - Cucumber Salad for topping"
+            },
+            {
+              "original": "1 small Red Onion/Shallot (1/6 Cup)",
+              "quantity": "1",
+              "name": "small Red Onion/Shallot",
+              "notes": "",
+              "checked": false,
+              "checklist": "Ingredients - Cucumber Salad for topping"
+            },
+            {
+              "original": "3 Tbs Rice Vinegar",
+              "quantity": "3",
+              "name": "Tbs Rice Vinegar",
+              "notes": "",
+              "checked": false,
+              "checklist": "Ingredients - Cucumber Salad for topping"
+            },
+            {
+              "original": "1 Tbs Sugar",
+              "quantity": "1",
+              "name": "Tbs Sugar",
+              "notes": "",
+              "checked": false,
+              "checklist": "Ingredients - Cucumber Salad for topping"
+            },
+            {
+              "original": "1 tsp dried dill",
+              "quantity": "1 tsp",
+              "name": "dried dill",
+              "notes": "",
+              "checked": false,
+              "checklist": "Ingredients - Cucumber Salad for topping"
+            },
+            {
+              "original": "1 tsp Chinese vinegar",
+              "quantity": "1 tsp",
+              "name": "Chinese vinegar",
+              "notes": "",
+              "checked": false,
+              "checklist": "Ingredients - Cucumber Salad for topping"
+            },
+            {
+              "original": "1/2 tsp crushed Red Pepper (optional)",
+              "quantity": "1/2 tsp",
+              "name": "crushed Red Pepper",
+              "notes": "",
+              "checked": false,
+              "checklist": "Ingredients - Cucumber Salad for topping"
+            },
+            {
+              "original": "Garlic",
+              "quantity": null,
+              "name": "Garlic",
+              "notes": "",
+              "checked": false,
+              "checklist": "Ingredients - Cucumber Salad for topping"
+            },
+            {
+              "original": "Ginger",
+              "quantity": null,
+              "name": "Ginger",
+              "notes": "",
+              "checked": false,
+              "checklist": "Ingredients - Cucumber Salad for topping"
+            },
+            {
+              "original": "1 Tbs soy sauce",
+              "quantity": "1",
+              "name": "Tbs soy sauce",
+              "notes": "",
+              "checked": false,
+              "checklist": "Ingredients - Cucumber Salad for topping"
+            },
+            {
+              "original": "3 Garlic",
+              "quantity": "3",
+              "name": "Garlic",
+              "notes": "",
+              "checked": false,
+              "checklist": "Ingredients - Peanut sauce"
+            },
+            {
+              "original": "1/3 C Peanut Butter",
+              "quantity": "1/3 C",
+              "name": "Peanut Butter",
+              "notes": "",
+              "checked": false,
+              "checklist": "Ingredients - Peanut sauce"
+            },
+            {
+              "original": "2 Tbs Hoisin Sauce",
+              "quantity": "2",
+              "name": "Tbs Hoisin Sauce",
+              "notes": "",
+              "checked": false,
+              "checklist": "Ingredients - Peanut sauce"
+            },
+            {
+              "original": "warm Water to thin",
+              "quantity": null,
+              "name": "warm Water to thin",
+              "notes": "",
+              "checked": false,
+              "checklist": "Ingredients - Peanut sauce"
+            },
+            {
+              "original": "1 Tbs Lime juice",
+              "quantity": "1",
+              "name": "Tbs Lime juice",
+              "notes": "",
+              "checked": false,
+              "checklist": "Ingredients - Peanut sauce"
+            },
+            {
+              "original": "2 tsp Sugar to taste",
+              "quantity": "2 tsp",
+              "name": "Sugar to taste",
+              "notes": "",
+              "checked": false,
+              "checklist": "Ingredients - Peanut sauce"
+            },
+            {
+              "original": "1 bunch cilantro",
+              "quantity": "1",
+              "name": "bunch cilantro",
+              "notes": "",
+              "checked": false,
+              "checklist": "Ingredients - Cilantro Sauce (blender)"
+            },
+            {
+              "original": "1/2 C coconut cream",
+              "quantity": "1/2 C",
+              "name": "coconut cream",
+              "notes": "",
+              "checked": false,
+              "checklist": "Ingredients - Cilantro Sauce (blender)"
+            },
+            {
+              "original": "2 Tbs Lime juice",
+              "quantity": "2",
+              "name": "Tbs Lime juice",
+              "notes": "",
+              "checked": false,
+              "checklist": "Ingredients - Cilantro Sauce (blender)"
+            },
+            {
+              "original": "1 garlic clove",
+              "quantity": "1",
+              "name": "garlic clove",
+              "notes": "",
+              "checked": false,
+              "checklist": "Ingredients - Cilantro Sauce (blender)"
+            },
+            {
+              "original": "2 Tbs EVOO",
+              "quantity": "2",
+              "name": "Tbs EVOO",
+              "notes": "",
+              "checked": false,
+              "checklist": "Ingredients - Cilantro Sauce (blender)"
+            },
+            {
+              "original": "1/2 tsp honey",
+              "quantity": "1/2 tsp",
+              "name": "honey",
+              "notes": "",
+              "checked": false,
+              "checklist": "Ingredients - Cilantro Sauce (blender)"
+            },
+            {
+              "original": "1/4 tsp salt",
+              "quantity": "1/4 tsp",
+              "name": "salt",
+              "notes": "",
+              "checked": false,
+              "checklist": "Ingredients - Cilantro Sauce (blender)"
+            },
+            {
+              "original": "1/4 tsp pepper",
+              "quantity": "1/4 tsp",
+              "name": "pepper",
+              "notes": "",
+              "checked": false,
+              "checklist": "Ingredients - Cilantro Sauce (blender)"
+            },
+            {
+              "original": "EVOO",
+              "quantity": null,
+              "name": "EVOO",
+              "notes": "",
+              "checked": false,
+              "checklist": "Ingredients - Chicken Filling"
+            },
+            {
+              "original": "3 Garlic",
+              "quantity": "3",
+              "name": "Garlic",
+              "notes": "",
+              "checked": false,
+              "checklist": "Ingredients - Chicken Filling"
+            },
+            {
+              "original": "1.5 Tbs Ginger",
+              "quantity": "1.5",
+              "name": "Tbs Ginger",
+              "notes": "",
+              "checked": false,
+              "checklist": "Ingredients - Chicken Filling"
+            },
+            {
+              "original": "1 Onion, diced",
+              "quantity": "1",
+              "name": "Onion",
+              "notes": "diced",
+              "checked": false,
+              "checklist": "Ingredients - Chicken Filling"
+            },
+            {
+              "original": "4-5 Carrots",
+              "quantity": "4-5",
+              "name": "Carrots",
+              "notes": "",
+              "checked": false,
+              "checklist": "Ingredients - Chicken Filling"
+            },
+            {
+              "original": "Green Onion",
+              "quantity": null,
+              "name": "Green Onion",
+              "notes": "",
+              "checked": false,
+              "checklist": "Ingredients - Chicken Filling"
+            },
+            {
+              "original": "Boston lettuce cups",
+              "quantity": null,
+              "name": "Boston lettuce cups",
+              "notes": "",
+              "checked": false,
+              "checklist": "Ingredients - Chicken Filling"
+            },
+            {
+              "original": "Rice vermicelli noodles (for wraps)",
+              "quantity": null,
+              "name": "Rice vermicelli noodles",
+              "notes": "",
+              "checked": false,
+              "checklist": "Ingredients - Noodles (topping)"
+            }
+          ],
+          "is_multi_variant": false,
+          "combined_components": [
+            "Ingredients - Chicken Marinade",
+            "Ingredients - Cucumber Salad for topping",
+            "Ingredients - Peanut sauce",
+            "Ingredients - Cilantro Sauce (blender)",
+            "Ingredients - Chicken Filling",
+            "Ingredients - Noodles (topping)"
+          ]
+        },
+        {
+          "card_id": "6a14edced66bb4f01661b2c7",
+          "name": "🍚 Rice (Simple)",
+          "ingredients": [
+            {
+              "original": "5 cups rice (white/jasmine/basmati)",
+              "quantity": "5 cups",
+              "name": "rice",
               "notes": "",
               "checked": false,
               "checklist": "Ingredients"
             },
             {
-              "original": "1 tsp olive oil (for finishing)",
+              "original": "10 cups water",
+              "quantity": "10 cups",
+              "name": "water",
+              "notes": "",
+              "checked": false,
+              "checklist": "Ingredients"
+            }
+          ],
+          "is_multi_variant": false
+        }
+      ],
+      "dish_count": 2
+    },
+    "Thursday": {
+      "dishes": [
+        {
+          "card_id": "6b200df10b72d1a3b993d493",
+          "name": "Chicken, Tofu & Cabbage Udon Noodles",
+          "ingredients": [
+            {
+              "original": "Chicken, boneless thighs or breasts: 3 lb (Wed trip)",
+              "quantity": null,
+              "name": "Chicken",
+              "notes": "boneless thighs or breasts: 3 lb (Wed trip)",
+              "checked": false,
+              "checklist": "Ingredients"
+            },
+            {
+              "original": "Extra-firm tofu: 1 block, 350 g / about 14 oz",
+              "quantity": null,
+              "name": "Extra-firm tofu: 1 block",
+              "notes": "350 g / about 14 oz",
+              "checked": false,
+              "checklist": "Ingredients"
+            },
+            {
+              "original": "Udon noodles: about 1 kg / 2.2 lb (4 x 250 g or 5 x 200 g frozen packs)",
+              "quantity": null,
+              "name": "Udon noodles: about 1 kg / 2.2 lb (4 x 250 g",
+              "notes": "5 x 200 g frozen packs)",
+              "checked": false,
+              "checklist": "Ingredients"
+            },
+            {
+              "original": "Chinese (napa) cabbage: about 350 g (1/2 small head)",
+              "quantity": null,
+              "name": "Chinese (napa) cabbage: about 350 g",
+              "notes": "",
+              "checked": false,
+              "checklist": "Ingredients"
+            },
+            {
+              "original": "Red onion: 1 large",
+              "quantity": null,
+              "name": "Red onion: 1 large",
+              "notes": "",
+              "checked": false,
+              "checklist": "Ingredients"
+            },
+            {
+              "original": "Shiitake mushrooms: about 100 g / 4 oz (kids don't love them)",
+              "quantity": null,
+              "name": "Shiitake mushrooms: about 100 g / 4 oz",
+              "notes": "",
+              "checked": false,
+              "checklist": "Ingredients"
+            },
+            {
+              "original": "Green onions: 2 sticks",
+              "quantity": null,
+              "name": "Green onions: 2 sticks",
+              "notes": "",
+              "checked": false,
+              "checklist": "Ingredients"
+            },
+            {
+              "original": "Optional: shredded carrots, 1 cup (10 oz bag, or shred 2-3 of Monday's carrots)",
+              "quantity": null,
+              "name": "Optional: shredded carrots",
+              "notes": "1 cup (10 oz bag, or shred 2-3 of Monday's carrots)",
+              "checked": false,
+              "checklist": "Ingredients"
+            },
+            {
+              "original": "Avocado oil (about 2 Tbsp + 1 tsp)",
+              "quantity": null,
+              "name": "Avocado oil",
+              "notes": "",
+              "checked": false,
+              "checklist": "Ingredients"
+            },
+            {
+              "original": "Soy sauce or tamari (about 5 Tbsp total)",
+              "quantity": null,
+              "name": "Soy sauce",
+              "notes": "tamari (about 5 Tbsp total)",
+              "checked": false,
+              "checklist": "Ingredients"
+            },
+            {
+              "original": "Dark soy sauce (about 5 tsp total)",
+              "quantity": null,
+              "name": "Dark soy sauce",
+              "notes": "",
+              "checked": false,
+              "checklist": "Ingredients"
+            },
+            {
+              "original": "Hoisin, 1 Tbsp (check label for seed oils)",
+              "quantity": null,
+              "name": "Hoisin",
+              "notes": "1 Tbsp (check label for seed oils)",
+              "checked": false,
+              "checklist": "Ingredients"
+            },
+            {
+              "original": "White pepper, 1 tsp (or black pepper)",
+              "quantity": null,
+              "name": "White pepper",
+              "notes": "1 tsp (or black pepper)",
+              "checked": false,
+              "checklist": "Ingredients"
+            },
+            {
+              "original": "Garlic, 3 cloves",
+              "quantity": null,
+              "name": "Garlic",
+              "notes": "3 cloves",
+              "checked": false,
+              "checklist": "Ingredients"
+            },
+            {
+              "original": "Optional: toasted sesame oil (1 tsp drizzle), white sesame seeds, sriracha, chili flakes",
+              "quantity": null,
+              "name": "Optional: toasted sesame oil",
+              "notes": "white sesame seeds, sriracha, chili flakes",
+              "checked": false,
+              "checklist": "Ingredients"
+            }
+          ],
+          "is_multi_variant": false
+        },
+        {
+          "card_id": "673b504127f46d37a5195299",
+          "name": "Apple Salad",
+          "ingredients": [
+            {
+              "original": "1 box mixed greens (boxed salad greens) + a little cabbage, thinly sliced (about 1 cup)",
+              "quantity": "1",
+              "name": "box mixed greens (boxed salad greens) + a little cabbage",
+              "notes": "thinly sliced (about 1 cup)",
+              "checked": false,
+              "checklist": "Ingredients - Salad"
+            },
+            {
+              "original": "2 Fuji apples, cored & thinly sliced (1/2-inch matchsticks)",
+              "quantity": "2",
+              "name": "Fuji apples",
+              "notes": "cored & thinly sliced (1/2-inch matchsticks)",
+              "checked": false,
+              "checklist": "Ingredients - Salad"
+            },
+            {
+              "original": "3/4 cup pomegranate arils (from 1 medium pom)",
+              "quantity": "3/4 cup",
+              "name": "pomegranate arils",
+              "notes": "",
+              "checked": false,
+              "checklist": "Ingredients - Salad"
+            },
+            {
+              "original": "1 Persian cucumber, halved lengthwise & thinly sliced on bias",
+              "quantity": "1",
+              "name": "Persian cucumber",
+              "notes": "halved lengthwise & thinly sliced on bias",
+              "checked": false,
+              "checklist": "Ingredients - Salad"
+            },
+            {
+              "original": "1 cup carrots, julienned or ribboned with peeler",
+              "quantity": "1 cup",
+              "name": "carrots",
+              "notes": "julienned or ribboned with peeler",
+              "checked": false,
+              "checklist": "Ingredients - Salad"
+            },
+            {
+              "original": "1/2 cup toasted pecans, roughly chopped (fall nutty crunch)",
+              "quantity": "1/2 cup",
+              "name": "toasted pecans",
+              "notes": "roughly chopped (fall nutty crunch)",
+              "checked": false,
+              "checklist": "Ingredients - Salad"
+            },
+            {
+              "original": "1/3 cup red onion, paper-thin half-moons (soaked in ice water 5 min)",
+              "quantity": "1/3 cup",
+              "name": "red onion",
+              "notes": "paper-thin half-moons (soaked in ice water 5 min)",
+              "checked": false,
+              "checklist": "Ingredients - Salad"
+            },
+            {
+              "original": "1/4 cup freeze dried apples, diced (for crunch)",
+              "quantity": "1/4 cup",
+              "name": "freeze dried apples",
+              "notes": "diced (for crunch)",
+              "checked": false,
+              "checklist": "Ingredients - Salad"
+            },
+            {
+              "original": "2 ready to eat avocados",
+              "quantity": "2",
+              "name": "ready to eat avocados",
+              "notes": "",
+              "checked": false,
+              "checklist": "Ingredients - Salad"
+            },
+            {
+              "original": "1/4 cup extra-virgin olive oil",
+              "quantity": "1/4 cup",
+              "name": "extra-virgin olive oil",
+              "notes": "",
+              "checked": false,
+              "checklist": "Ingredients - Mapple-Cider Vinaigrette"
+            },
+            {
+              "original": "3 Tbs raw apple cider vinegar",
+              "quantity": "3",
+              "name": "Tbs raw apple cider vinegar",
+              "notes": "",
+              "checked": false,
+              "checklist": "Ingredients - Mapple-Cider Vinaigrette"
+            },
+            {
+              "original": "1 Tbs pure maple syrup",
+              "quantity": "1",
+              "name": "Tbs pure maple syrup",
+              "notes": "",
+              "checked": false,
+              "checklist": "Ingredients - Mapple-Cider Vinaigrette"
+            },
+            {
+              "original": "1 tsp Dijon mustard",
               "quantity": "1 tsp",
+              "name": "Dijon mustard",
+              "notes": "",
+              "checked": false,
+              "checklist": "Ingredients - Mapple-Cider Vinaigrette"
+            },
+            {
+              "original": "1 small garlic clove, finely grated",
+              "quantity": "1",
+              "name": "small garlic clove",
+              "notes": "finely grated",
+              "checked": false,
+              "checklist": "Ingredients - Mapple-Cider Vinaigrette"
+            },
+            {
+              "original": "1/2 tsp sea salt",
+              "quantity": "1/2 tsp",
+              "name": "sea salt",
+              "notes": "",
+              "checked": false,
+              "checklist": "Ingredients - Mapple-Cider Vinaigrette"
+            },
+            {
+              "original": "1/4 tsp black pepper",
+              "quantity": "1/4 tsp",
+              "name": "black pepper",
+              "notes": "",
+              "checked": false,
+              "checklist": "Ingredients - Mapple-Cider Vinaigrette"
+            },
+            {
+              "original": "Pinch ground cinnamon (optional fall warmth)",
+              "quantity": null,
+              "name": "Pinch ground cinnamon",
+              "notes": "",
+              "checked": false,
+              "checklist": "Ingredients - Mapple-Cider Vinaigrette"
+            }
+          ],
+          "is_multi_variant": false,
+          "combined_components": [
+            "Ingredients - Salad",
+            "Ingredients - Mapple-Cider Vinaigrette"
+          ]
+        }
+      ],
+      "dish_count": 2
+    },
+    "Friday": {
+      "dishes": [
+        {
+          "card_id": "663672fa0d71184a7d37e10c",
+          "name": "Smoked Burgers",
+          "ingredients": [
+            {
+              "original": "8 ground beef patties (pre-formed)",
+              "quantity": "8",
+              "name": "ground beef patties",
+              "notes": "",
+              "checked": false,
+              "checklist": "Ingredients"
+            },
+            {
+              "original": "8 burger buns",
+              "quantity": "8",
+              "name": "burger buns",
+              "notes": "",
+              "checked": false,
+              "checklist": "Ingredients"
+            },
+            {
+              "original": "Lettuce leaves",
+              "quantity": null,
+              "name": "Lettuce leaves",
+              "notes": "",
+              "checked": false,
+              "checklist": "Ingredients"
+            },
+            {
+              "original": "Tomato, sliced",
+              "quantity": null,
+              "name": "Tomato",
+              "notes": "sliced",
+              "checked": false,
+              "checklist": "Ingredients"
+            },
+            {
+              "original": "Onion, sliced and grilled",
+              "quantity": null,
+              "name": "Onion",
+              "notes": "sliced and grilled",
+              "checked": false,
+              "checklist": "Ingredients"
+            },
+            {
+              "original": "Gouda cheese slices",
+              "quantity": null,
+              "name": "Gouda cheese slices",
+              "notes": "",
+              "checked": false,
+              "checklist": "Ingredients"
+            },
+            {
+              "original": "Pickles, sliced",
+              "quantity": null,
+              "name": "Pickles",
+              "notes": "sliced",
+              "checked": false,
+              "checklist": "Ingredients"
+            },
+            {
+              "original": "Ketchup (or your favorite condiments)",
+              "quantity": null,
+              "name": "Ketchup",
+              "notes": "",
+              "checked": false,
+              "checklist": "Ingredients"
+            }
+          ],
+          "is_multi_variant": false
+        },
+        {
+          "card_id": "6a14ede4103bfaf04a3fecb4",
+          "name": "🥔 Roasted Potato Wedges",
+          "ingredients": [
+            {
+              "original": "6 medium russet or Yukon Gold potatoes",
+              "quantity": "6",
+              "name": "medium russet",
+              "notes": "Yukon Gold potatoes",
+              "checked": false,
+              "checklist": "Ingredients"
+            },
+            {
+              "original": "3 Tbs olive oil",
+              "quantity": "3",
+              "name": "Tbs olive oil",
+              "notes": "",
+              "checked": false,
+              "checklist": "Ingredients"
+            },
+            {
+              "original": "1 tsp salt",
+              "quantity": "1 tsp",
+              "name": "salt",
+              "notes": "",
+              "checked": false,
+              "checklist": "Ingredients"
+            },
+            {
+              "original": "½ tsp black pepper",
+              "quantity": "1/2 tsp",
+              "name": "black pepper",
+              "notes": "",
+              "checked": false,
+              "checklist": "Ingredients"
+            },
+            {
+              "original": "1 tsp garlic powder",
+              "quantity": "1 tsp",
+              "name": "garlic powder",
+              "notes": "",
+              "checked": false,
+              "checklist": "Ingredients"
+            },
+            {
+              "original": "1 tsp smoked paprika",
+              "quantity": "1 tsp",
+              "name": "smoked paprika",
+              "notes": "",
+              "checked": false,
+              "checklist": "Ingredients"
+            },
+            {
+              "original": "1 tsp Italian herbs",
+              "quantity": "1 tsp",
+              "name": "Italian herbs",
+              "notes": "",
+              "checked": false,
+              "checklist": "Ingredients"
+            }
+          ],
+          "is_multi_variant": false
+        },
+        {
+          "card_id": "6a14ee2dc0f5351a925cdee4",
+          "name": "🥗 Simple Greens Salad",
+          "ingredients": [
+            {
+              "original": "8 cups mixed greens or arugula",
+              "quantity": "8 cups",
+              "name": "mixed greens",
+              "notes": "arugula",
+              "checked": false,
+              "checklist": "Ingredients"
+            },
+            {
+              "original": "1 cup cherry tomatoes (optional)",
+              "quantity": "1 cup",
+              "name": "cherry tomatoes",
+              "notes": "",
+              "checked": false,
+              "checklist": "Ingredients"
+            },
+            {
+              "original": "1 cucumber (optional)",
+              "quantity": "1",
+              "name": "cucumber",
+              "notes": "",
+              "checked": false,
+              "checklist": "Ingredients"
+            },
+            {
+              "original": "¼ cup toasted nuts (optional)",
+              "quantity": "1/4 cup",
+              "name": "toasted nuts",
+              "notes": "",
+              "checked": false,
+              "checklist": "Ingredients"
+            },
+            {
+              "original": "¼ cup olive oil",
+              "quantity": "1/4 cup",
               "name": "olive oil",
+              "notes": "",
+              "checked": false,
+              "checklist": "Ingredients"
+            },
+            {
+              "original": "2 Tbs balsamic or red wine vinegar",
+              "quantity": "2",
+              "name": "Tbs balsamic",
+              "notes": "red wine vinegar",
+              "checked": false,
+              "checklist": "Ingredients"
+            },
+            {
+              "original": "1 tsp Dijon mustard",
+              "quantity": "1 tsp",
+              "name": "Dijon mustard",
+              "notes": "",
+              "checked": false,
+              "checklist": "Ingredients"
+            },
+            {
+              "original": "½ tsp salt",
+              "quantity": "1/2 tsp",
+              "name": "salt",
+              "notes": "",
+              "checked": false,
+              "checklist": "Ingredients"
+            },
+            {
+              "original": "¼ tsp pepper",
+              "quantity": "1/4 tsp",
+              "name": "pepper",
               "notes": "",
               "checked": false,
               "checklist": "Ingredients"
@@ -240,96 +1300,339 @@
       ],
       "dish_count": 3
     },
-    "Thursday": {
+    "Weekend": {
       "dishes": [
         {
-          "card_id": "67932521ddf7155679785abd",
-          "name": "Egg Roll in a Bowl",
+          "card_id": "68e3f0b6ea944a0c897818bc",
+          "name": "Chicken Tikka Marsala",
           "ingredients": [
             {
-              "original": "2 Tbs olive oil",
+              "original": "1.5 lbs boneless, skinless chicken thighs, cut into 1.5-inch chunks (juicy, tender protein)",
+              "quantity": "1.5 lbs",
+              "name": "boneless",
+              "notes": "skinless chicken thighs, cut into 1.5-inch chunks (juicy, tender protein)",
+              "checked": false,
+              "checklist": "Ingredients - Chicken Marinade"
+            },
+            {
+              "original": "1 cup coconut yogurt (dairy-free, unsweetened, e.g., Foreger)",
+              "quantity": "1 cup",
+              "name": "coconut yogurt (dairy-free",
+              "notes": "unsweetened, e.g., Foreger)",
+              "checked": false,
+              "checklist": "Ingredients - Chicken Marinade"
+            },
+            {
+              "original": "2 Tbs lemon juice (freshly squeezed, for tang)",
+              "quantity": "2",
+              "name": "Tbs lemon juice (freshly squeezed",
+              "notes": "for tang)",
+              "checked": false,
+              "checklist": "Ingredients - Chicken Marinade"
+            },
+            {
+              "original": "3 garlic cloves, minced",
+              "quantity": "3",
+              "name": "garlic cloves",
+              "notes": "minced",
+              "checked": false,
+              "checklist": "Ingredients - Chicken Marinade"
+            },
+            {
+              "original": "1-inch ginger, grated",
+              "quantity": "1",
+              "name": "-inch ginger",
+              "notes": "grated",
+              "checked": false,
+              "checklist": "Ingredients - Chicken Marinade"
+            },
+            {
+              "original": "1 tsp ground cumin",
+              "quantity": "1 tsp",
+              "name": "ground cumin",
+              "notes": "",
+              "checked": false,
+              "checklist": "Ingredients - Chicken Marinade"
+            },
+            {
+              "original": "1 tsp ground coriander",
+              "quantity": "1 tsp",
+              "name": "ground coriander",
+              "notes": "",
+              "checked": false,
+              "checklist": "Ingredients - Chicken Marinade"
+            },
+            {
+              "original": "1 tsp smoked paprika",
+              "quantity": "1 tsp",
+              "name": "smoked paprika",
+              "notes": "",
+              "checked": false,
+              "checklist": "Ingredients - Chicken Marinade"
+            },
+            {
+              "original": "1/2 tsp ground turmeric",
+              "quantity": "1/2 tsp",
+              "name": "ground turmeric",
+              "notes": "",
+              "checked": false,
+              "checklist": "Ingredients - Chicken Marinade"
+            },
+            {
+              "original": "1/2 tsp garam masala",
+              "quantity": "1/2 tsp",
+              "name": "garam masala",
+              "notes": "",
+              "checked": false,
+              "checklist": "Ingredients - Chicken Marinade"
+            },
+            {
+              "original": "1/2 tsp cayenne pepper (adjust for heat)",
+              "quantity": "1/2 tsp",
+              "name": "cayenne pepper",
+              "notes": "",
+              "checked": false,
+              "checklist": "Ingredients - Chicken Marinade"
+            },
+            {
+              "original": "1 tsp sea salt",
+              "quantity": "1 tsp",
+              "name": "sea salt",
+              "notes": "",
+              "checked": false,
+              "checklist": "Ingredients - Chicken Marinade"
+            },
+            {
+              "original": "2 Tbs olive oil (seed-oil-free, per your preference)",
+              "quantity": "2",
+              "name": "Tbs olive oil (seed-oil-free",
+              "notes": "per your preference)",
+              "checked": false,
+              "checklist": "Ingredients - Chicken Marinade"
+            },
+            {
+              "original": "2 Tbs olive oil or avocado oil (seed-oil-free, per your cake query)",
               "quantity": "2",
               "name": "Tbs olive oil",
-              "notes": "",
+              "notes": "avocado oil (seed-oil-free, per your cake query)",
               "checked": false,
-              "checklist": "Ingredients"
+              "checklist": "Ingredients - Tikka Masala Sauce"
             },
             {
-              "original": "1 yellow onion",
+              "original": "1 medium onion, finely diced",
               "quantity": "1",
-              "name": "yellow onion",
-              "notes": "",
+              "name": "medium onion",
+              "notes": "finely diced",
               "checked": false,
-              "checklist": "Ingredients"
+              "checklist": "Ingredients - Tikka Masala Sauce"
             },
             {
-              "original": "6 stalks green onion",
-              "quantity": "6 stalks",
-              "name": "green onion",
-              "notes": "",
-              "checked": false,
-              "checklist": "Ingredients"
-            },
-            {
-              "original": "4 garlic cloves",
-              "quantity": "4",
+              "original": "3 garlic cloves, minced",
+              "quantity": "3",
               "name": "garlic cloves",
-              "notes": "",
+              "notes": "minced",
               "checked": false,
-              "checklist": "Ingredients"
+              "checklist": "Ingredients - Tikka Masala Sauce"
             },
             {
-              "original": "1 Tbs ginger, peeled and grated",
+              "original": "1-inch ginger, grated",
               "quantity": "1",
-              "name": "Tbs ginger",
-              "notes": "peeled and grated",
+              "name": "-inch ginger",
+              "notes": "grated",
               "checked": false,
-              "checklist": "Ingredients"
+              "checklist": "Ingredients - Tikka Masala Sauce"
             },
             {
-              "original": "1 lb ground beef",
-              "quantity": "1 lb",
-              "name": "ground beef",
+              "original": "1/2 cup red or yellow bell pepper, diced small (per your preference, limited quantity)",
+              "quantity": "1/2 cup",
+              "name": "red",
+              "notes": "yellow bell pepper, diced small (per your preference, limited quantity)",
+              "checked": false,
+              "checklist": "Ingredients - Tikka Masala Sauce"
+            },
+            {
+              "original": "2 cups cauliflower florets, small (fiber, vitamin C)",
+              "quantity": "2 cups",
+              "name": "cauliflower florets",
+              "notes": "small (fiber, vitamin C)",
+              "checked": false,
+              "checklist": "Ingredients - Tikka Masala Sauce"
+            },
+            {
+              "original": "1 cup diced carrots (vitamin A)",
+              "quantity": "1 cup",
+              "name": "diced carrots",
               "notes": "",
               "checked": false,
-              "checklist": "Ingredients"
+              "checklist": "Ingredients - Tikka Masala Sauce"
             },
             {
-              "original": "1 small green cabbage, shredded",
-              "quantity": "1",
-              "name": "small green cabbage",
-              "notes": "shredded",
-              "checked": false,
-              "checklist": "Ingredients"
-            },
-            {
-              "original": "4 carrots (grated)",
-              "quantity": "4",
-              "name": "carrots",
+              "original": "1 can (15 oz) crushed tomatoes (San Marzano for sweetness)",
+              "quantity": "1 can",
+              "name": "(15 oz) crushed tomatoes",
               "notes": "",
               "checked": false,
-              "checklist": "Ingredients"
+              "checklist": "Ingredients - Tikka Masala Sauce"
             },
             {
-              "original": "Glass noodles, organic sweet potato (Costco)",
+              "original": "1 can (14 oz) coconut milk (full-fat, e.g., Native Forest, for creaminess)",
+              "quantity": "1 can",
+              "name": "(14 oz) coconut milk (full-fat",
+              "notes": "e.g., Native Forest, for creaminess)",
+              "checked": false,
+              "checklist": "Ingredients - Tikka Masala Sauce"
+            },
+            {
+              "original": "1 tsp ground cumin",
+              "quantity": "1 tsp",
+              "name": "ground cumin",
+              "notes": "",
+              "checked": false,
+              "checklist": "Ingredients - Tikka Masala Sauce"
+            },
+            {
+              "original": "1 tsp ground coriander",
+              "quantity": "1 tsp",
+              "name": "ground coriander",
+              "notes": "",
+              "checked": false,
+              "checklist": "Ingredients - Tikka Masala Sauce"
+            },
+            {
+              "original": "1 tsp smoked paprika",
+              "quantity": "1 tsp",
+              "name": "smoked paprika",
+              "notes": "",
+              "checked": false,
+              "checklist": "Ingredients - Tikka Masala Sauce"
+            },
+            {
+              "original": "1 tsp garam masala",
+              "quantity": "1 tsp",
+              "name": "garam masala",
+              "notes": "",
+              "checked": false,
+              "checklist": "Ingredients - Tikka Masala Sauce"
+            },
+            {
+              "original": "1/2 tsp cayenne pepper (adjust for heat)",
+              "quantity": "1/2 tsp",
+              "name": "cayenne pepper",
+              "notes": "",
+              "checked": false,
+              "checklist": "Ingredients - Tikka Masala Sauce"
+            },
+            {
+              "original": "Salt and black pepper, to taste",
               "quantity": null,
-              "name": "Glass noodles",
-              "notes": "organic sweet potato (Costco)",
+              "name": "Salt and black pepper",
+              "notes": "to taste",
+              "checked": false,
+              "checklist": "Ingredients - Tikka Masala Sauce"
+            },
+            {
+              "original": "1/4 cup fresh cilantro, chopped (garnish)",
+              "quantity": "1/4 cup",
+              "name": "fresh cilantro",
+              "notes": "chopped (garnish)",
+              "checked": false,
+              "checklist": "Ingredients - Tikka Masala Sauce"
+            }
+          ],
+          "is_multi_variant": false,
+          "combined_components": [
+            "Ingredients - Chicken Marinade",
+            "Ingredients - Tikka Masala Sauce"
+          ]
+        },
+        {
+          "card_id": "6985dc85aa612192472afd01",
+          "name": "Garlic Turmeric Rice",
+          "ingredients": [
+            {
+              "original": "Ingredients:",
+              "quantity": null,
+              "name": "Ingredients:",
+              "notes": "",
               "checked": false,
               "checklist": "Ingredients"
             },
             {
-              "original": "1/2 small purple cabbage, shredded",
+              "original": "6-7 pieces of garlic",
+              "quantity": "6-7 pieces",
+              "name": "garlic",
+              "notes": "",
+              "checked": false,
+              "checklist": "Ingredients"
+            },
+            {
+              "original": "1/2 onion",
               "quantity": "1/2",
-              "name": "small purple cabbage",
-              "notes": "shredded",
+              "name": "onion",
+              "notes": "",
               "checked": false,
               "checklist": "Ingredients"
             },
             {
-              "original": "2 packs Kevin's teriyaki sauce (Costco)",
-              "quantity": "2",
-              "name": "packs Kevin's teriyaki sauce",
+              "original": "80g broccolini",
+              "quantity": "80 g",
+              "name": "broccolini",
+              "notes": "",
+              "checked": false,
+              "checklist": "Ingredients"
+            },
+            {
+              "original": "1/4 red bell pepper",
+              "quantity": "1/4",
+              "name": "red bell pepper",
+              "notes": "",
+              "checked": false,
+              "checklist": "Ingredients"
+            },
+            {
+              "original": "3 Tbs avocado oil",
+              "quantity": "3",
+              "name": "Tbs avocado oil",
+              "notes": "",
+              "checked": false,
+              "checklist": "Ingredients"
+            },
+            {
+              "original": "pinch crushed pepper flakes",
+              "quantity": null,
+              "name": "pinch crushed pepper flakes",
+              "notes": "",
+              "checked": false,
+              "checklist": "Ingredients"
+            },
+            {
+              "original": "1/4 cup corn",
+              "quantity": "1/4 cup",
+              "name": "corn",
+              "notes": "",
+              "checked": false,
+              "checklist": "Ingredients"
+            },
+            {
+              "original": "1 1/2 cups basmati rice (cooked)",
+              "quantity": "1 1/2 cups",
+              "name": "basmati rice",
+              "notes": "",
+              "checked": false,
+              "checklist": "Ingredients"
+            },
+            {
+              "original": "1 tsp turmeric",
+              "quantity": "1 tsp",
+              "name": "turmeric",
+              "notes": "",
+              "checked": false,
+              "checklist": "Ingredients"
+            },
+            {
+              "original": "pinch of salt",
+              "quantity": null,
+              "name": "pinch of salt",
               "notes": "",
               "checked": false,
               "checklist": "Ingredients"
@@ -338,134 +1641,22 @@
           "is_multi_variant": false
         },
         {
-          "card_id": "69268ee4daa745fa17efe602",
-          "name": "Scallion Pancakes",
+          "card_id": "6732d930a8b82e77dfc7ecbf",
+          "name": "Edamame",
           "ingredients": [
             {
-              "original": "4 Tbs light soy sauce",
-              "quantity": "4",
-              "name": "Tbs light soy sauce",
-              "notes": "",
-              "checked": false,
-              "checklist": "Ingredients - Pancake Dipping Sauce"
-            },
-            {
-              "original": "2 Tbs Chinese vinegar",
-              "quantity": "2",
-              "name": "Tbs Chinese vinegar",
-              "notes": "",
-              "checked": false,
-              "checklist": "Ingredients - Pancake Dipping Sauce"
-            },
-            {
-              "original": "4 cloves garlic, pressed",
-              "quantity": "4 cloves",
-              "name": "garlic",
-              "notes": "pressed",
-              "checked": false,
-              "checklist": "Ingredients - Pancake Dipping Sauce"
-            },
-            {
-              "original": "1 tsp sesame oil",
-              "quantity": "1 tsp",
-              "name": "sesame oil",
-              "notes": "",
-              "checked": false,
-              "checklist": "Ingredients - Pancake Dipping Sauce"
-            },
-            {
-              "original": "1 Tbs sugar (taste first, can add up to 1.5 more)",
-              "quantity": "1",
-              "name": "Tbs sugar (taste first",
-              "notes": "can add up to 1.5 more)",
-              "checked": false,
-              "checklist": "Ingredients - Pancake Dipping Sauce"
-            },
-            {
-              "original": "1 Tbs water",
-              "quantity": "1",
-              "name": "Tbs water",
-              "notes": "",
-              "checked": false,
-              "checklist": "Ingredients - Pancake Dipping Sauce"
-            },
-            {
-              "original": "1 green onion, green part only",
-              "quantity": "1",
-              "name": "green onion",
-              "notes": "green part only",
-              "checked": false,
-              "checklist": "Ingredients - Pancake Dipping Sauce"
-            },
-            {
-              "original": "2 packages scallion pancakes (10 ct each)",
-              "quantity": "2",
-              "name": "packages scallion pancakes",
-              "notes": "",
-              "checked": false,
-              "checklist": "Ingredients"
-            }
-          ],
-          "is_multi_variant": false,
-          "combined_components": [
-            "Ingredients - Pancake Dipping Sauce",
-            "Ingredients"
-          ]
-        }
-      ],
-      "dish_count": 2
-    },
-    "Friday": {
-      "dishes": [
-        {
-          "card_id": "6a7e8d1f6d8c8154aec5c987",
-          "name": "🐟 Sheet-Pan Salmon + Roasted Veggies",
-          "ingredients": [
-            {
-              "original": "Salmon fillets (4-5)",
-              "quantity": null,
-              "name": "Salmon fillets",
+              "original": "1 lb frozen edamame in pods (unshelled for authentic finger-food fun)",
+              "quantity": "1 lb",
+              "name": "frozen edamame in pods",
               "notes": "",
               "checked": false,
               "checklist": "Ingredients"
             },
             {
-              "original": "Broccoli or asparagus",
+              "original": "Flaky sea salt (like Maldon), to taste (~1 tsp total)",
               "quantity": null,
-              "name": "Broccoli",
-              "notes": "asparagus",
-              "checked": false,
-              "checklist": "Ingredients"
-            },
-            {
-              "original": "Baby potatoes",
-              "quantity": null,
-              "name": "Baby potatoes",
-              "notes": "",
-              "checked": false,
-              "checklist": "Ingredients"
-            },
-            {
-              "original": "Lemon",
-              "quantity": null,
-              "name": "Lemon",
-              "notes": "",
-              "checked": false,
-              "checklist": "Ingredients"
-            },
-            {
-              "original": "Garlic",
-              "quantity": null,
-              "name": "Garlic",
-              "notes": "",
-              "checked": false,
-              "checklist": "Ingredients"
-            },
-            {
-              "original": "Olive oil",
-              "quantity": null,
-              "name": "Olive oil",
-              "notes": "",
+              "name": "Flaky sea salt",
+              "notes": "to taste (~1 tsp total)",
               "checked": false,
               "checklist": "Ingredients"
             }
@@ -473,220 +1664,203 @@
           "is_multi_variant": false
         }
       ],
-      "dish_count": 1
+      "dish_count": 3
     },
-    "Weekend": {
+    "Next Monday": {
       "dishes": [
         {
-          "card_id": "6aa06bac1d1ff340534614de",
-          "name": "Mediterranean Bowl with Lemon-Herb Chicken",
+          "card_id": "6aa06880ee9adcba2db5fd89",
+          "name": "Build-Your-Own Pizza Night",
           "ingredients": [
             {
-              "original": "3 boneless skinless chicken breasts (pounded to even 1/2-3/4 inch)",
-              "quantity": "3",
-              "name": "boneless skinless chicken breasts",
-              "notes": "",
-              "checked": false,
-              "checklist": "Ingredients - Lemon-Herb Chicken"
-            },
-            {
-              "original": "3 Tbs extra-virgin olive oil",
-              "quantity": "3",
-              "name": "Tbs extra-virgin olive oil",
-              "notes": "",
-              "checked": false,
-              "checklist": "Ingredients - Lemon-Herb Chicken"
-            },
-            {
-              "original": "3 Tbs fresh lemon juice + zest of 1 lemon",
-              "quantity": "3",
-              "name": "Tbs fresh lemon juice + zest of 1 lemon",
-              "notes": "",
-              "checked": false,
-              "checklist": "Ingredients - Lemon-Herb Chicken"
-            },
-            {
-              "original": "3 garlic cloves, minced",
-              "quantity": "3",
-              "name": "garlic cloves",
-              "notes": "minced",
-              "checked": false,
-              "checklist": "Ingredients - Lemon-Herb Chicken"
-            },
-            {
-              "original": "1 tsp dried oregano",
-              "quantity": "1 tsp",
-              "name": "dried oregano",
-              "notes": "",
-              "checked": false,
-              "checklist": "Ingredients - Lemon-Herb Chicken"
-            },
-            {
-              "original": "1 tsp dried thyme or Italian seasoning",
-              "quantity": "1 tsp",
-              "name": "dried thyme",
-              "notes": "Italian seasoning",
-              "checked": false,
-              "checklist": "Ingredients - Lemon-Herb Chicken"
-            },
-            {
-              "original": "1/2 tsp sea salt",
-              "quantity": "1/2 tsp",
-              "name": "sea salt",
-              "notes": "",
-              "checked": false,
-              "checklist": "Ingredients - Lemon-Herb Chicken"
-            },
-            {
-              "original": "1/4 tsp black pepper",
-              "quantity": "1/4 tsp",
-              "name": "black pepper",
-              "notes": "",
-              "checked": false,
-              "checklist": "Ingredients - Lemon-Herb Chicken"
-            },
-            {
-              "original": "1.5 cups quinoa (or rice, cooked in vegetable broth)",
-              "quantity": "1.5 cups",
-              "name": "quinoa (or rice",
-              "notes": "cooked in vegetable broth)",
-              "checked": false,
-              "checklist": "Ingredients - Bowl Components"
-            },
-            {
-              "original": "OR 6-8 cups mixed greens for a lighter base",
+              "original": "Crushed tomato sauce",
               "quantity": null,
-              "name": "OR 6-8 cups mixed greens for a lighter base",
+              "name": "Crushed tomato sauce",
               "notes": "",
               "checked": false,
-              "checklist": "Ingredients - Bowl Components"
+              "checklist": "Ingredients"
             },
             {
-              "original": "1 English cucumber, diced or sliced",
+              "original": "Optional: dairy-free pesto (second sauce)",
+              "quantity": null,
+              "name": "Optional: dairy-free pesto",
+              "notes": "",
+              "checked": false,
+              "checklist": "Ingredients"
+            },
+            {
+              "original": "Shredded mozzarella (real cheese bowl)",
+              "quantity": null,
+              "name": "Shredded mozzarella",
+              "notes": "",
+              "checked": false,
+              "checklist": "Ingredients"
+            },
+            {
+              "original": "Optional Parmesan, for after baking",
+              "quantity": null,
+              "name": "Optional Parmesan",
+              "notes": "for after baking",
+              "checked": false,
+              "checklist": "Ingredients"
+            },
+            {
+              "original": "Dairy-free mozzarella shreds - Daiya (DF bowl)",
+              "quantity": null,
+              "name": "Dairy-free mozzarella shreds - Daiya",
+              "notes": "",
+              "checked": false,
+              "checklist": "Ingredients"
+            },
+            {
+              "original": "Nutritional yeast, for no-cheese pies",
+              "quantity": null,
+              "name": "Nutritional yeast",
+              "notes": "for no-cheese pies",
+              "checked": false,
+              "checklist": "Ingredients"
+            },
+            {
+              "original": "8 oz mushrooms, sliced",
+              "quantity": "8 oz",
+              "name": "mushrooms",
+              "notes": "sliced",
+              "checked": false,
+              "checklist": "Ingredients"
+            },
+            {
+              "original": "1 red or yellow bell pepper, sliced (NO green)",
               "quantity": "1",
-              "name": "English cucumber",
-              "notes": "diced or sliced",
+              "name": "red",
+              "notes": "yellow bell pepper, sliced (NO green)",
               "checked": false,
-              "checklist": "Ingredients - Bowl Components"
+              "checklist": "Ingredients"
             },
             {
-              "original": "1.5 cups cherry tomatoes, halved",
-              "quantity": "1.5 cups",
-              "name": "cherry tomatoes",
-              "notes": "halved",
-              "checked": false,
-              "checklist": "Ingredients - Bowl Components"
-            },
-            {
-              "original": "1/2 small red onion, thinly sliced (soak in ice water 5 min to mellow)",
-              "quantity": "1/2",
-              "name": "small red onion",
-              "notes": "thinly sliced (soak in ice water 5 min to mellow)",
-              "checked": false,
-              "checklist": "Ingredients - Bowl Components"
-            },
-            {
-              "original": "1/2 cup Kalamata olives, pitted and halved (optional)",
-              "quantity": "1/2 cup",
-              "name": "Kalamata olives",
-              "notes": "pitted and halved (optional)",
-              "checked": false,
-              "checklist": "Ingredients - Bowl Components"
-            },
-            {
-              "original": "1 avocado, sliced (optional)",
+              "original": "1 onion, thinly sliced",
               "quantity": "1",
-              "name": "avocado",
-              "notes": "sliced (optional)",
+              "name": "onion",
+              "notes": "thinly sliced",
               "checked": false,
-              "checklist": "Ingredients - Bowl Components"
+              "checklist": "Ingredients"
             },
             {
-              "original": "1/4 cup fresh parsley or cilantro, chopped",
-              "quantity": "1/4 cup",
-              "name": "fresh parsley",
-              "notes": "cilantro, chopped",
-              "checked": false,
-              "checklist": "Ingredients - Bowl Components"
-            },
-            {
-              "original": "1/2-3/4 cup hummus (seed-oil-free: Ithaca, Cedars, or Roots)",
-              "quantity": "1/2-3/4 cup",
-              "name": "hummus (seed-oil-free: Ithaca",
-              "notes": "Cedars, or Roots)",
-              "checked": false,
-              "checklist": "Ingredients - Bowl Components"
-            },
-            {
-              "original": "1.5 cups white rice (kid-friendly base - make alongside the quinoa)",
-              "quantity": "1.5 cups",
-              "name": "white rice",
-              "notes": "",
-              "checked": false,
-              "checklist": "Ingredients - Bowl Components"
-            },
-            {
-              "original": "1/4 cup tahini (pure sesame paste, no added seed oils)",
-              "quantity": "1/4 cup",
-              "name": "tahini (pure sesame paste",
-              "notes": "no added seed oils)",
-              "checked": false,
-              "checklist": "Ingredients - Tahini-Lemon Dressing"
-            },
-            {
-              "original": "3 Tbs fresh lemon juice",
-              "quantity": "3",
-              "name": "Tbs fresh lemon juice",
-              "notes": "",
-              "checked": false,
-              "checklist": "Ingredients - Tahini-Lemon Dressing"
-            },
-            {
-              "original": "2 Tbs extra-virgin olive oil",
+              "original": "2 tomatoes, sliced",
               "quantity": "2",
-              "name": "Tbs extra-virgin olive oil",
+              "name": "tomatoes",
+              "notes": "sliced",
+              "checked": false,
+              "checklist": "Ingredients"
+            },
+            {
+              "original": "1/2 cup olives",
+              "quantity": "1/2 cup",
+              "name": "olives",
               "notes": "",
               "checked": false,
-              "checklist": "Ingredients - Tahini-Lemon Dressing"
+              "checklist": "Ingredients"
             },
             {
-              "original": "1 garlic clove, grated",
-              "quantity": "1",
-              "name": "garlic clove",
-              "notes": "grated",
-              "checked": false,
-              "checklist": "Ingredients - Tahini-Lemon Dressing"
-            },
-            {
-              "original": "2-4 Tbs water (to thin)",
-              "quantity": "2-4",
-              "name": "Tbs water",
-              "notes": "",
-              "checked": false,
-              "checklist": "Ingredients - Tahini-Lemon Dressing"
-            },
-            {
-              "original": "1/2 tsp sea salt",
-              "quantity": "1/2 tsp",
-              "name": "sea salt",
-              "notes": "",
-              "checked": false,
-              "checklist": "Ingredients - Tahini-Lemon Dressing"
-            },
-            {
-              "original": "Pinch black pepper",
+              "original": "Fresh basil",
               "quantity": null,
-              "name": "Pinch black pepper",
+              "name": "Fresh basil",
               "notes": "",
               "checked": false,
-              "checklist": "Ingredients - Tahini-Lemon Dressing"
+              "checklist": "Ingredients"
+            },
+            {
+              "original": "2 cups cooked chicken, diced",
+              "quantity": "2 cups",
+              "name": "cooked chicken",
+              "notes": "diced",
+              "checked": false,
+              "checklist": "Ingredients"
+            },
+            {
+              "original": "Optional turkey pepperoni",
+              "quantity": null,
+              "name": "Optional turkey pepperoni",
+              "notes": "",
+              "checked": false,
+              "checklist": "Ingredients"
+            },
+            {
+              "original": "Olive oil, for brushing the rim",
+              "quantity": null,
+              "name": "Olive oil",
+              "notes": "for brushing the rim",
+              "checked": false,
+              "checklist": "Ingredients"
+            },
+            {
+              "original": "Parchment squares, one per pizza",
+              "quantity": null,
+              "name": "Parchment squares",
+              "notes": "one per pizza",
+              "checked": false,
+              "checklist": "Ingredients"
+            },
+            {
+              "original": "2 1/4 cups warm water (about 110F)",
+              "quantity": "2 1/4 cups",
+              "name": "warm water",
+              "notes": "",
+              "checked": false,
+              "checklist": "Ingredients - Dough (tripled)"
+            },
+            {
+              "original": "2 Tbs active dry yeast (about 3 packets)",
+              "quantity": "2",
+              "name": "Tbs active dry yeast",
+              "notes": "",
+              "checked": false,
+              "checklist": "Ingredients - Dough (tripled)"
+            },
+            {
+              "original": "2 Tbs organic cane sugar",
+              "quantity": "2",
+              "name": "Tbs organic cane sugar",
+              "notes": "",
+              "checked": false,
+              "checklist": "Ingredients - Dough (tripled)"
+            },
+            {
+              "original": "6 Tbs olive oil",
+              "quantity": "6",
+              "name": "Tbs olive oil",
+              "notes": "",
+              "checked": false,
+              "checklist": "Ingredients - Dough (tripled)"
+            },
+            {
+              "original": "1 Tbs salt",
+              "quantity": "1",
+              "name": "Tbs salt",
+              "notes": "",
+              "checked": false,
+              "checklist": "Ingredients - Dough (tripled)"
+            },
+            {
+              "original": "6 cups all-purpose flour, plus more as needed",
+              "quantity": "6 cups",
+              "name": "all-purpose flour",
+              "notes": "plus more as needed",
+              "checked": false,
+              "checklist": "Ingredients - Dough (tripled)"
+            },
+            {
+              "original": "SHORTCUT: or buy 6 store-bought dough balls instead",
+              "quantity": null,
+              "name": "SHORTCUT:",
+              "notes": "buy 6 store-bought dough balls instead",
+              "checked": false,
+              "checklist": "Ingredients - Dough (tripled)"
             }
           ],
           "is_multi_variant": false,
           "combined_components": [
-            "Ingredients - Lemon-Herb Chicken",
-            "Ingredients - Bowl Components",
-            "Ingredients - Tahini-Lemon Dressing"
+            "Ingredients",
+            "Ingredients - Dough (tripled)"
           ]
         }
       ],
