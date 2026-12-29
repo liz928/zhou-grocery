@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T05:00:06.470005",
+  "generated_at": "2026-12-29T10:44:34.876705",
   "source": "Trello 2 Week Meal Plan",
   "days": {
     "Tuesday": {
@@ -272,386 +272,75 @@
           "is_multi_variant": false
         },
         {
-          "card_id": "6630ff0f74979ccc88123410",
-          "name": "Baja Fish Taco’s",
-          "ingredients": [],
-          "is_multi_variant": true,
-          "variants": [
+          "card_id": "6b33c8287540c3d7d1e57a61",
+          "name": "Guacamole **Make in AM**",
+          "ingredients": [
             {
-              "name": "Ingredients - Fish",
-              "ingredients": [
-                {
-                  "original": "1 lb white fish fillets (cod, mahi-mahi, or tilapia)",
-                  "quantity": "1 lb",
-                  "name": "white fish fillets (cod",
-                  "notes": "mahi-mahi, or tilapia)",
-                  "checked": false,
-                  "checklist": "Ingredients - Fish"
-                },
-                {
-                  "original": "2 Tbs olive oil",
-                  "quantity": "2",
-                  "name": "Tbs olive oil",
-                  "notes": "",
-                  "checked": false,
-                  "checklist": "Ingredients - Fish"
-                },
-                {
-                  "original": "1 tsp smoked paprika",
-                  "quantity": "1 tsp",
-                  "name": "smoked paprika",
-                  "notes": "",
-                  "checked": false,
-                  "checklist": "Ingredients - Fish"
-                },
-                {
-                  "original": "1 tsp garlic powder",
-                  "quantity": "1 tsp",
-                  "name": "garlic powder",
-                  "notes": "",
-                  "checked": false,
-                  "checklist": "Ingredients - Fish"
-                },
-                {
-                  "original": "1/2 tsp cumin",
-                  "quantity": "1/2 tsp",
-                  "name": "cumin",
-                  "notes": "",
-                  "checked": false,
-                  "checklist": "Ingredients - Fish"
-                },
-                {
-                  "original": "1/2 tsp chili powder (optional for mild heat)",
-                  "quantity": "1/2 tsp",
-                  "name": "chili powder",
-                  "notes": "",
-                  "checked": false,
-                  "checklist": "Ingredients - Fish"
-                },
-                {
-                  "original": "1/2 tsp salt",
-                  "quantity": "1/2 tsp",
-                  "name": "salt",
-                  "notes": "",
-                  "checked": false,
-                  "checklist": "Ingredients - Fish"
-                },
-                {
-                  "original": "1/4 tsp black pepper",
-                  "quantity": "1/4 tsp",
-                  "name": "black pepper",
-                  "notes": "",
-                  "checked": false,
-                  "checklist": "Ingredients - Fish"
-                },
-                {
-                  "original": "Juice of 1 lime",
-                  "quantity": null,
-                  "name": "Juice of 1 lime",
-                  "notes": "",
-                  "checked": false,
-                  "checklist": "Ingredients - Fish"
-                },
-                {
-                  "original": "18-20 Tortillas (corn or cassava flour)",
-                  "quantity": "18-20",
-                  "name": "Tortillas (corn",
-                  "notes": "cassava flour)",
-                  "checked": false,
-                  "checklist": "Ingredients - Fish"
-                }
-              ]
-            },
-            {
-              "name": "Ingredients - Cabbage Slaw",
-              "ingredients": [
-                {
-                  "original": "1 cup shredded cabbage (green or purple, or a mix)",
-                  "quantity": "1 cup",
-                  "name": "shredded cabbage (green",
-                  "notes": "purple, or a mix)",
-                  "checked": false,
-                  "checklist": "Ingredients - Cabbage Slaw"
-                },
-                {
-                  "original": "1/2 cup julienned carrots",
-                  "quantity": "1/2 cup",
-                  "name": "julienned carrots",
-                  "notes": "",
-                  "checked": false,
-                  "checklist": "Ingredients - Cabbage Slaw"
-                },
-                {
-                  "original": "1/4 cup diced red onion",
-                  "quantity": "1/4 cup",
-                  "name": "diced red onion",
-                  "notes": "",
-                  "checked": false,
-                  "checklist": "Ingredients - Cabbage Slaw"
-                },
-                {
-                  "original": "1/4 cup chopped cilantro",
-                  "quantity": "1/4 cup",
-                  "name": "chopped cilantro",
-                  "notes": "",
-                  "checked": false,
-                  "checklist": "Ingredients - Cabbage Slaw"
-                },
-                {
-                  "original": "Squeeze of lime + pinch of salt",
-                  "quantity": null,
-                  "name": "Squeeze of lime + pinch of salt",
-                  "notes": "",
-                  "checked": false,
-                  "checklist": "Ingredients - Cabbage Slaw"
-                }
-              ]
-            },
-            {
-              "name": "Ingredients - Fresh Pico de Gallo",
-              "ingredients": [
-                {
-                  "original": "4-5 medium tomatoes, diced (~2-2 1/2 cups)",
-                  "quantity": "4-5",
-                  "name": "medium tomatoes",
-                  "notes": "diced (~2-2 1/2 cups)",
-                  "checked": false,
-                  "checklist": "Ingredients - Fresh Pico de Gallo"
-                },
-                {
-                  "original": "1/2 medium red onion, finely diced (~ 1/2-3/4 cup)",
-                  "quantity": "1/2",
-                  "name": "medium red onion",
-                  "notes": "finely diced (~ 1/2-3/4 cup)",
-                  "checked": false,
-                  "checklist": "Ingredients - Fresh Pico de Gallo"
-                },
-                {
-                  "original": "1/4 cup fresh cilantro, chopped",
-                  "quantity": "1/4 cup",
-                  "name": "fresh cilantro",
-                  "notes": "chopped",
-                  "checked": false,
-                  "checklist": "Ingredients - Fresh Pico de Gallo"
-                },
-                {
-                  "original": ".5 jalapeños, seeded and finely diced (adjust for heat)",
-                  "quantity": null,
-                  "name": ".5 jalapeños",
-                  "notes": "seeded and finely diced (adjust for heat)",
-                  "checked": false,
-                  "checklist": "Ingredients - Fresh Pico de Gallo"
-                },
-                {
-                  "original": "Juice of 2 limes (~3-4 Tbs)",
-                  "quantity": null,
-                  "name": "Juice of 2 limes",
-                  "notes": "",
-                  "checked": false,
-                  "checklist": "Ingredients - Fresh Pico de Gallo"
-                },
-                {
-                  "original": "Sea salt to taste",
-                  "quantity": null,
-                  "name": "Sea salt to taste",
-                  "notes": "",
-                  "checked": false,
-                  "checklist": "Ingredients - Fresh Pico de Gallo"
-                }
-              ]
-            },
-            {
-              "name": "Ingredients - Homemade Guacamole",
-              "ingredients": [
-                {
-                  "original": "8 ripe avocados, pitted and scooped (~4-5 cups mashed)",
-                  "quantity": "8",
-                  "name": "ripe avocados",
-                  "notes": "pitted and scooped (~4-5 cups mashed)",
-                  "checked": false,
-                  "checklist": "Ingredients - Homemade Guacamole"
-                },
-                {
-                  "original": "1/4-1/2 cup fresh cilantro, chopped",
-                  "quantity": "1/4-1/2 cup",
-                  "name": "fresh cilantro",
-                  "notes": "chopped",
-                  "checked": false,
-                  "checklist": "Ingredients - Homemade Guacamole"
-                },
-                {
-                  "original": "1/2 medium red onion, finely diced (~ 1/2 cup)",
-                  "quantity": "1/2",
-                  "name": "medium red onion",
-                  "notes": "finely diced (~ 1/2 cup)",
-                  "checked": false,
-                  "checklist": "Ingredients - Homemade Guacamole"
-                },
-                {
-                  "original": "2-3 medium tomatoes, diced (~1-1 1/2 cups)",
-                  "quantity": "2-3",
-                  "name": "medium tomatoes",
-                  "notes": "diced (~1-1 1/2 cups)",
-                  "checked": false,
-                  "checklist": "Ingredients - Homemade Guacamole"
-                },
-                {
-                  "original": "1-2 jalapeños, seeded and finely diced (adjust for heat)",
-                  "quantity": "1-2",
-                  "name": "jalapeños",
-                  "notes": "seeded and finely diced (adjust for heat)",
-                  "checked": false,
-                  "checklist": "Ingredients - Homemade Guacamole"
-                },
-                {
-                  "original": "Guac seasoning (to taste; or use 1-2 tsp cumin + 1 tsp garlic powder + salt)",
-                  "quantity": null,
-                  "name": "Guac seasoning (to taste;",
-                  "notes": "use 1-2 tsp cumin + 1 tsp garlic powder + salt)",
-                  "checked": false,
-                  "checklist": "Ingredients - Homemade Guacamole"
-                },
-                {
-                  "original": "Juice of 3-4 limes (~ 1/4-1/3 cup)",
-                  "quantity": null,
-                  "name": "Juice of 3-4 limes",
-                  "notes": "",
-                  "checked": false,
-                  "checklist": "Ingredients - Homemade Guacamole"
-                }
-              ]
-            }
-          ],
-          "paired_ingredients": [
-            {
-              "original": "1/2 cup coconut yogurt or cashew cream",
-              "quantity": "1/2 cup",
-              "name": "coconut yogurt",
-              "notes": "cashew cream",
-              "checked": false,
-              "checklist": "Ingredients - Baja Sauce"
-            },
-            {
-              "original": "1 Tbs olive oil",
-              "quantity": "1",
-              "name": "Tbs olive oil",
+              "original": "8 avocados",
+              "quantity": "8",
+              "name": "avocados",
               "notes": "",
               "checked": false,
-              "checklist": "Ingredients - Baja Sauce"
+              "checklist": "Ingredients"
             },
             {
-              "original": "1 Tbs lime juice",
-              "quantity": "1",
-              "name": "Tbs lime juice",
-              "notes": "",
-              "checked": false,
-              "checklist": "Ingredients - Baja Sauce"
-            },
-            {
-              "original": "1/2 tsp smoked paprika",
-              "quantity": "1/2 tsp",
-              "name": "smoked paprika",
-              "notes": "",
-              "checked": false,
-              "checklist": "Ingredients - Baja Sauce"
-            },
-            {
-              "original": "1/2 tsp garlic powder",
-              "quantity": "1/2 tsp",
-              "name": "garlic powder",
-              "notes": "",
-              "checked": false,
-              "checklist": "Ingredients - Baja Sauce"
-            },
-            {
-              "original": "1/2 tsp cumin",
-              "quantity": "1/2 tsp",
-              "name": "cumin",
-              "notes": "",
-              "checked": false,
-              "checklist": "Ingredients - Baja Sauce"
-            },
-            {
-              "original": "Salt and pepper to taste",
-              "quantity": null,
-              "name": "Salt and pepper to taste",
-              "notes": "",
-              "checked": false,
-              "checklist": "Ingredients - Baja Sauce"
-            },
-            {
-              "original": "1 sprinkle sugar",
-              "quantity": "1",
-              "name": "sprinkle sugar",
-              "notes": "",
-              "checked": false,
-              "checklist": "Ingredients - Baja Sauce"
-            },
-            {
-              "original": "1 plain avocado",
-              "quantity": "1",
-              "name": "plain avocado",
-              "notes": "",
-              "checked": false,
-              "checklist": "Ingredients - Additional Toppings"
-            },
-            {
-              "original": "Lime Wedges",
-              "quantity": null,
-              "name": "Lime Wedges",
-              "notes": "",
-              "checked": false,
-              "checklist": "Ingredients - Additional Toppings"
-            },
-            {
-              "original": "Black Beans 1 can, rinsed",
-              "quantity": null,
-              "name": "Black Beans 1 can",
-              "notes": "rinsed",
-              "checked": false,
-              "checklist": "OPTIONAL topping: Black Bean & Mango Salsa"
-            },
-            {
-              "original": "2 Mangos, diced",
-              "quantity": "2",
-              "name": "Mangos",
-              "notes": "diced",
-              "checked": false,
-              "checklist": "OPTIONAL topping: Black Bean & Mango Salsa"
-            },
-            {
-              "original": "1/8 Cup Red Onion, diced",
-              "quantity": "1/8 Cup",
-              "name": "Red Onion",
-              "notes": "diced",
-              "checked": false,
-              "checklist": "OPTIONAL topping: Black Bean & Mango Salsa"
-            },
-            {
-              "original": "1 Red Pepper, diced",
-              "quantity": "1",
-              "name": "Red Pepper",
-              "notes": "diced",
-              "checked": false,
-              "checklist": "OPTIONAL topping: Black Bean & Mango Salsa"
-            },
-            {
-              "original": "Lime Juice, from 1 lime",
-              "quantity": null,
-              "name": "Lime Juice",
-              "notes": "from 1 lime",
-              "checked": false,
-              "checklist": "OPTIONAL topping: Black Bean & Mango Salsa"
-            },
-            {
-              "original": "Cilantro, minced",
+              "original": "Cilantro",
               "quantity": null,
               "name": "Cilantro",
-              "notes": "minced",
+              "notes": "",
               "checked": false,
-              "checklist": "OPTIONAL topping: Black Bean & Mango Salsa"
+              "checklist": "Ingredients"
+            },
+            {
+              "original": "red onion",
+              "quantity": null,
+              "name": "red onion",
+              "notes": "",
+              "checked": false,
+              "checklist": "Ingredients"
+            },
+            {
+              "original": "tomato",
+              "quantity": null,
+              "name": "tomato",
+              "notes": "",
+              "checked": false,
+              "checklist": "Ingredients"
+            },
+            {
+              "original": "guac seasoning",
+              "quantity": null,
+              "name": "guac seasoning",
+              "notes": "",
+              "checked": false,
+              "checklist": "Ingredients"
+            },
+            {
+              "original": "lime",
+              "quantity": null,
+              "name": "lime",
+              "notes": "",
+              "checked": false,
+              "checklist": "Ingredients"
+            },
+            {
+              "original": "salt",
+              "quantity": null,
+              "name": "salt",
+              "notes": "",
+              "checked": false,
+              "checklist": "Ingredients"
+            },
+            {
+              "original": "Jalapeño",
+              "quantity": null,
+              "name": "Jalapeño",
+              "notes": "",
+              "checked": false,
+              "checklist": "Ingredients"
             }
-          ]
+          ],
+          "is_multi_variant": false
         }
       ],
       "dish_count": 3
@@ -2195,72 +1884,9 @@
             "Ingredients (dairy version)",
             "Ingredients (non-dairy version)"
           ]
-        },
-        {
-          "card_id": "679022c1d8a16d7eefe3c324",
-          "name": "Loaf - Garlic bread",
-          "ingredients": [
-            {
-              "original": "1 loaf sturdy bread, sliced thick",
-              "quantity": "1",
-              "name": "loaf sturdy bread",
-              "notes": "sliced thick",
-              "checked": false,
-              "checklist": "Ingredients"
-            },
-            {
-              "original": "6 Tbs unsalted butter, softened",
-              "quantity": "6",
-              "name": "Tbs unsalted butter",
-              "notes": "softened",
-              "checked": false,
-              "checklist": "Ingredients"
-            },
-            {
-              "original": "3-4 garlic cloves, minced or grated",
-              "quantity": "3-4",
-              "name": "garlic cloves",
-              "notes": "minced or grated",
-              "checked": false,
-              "checklist": "Ingredients"
-            },
-            {
-              "original": "2 Tbs olive oil",
-              "quantity": "2",
-              "name": "Tbs olive oil",
-              "notes": "",
-              "checked": false,
-              "checklist": "Ingredients"
-            },
-            {
-              "original": "2 Tbs parsley, minced",
-              "quantity": "2",
-              "name": "Tbs parsley",
-              "notes": "minced",
-              "checked": false,
-              "checklist": "Ingredients"
-            },
-            {
-              "original": "1/4 tsp salt",
-              "quantity": "1/4 tsp",
-              "name": "salt",
-              "notes": "",
-              "checked": false,
-              "checklist": "Ingredients"
-            },
-            {
-              "original": "Optional topping: nutritional yeast or dairy-free Parmesan (skip regular Parmesan for the family)",
-              "quantity": null,
-              "name": "Optional topping: nutritional yeast",
-              "notes": "dairy-free Parmesan (skip regular Parmesan for the family)",
-              "checked": false,
-              "checklist": "Ingredients"
-            }
-          ],
-          "is_multi_variant": false
         }
       ],
-      "dish_count": 5
+      "dish_count": 4
     }
   }
 }

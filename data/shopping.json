@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T05:00:06.470005",
+  "generated_at": "2026-12-29T10:44:34.876705",
   "week_days_included": [
     "Friday",
     "Monday",
@@ -9,10 +9,10 @@
     "Weekend"
   ],
   "stats": {
-    "raw_ingredient_count": 195,
-    "unique_after_dedup": 87,
-    "skipped_staples": 76,
-    "routing_matched": 54,
+    "raw_ingredient_count": 170,
+    "unique_after_dedup": 81,
+    "skipped_staples": 61,
+    "routing_matched": 48,
     "routing_unmatched": 33,
     "multi_store": 5,
     "unresolved_variants": 0,
@@ -32,6 +32,15 @@
               null,
               null
             ]
+          },
+          {
+            "day": "Tuesday",
+            "dish": "Guacamole **Make in AM**",
+            "qty_str": "8",
+            "qty_parsed": [
+              8.0,
+              ""
+            ]
           }
         ],
         "stores": [
@@ -42,28 +51,31 @@
         "matched_routing": true,
         "is_countable": true,
         "user_routed": true,
-        "use_count": 1,
+        "use_count": 2,
         "days": [
           "Tuesday"
         ],
         "dishes": [
-          "Chicken Fajitas"
+          "Chicken Fajitas",
+          "Guacamole **Make in AM**"
         ],
         "dishes_with_days": [
-          "Chicken Fajitas (Tue)"
+          "Chicken Fajitas (Tue)",
+          "Guacamole **Make in AM** (Tue)"
         ],
         "trip": "Mon",
         "icon": "🥬",
         "per_trip": {
           "Mon": {
-            "uses": 1,
+            "uses": 2,
             "days": [
               "Tuesday"
             ],
             "dishes": [
-              "Chicken Fajitas"
+              "Chicken Fajitas",
+              "Guacamole **Make in AM**"
             ],
-            "qty_display": "1"
+            "qty_display": "9"
           },
           "Wed": {
             "uses": 0,
@@ -72,7 +84,7 @@
             "qty_display": ""
           }
         },
-        "total_qty_display": "1",
+        "total_qty_display": "9",
         "math_mode": "multiplied"
       },
       {
@@ -319,7 +331,7 @@
           },
           {
             "day": "Tuesday",
-            "dish": "Baja Fish Taco’s",
+            "dish": "Guacamole **Make in AM**",
             "qty_str": null,
             "qty_parsed": [
               null,
@@ -340,12 +352,12 @@
           "Tuesday"
         ],
         "dishes": [
-          "Baja Fish Taco’s",
-          "Chicken Fajitas"
+          "Chicken Fajitas",
+          "Guacamole **Make in AM**"
         ],
         "dishes_with_days": [
-          "Baja Fish Taco’s (Tue)",
-          "Chicken Fajitas (Tue)"
+          "Chicken Fajitas (Tue)",
+          "Guacamole **Make in AM** (Tue)"
         ],
         "trip": "Mon",
         "icon": "🥬",
@@ -356,8 +368,8 @@
               "Tuesday"
             ],
             "dishes": [
-              "Baja Fish Taco’s",
-              "Chicken Fajitas"
+              "Chicken Fajitas",
+              "Guacamole **Make in AM**"
             ],
             "qty_display": ""
           },
@@ -370,61 +382,6 @@
         },
         "total_qty_display": "",
         "math_mode": "none"
-      },
-      {
-        "canonical_name": "Coconut yogurt",
-        "norm": "coconut yogurt",
-        "occurrences": [
-          {
-            "day": "Tuesday",
-            "dish": "Baja Fish Taco’s",
-            "qty_str": "1/2 cup",
-            "qty_parsed": [
-              0.5,
-              "cup"
-            ]
-          }
-        ],
-        "stores": [
-          "Whole Foods"
-        ],
-        "category": "Dairy",
-        "type": "fresh",
-        "matched_routing": true,
-        "is_countable": false,
-        "user_routed": false,
-        "use_count": 1,
-        "days": [
-          "Tuesday"
-        ],
-        "dishes": [
-          "Baja Fish Taco’s"
-        ],
-        "dishes_with_days": [
-          "Baja Fish Taco’s (Tue)"
-        ],
-        "trip": "Mon",
-        "icon": "🥬",
-        "per_trip": {
-          "Mon": {
-            "uses": 1,
-            "days": [
-              "Tuesday"
-            ],
-            "dishes": [
-              "Baja Fish Taco’s"
-            ],
-            "qty_display": "0.5 cup"
-          },
-          "Wed": {
-            "uses": 0,
-            "days": [],
-            "dishes": [],
-            "qty_display": ""
-          }
-        },
-        "total_qty_display": "0.5 cup",
-        "math_mode": "summed"
       },
       {
         "canonical_name": "Eggs",
@@ -636,15 +593,6 @@
               4.0,
               ""
             ]
-          },
-          {
-            "day": "Weekend",
-            "dish": "Loaf - Garlic bread",
-            "qty_str": "3-4",
-            "qty_parsed": [
-              3.5,
-              ""
-            ]
           }
         ],
         "stores": [
@@ -655,7 +603,7 @@
         "matched_routing": true,
         "is_countable": true,
         "user_routed": true,
-        "use_count": 10,
+        "use_count": 9,
         "days": [
           "Tuesday",
           "Wednesday",
@@ -669,7 +617,6 @@
           "Chicken Noodle Soup",
           "Chinese Broccoli (Gai Lan)",
           "Cucumber - Smashed",
-          "Loaf - Garlic bread",
           "Mexican style rice with achiote",
           "Pasta with Hamburger and Rao's Sauce",
           "Soboro Donburi"
@@ -681,7 +628,6 @@
           "Chicken Noodle Soup (Sat)",
           "Chinese Broccoli (Gai Lan) (Fri)",
           "Cucumber - Smashed (Wed)",
-          "Loaf - Garlic bread (Sat)",
           "Mexican style rice with achiote (Tue)",
           "Pasta with Hamburger and Rao's Sauce (Sat)",
           "Soboro Donburi (Sat)"
@@ -704,7 +650,7 @@
             "qty_display": "7"
           },
           "Wed": {
-            "uses": 6,
+            "uses": 5,
             "days": [
               "Friday",
               "Weekend"
@@ -713,14 +659,13 @@
               "Carrots Glazed in Brown Sugar",
               "Chicken Noodle Soup",
               "Chinese Broccoli (Gai Lan)",
-              "Loaf - Garlic bread",
               "Pasta with Hamburger and Rao's Sauce",
               "Soboro Donburi"
             ],
-            "qty_display": "14"
+            "qty_display": "10"
           }
         },
-        "total_qty_display": "20",
+        "total_qty_display": "17",
         "math_mode": "multiplied"
       },
       {
@@ -795,21 +740,12 @@
         "math_mode": "multiplied"
       },
       {
-        "canonical_name": "Lime juice",
-        "norm": "lime juice",
+        "canonical_name": "Jalapeño",
+        "norm": "jalapeño",
         "occurrences": [
           {
             "day": "Tuesday",
-            "dish": "Baja Fish Taco’s",
-            "qty_str": "1",
-            "qty_parsed": [
-              1.0,
-              ""
-            ]
-          },
-          {
-            "day": "Tuesday",
-            "dish": "Baja Fish Taco’s",
+            "dish": "Guacamole **Make in AM**",
             "qty_str": null,
             "qty_parsed": [
               null,
@@ -820,33 +756,33 @@
         "stores": [
           "Whole Foods"
         ],
-        "category": "Unknown",
+        "category": "Produce-Vegetable",
         "type": "fresh",
         "matched_routing": true,
         "is_countable": true,
-        "user_routed": true,
-        "use_count": 2,
+        "user_routed": false,
+        "use_count": 1,
         "days": [
           "Tuesday"
         ],
         "dishes": [
-          "Baja Fish Taco’s"
+          "Guacamole **Make in AM**"
         ],
         "dishes_with_days": [
-          "Baja Fish Taco’s (Tue)"
+          "Guacamole **Make in AM** (Tue)"
         ],
         "trip": "Mon",
         "icon": "🥬",
         "per_trip": {
           "Mon": {
-            "uses": 2,
+            "uses": 1,
             "days": [
               "Tuesday"
             ],
             "dishes": [
-              "Baja Fish Taco’s"
+              "Guacamole **Make in AM**"
             ],
-            "qty_display": "2"
+            "qty_display": "1"
           },
           "Wed": {
             "uses": 0,
@@ -855,7 +791,7 @@
             "qty_display": ""
           }
         },
-        "total_qty_display": "2",
+        "total_qty_display": "1",
         "math_mode": "multiplied"
       },
       {
@@ -870,15 +806,6 @@
               null,
               null
             ]
-          },
-          {
-            "day": "Tuesday",
-            "dish": "Baja Fish Taco’s",
-            "qty_str": null,
-            "qty_parsed": [
-              null,
-              null
-            ]
           }
         ],
         "stores": [
@@ -889,96 +816,38 @@
         "matched_routing": true,
         "is_countable": true,
         "user_routed": true,
-        "use_count": 2,
+        "use_count": 1,
         "days": [
           "Tuesday"
         ],
         "dishes": [
-          "Baja Fish Taco’s",
           "Chicken Fajitas"
         ],
         "dishes_with_days": [
-          "Baja Fish Taco’s (Tue)",
           "Chicken Fajitas (Tue)"
         ],
         "trip": "Mon",
         "icon": "🥬",
         "per_trip": {
           "Mon": {
-            "uses": 2,
+            "uses": 1,
             "days": [
               "Tuesday"
             ],
             "dishes": [
-              "Baja Fish Taco’s",
               "Chicken Fajitas"
             ],
-            "qty_display": "2"
-          },
-          "Wed": {
-            "uses": 0,
-            "days": [],
-            "dishes": [],
-            "qty_display": ""
-          }
-        },
-        "total_qty_display": "2",
-        "math_mode": "multiplied"
-      },
-      {
-        "canonical_name": "Loaf sturdy bread",
-        "norm": "loaf sturdy bread",
-        "occurrences": [
-          {
-            "day": "Weekend",
-            "dish": "Loaf - Garlic bread",
-            "qty_str": "1",
-            "qty_parsed": [
-              1.0,
-              ""
-            ]
-          }
-        ],
-        "stores": [
-          "Whole Foods"
-        ],
-        "category": "Bakery",
-        "type": "fresh",
-        "matched_routing": true,
-        "is_countable": false,
-        "user_routed": false,
-        "use_count": 1,
-        "days": [
-          "Weekend"
-        ],
-        "dishes": [
-          "Loaf - Garlic bread"
-        ],
-        "dishes_with_days": [
-          "Loaf - Garlic bread (Sat)"
-        ],
-        "trip": "Wed",
-        "icon": "🥬",
-        "per_trip": {
-          "Mon": {
-            "uses": 0,
-            "days": [],
-            "dishes": [],
-            "qty_display": ""
-          },
-          "Wed": {
-            "uses": 1,
-            "days": [
-              "Weekend"
-            ],
-            "dishes": [
-              "Loaf - Garlic bread"
-            ],
             "qty_display": "1"
+          },
+          "Wed": {
+            "uses": 0,
+            "days": [],
+            "dishes": [],
+            "qty_display": ""
           }
         },
         "total_qty_display": "1",
-        "math_mode": "single"
+        "math_mode": "multiplied"
       },
       {
         "canonical_name": "Mushrooms",
@@ -1047,15 +916,6 @@
               null,
               null
             ]
-          },
-          {
-            "day": "Weekend",
-            "dish": "Loaf - Garlic bread",
-            "qty_str": "2",
-            "qty_parsed": [
-              2.0,
-              ""
-            ]
           }
         ],
         "stores": [
@@ -1066,18 +926,15 @@
         "matched_routing": true,
         "is_countable": false,
         "user_routed": true,
-        "use_count": 2,
+        "use_count": 1,
         "days": [
-          "Friday",
-          "Weekend"
+          "Friday"
         ],
         "dishes": [
-          "Carrots Glazed in Brown Sugar",
-          "Loaf - Garlic bread"
+          "Carrots Glazed in Brown Sugar"
         ],
         "dishes_with_days": [
-          "Carrots Glazed in Brown Sugar (Fri)",
-          "Loaf - Garlic bread (Sat)"
+          "Carrots Glazed in Brown Sugar (Fri)"
         ],
         "trip": "Wed",
         "icon": "🥬",
@@ -1089,20 +946,18 @@
             "qty_display": ""
           },
           "Wed": {
-            "uses": 2,
+            "uses": 1,
             "days": [
-              "Friday",
-              "Weekend"
+              "Friday"
             ],
             "dishes": [
-              "Carrots Glazed in Brown Sugar",
-              "Loaf - Garlic bread"
+              "Carrots Glazed in Brown Sugar"
             ],
-            "qty_display": "2"
+            "qty_display": ""
           }
         },
-        "total_qty_display": "2",
-        "math_mode": "single"
+        "total_qty_display": "",
+        "math_mode": "none"
       },
       {
         "canonical_name": "Pasta",
@@ -1160,61 +1015,6 @@
         "math_mode": "summed"
       },
       {
-        "canonical_name": "Plain Avocado",
-        "norm": "plain avocado",
-        "occurrences": [
-          {
-            "day": "Tuesday",
-            "dish": "Baja Fish Taco’s",
-            "qty_str": "1",
-            "qty_parsed": [
-              1.0,
-              ""
-            ]
-          }
-        ],
-        "stores": [
-          "Whole Foods"
-        ],
-        "category": "Produce-Fruit",
-        "type": "fresh",
-        "matched_routing": true,
-        "is_countable": true,
-        "user_routed": false,
-        "use_count": 1,
-        "days": [
-          "Tuesday"
-        ],
-        "dishes": [
-          "Baja Fish Taco’s"
-        ],
-        "dishes_with_days": [
-          "Baja Fish Taco’s (Tue)"
-        ],
-        "trip": "Mon",
-        "icon": "🥬",
-        "per_trip": {
-          "Mon": {
-            "uses": 1,
-            "days": [
-              "Tuesday"
-            ],
-            "dishes": [
-              "Baja Fish Taco’s"
-            ],
-            "qty_display": "1"
-          },
-          "Wed": {
-            "uses": 0,
-            "days": [],
-            "dishes": [],
-            "qty_display": ""
-          }
-        },
-        "total_qty_display": "1",
-        "math_mode": "multiplied"
-      },
-      {
         "canonical_name": "Red onion",
         "norm": "red onion",
         "occurrences": [
@@ -1229,11 +1029,11 @@
           },
           {
             "day": "Tuesday",
-            "dish": "Baja Fish Taco’s",
-            "qty_str": "1/8 Cup",
+            "dish": "Guacamole **Make in AM**",
+            "qty_str": null,
             "qty_parsed": [
-              0.125,
-              "cup"
+              null,
+              null
             ]
           }
         ],
@@ -1250,12 +1050,12 @@
           "Tuesday"
         ],
         "dishes": [
-          "Baja Fish Taco’s",
-          "Chicken Fajitas"
+          "Chicken Fajitas",
+          "Guacamole **Make in AM**"
         ],
         "dishes_with_days": [
-          "Baja Fish Taco’s (Tue)",
-          "Chicken Fajitas (Tue)"
+          "Chicken Fajitas (Tue)",
+          "Guacamole **Make in AM** (Tue)"
         ],
         "trip": "Mon",
         "icon": "🥬",
@@ -1266,10 +1066,10 @@
               "Tuesday"
             ],
             "dishes": [
-              "Baja Fish Taco’s",
-              "Chicken Fajitas"
+              "Chicken Fajitas",
+              "Guacamole **Make in AM**"
             ],
-            "qty_display": "2.12 cup"
+            "qty_display": "3"
           },
           "Wed": {
             "uses": 0,
@@ -1278,62 +1078,7 @@
             "qty_display": ""
           }
         },
-        "total_qty_display": "2.12 cup",
-        "math_mode": "summed"
-      },
-      {
-        "canonical_name": "Red Pepper",
-        "norm": "red pepper",
-        "occurrences": [
-          {
-            "day": "Tuesday",
-            "dish": "Baja Fish Taco’s",
-            "qty_str": "1",
-            "qty_parsed": [
-              1.0,
-              ""
-            ]
-          }
-        ],
-        "stores": [
-          "Whole Foods"
-        ],
-        "category": "Produce-Vegetable",
-        "type": "fresh",
-        "matched_routing": true,
-        "is_countable": true,
-        "user_routed": false,
-        "use_count": 1,
-        "days": [
-          "Tuesday"
-        ],
-        "dishes": [
-          "Baja Fish Taco’s"
-        ],
-        "dishes_with_days": [
-          "Baja Fish Taco’s (Tue)"
-        ],
-        "trip": "Mon",
-        "icon": "🥬",
-        "per_trip": {
-          "Mon": {
-            "uses": 1,
-            "days": [
-              "Tuesday"
-            ],
-            "dishes": [
-              "Baja Fish Taco’s"
-            ],
-            "qty_display": "1"
-          },
-          "Wed": {
-            "uses": 0,
-            "days": [],
-            "dishes": [],
-            "qty_display": ""
-          }
-        },
-        "total_qty_display": "1",
+        "total_qty_display": "3",
         "math_mode": "multiplied"
       },
       {
@@ -1588,6 +1333,15 @@
             ]
           },
           {
+            "day": "Tuesday",
+            "dish": "Guacamole **Make in AM**",
+            "qty_str": null,
+            "qty_parsed": [
+              null,
+              null
+            ]
+          },
+          {
             "day": "Wednesday",
             "dish": "Egg with Tomato",
             "qty_str": "3",
@@ -1605,33 +1359,36 @@
         "matched_routing": true,
         "is_countable": true,
         "user_routed": false,
-        "use_count": 2,
+        "use_count": 3,
         "days": [
           "Tuesday",
           "Wednesday"
         ],
         "dishes": [
           "Chicken Fajitas",
-          "Egg with Tomato"
+          "Egg with Tomato",
+          "Guacamole **Make in AM**"
         ],
         "dishes_with_days": [
           "Chicken Fajitas (Tue)",
-          "Egg with Tomato (Wed)"
+          "Egg with Tomato (Wed)",
+          "Guacamole **Make in AM** (Tue)"
         ],
         "trip": "Mon",
         "icon": "🥬",
         "per_trip": {
           "Mon": {
-            "uses": 2,
+            "uses": 3,
             "days": [
               "Tuesday",
               "Wednesday"
             ],
             "dishes": [
               "Chicken Fajitas",
-              "Egg with Tomato"
+              "Egg with Tomato",
+              "Guacamole **Make in AM**"
             ],
-            "qty_display": "4"
+            "qty_display": "5"
           },
           "Wed": {
             "uses": 0,
@@ -1640,7 +1397,7 @@
             "qty_display": ""
           }
         },
-        "total_qty_display": "4",
+        "total_qty_display": "5",
         "math_mode": "multiplied"
       },
       {
@@ -1912,61 +1669,6 @@
         "math_mode": "summed"
       },
       {
-        "canonical_name": "Black Beans 1 can",
-        "norm": "black bean 1",
-        "occurrences": [
-          {
-            "day": "Tuesday",
-            "dish": "Baja Fish Taco’s",
-            "qty_str": null,
-            "qty_parsed": [
-              null,
-              null
-            ]
-          }
-        ],
-        "stores": [
-          "Costco"
-        ],
-        "category": "Pantry-Staple",
-        "type": "shelf",
-        "matched_routing": true,
-        "is_countable": false,
-        "user_routed": false,
-        "use_count": 1,
-        "days": [
-          "Tuesday"
-        ],
-        "dishes": [
-          "Baja Fish Taco’s"
-        ],
-        "dishes_with_days": [
-          "Baja Fish Taco’s (Tue)"
-        ],
-        "trip": "Mon",
-        "icon": "🥫",
-        "per_trip": {
-          "Mon": {
-            "uses": 1,
-            "days": [
-              "Tuesday"
-            ],
-            "dishes": [
-              "Baja Fish Taco’s"
-            ],
-            "qty_display": ""
-          },
-          "Wed": {
-            "uses": 0,
-            "days": [],
-            "dishes": [],
-            "qty_display": ""
-          }
-        },
-        "total_qty_display": "",
-        "math_mode": "none"
-      },
-      {
         "canonical_name": "Chicken breast",
         "norm": "chicken breast",
         "occurrences": [
@@ -2016,61 +1718,6 @@
               "Chicken Noodle Soup"
             ],
             "qty_display": "2"
-          }
-        },
-        "total_qty_display": "2",
-        "math_mode": "multiplied"
-      },
-      {
-        "canonical_name": "Mangos",
-        "norm": "mango",
-        "occurrences": [
-          {
-            "day": "Tuesday",
-            "dish": "Baja Fish Taco’s",
-            "qty_str": "2",
-            "qty_parsed": [
-              2.0,
-              ""
-            ]
-          }
-        ],
-        "stores": [
-          "Costco"
-        ],
-        "category": "Produce-Vegetable",
-        "type": "fresh",
-        "matched_routing": true,
-        "is_countable": true,
-        "user_routed": false,
-        "use_count": 1,
-        "days": [
-          "Tuesday"
-        ],
-        "dishes": [
-          "Baja Fish Taco’s"
-        ],
-        "dishes_with_days": [
-          "Baja Fish Taco’s (Tue)"
-        ],
-        "trip": "Mon",
-        "icon": "🥬",
-        "per_trip": {
-          "Mon": {
-            "uses": 1,
-            "days": [
-              "Tuesday"
-            ],
-            "dishes": [
-              "Baja Fish Taco’s"
-            ],
-            "qty_display": "2"
-          },
-          "Wed": {
-            "uses": 0,
-            "days": [],
-            "dishes": [],
-            "qty_display": ""
           }
         },
         "total_qty_display": "2",
@@ -2308,15 +1955,6 @@
               null,
               null
             ]
-          },
-          {
-            "day": "Tuesday",
-            "dish": "Baja Fish Taco’s",
-            "qty_str": "18-20",
-            "qty_parsed": [
-              19.0,
-              ""
-            ]
           }
         ],
         "stores": [
@@ -2327,31 +1965,28 @@
         "matched_routing": true,
         "is_countable": false,
         "user_routed": false,
-        "use_count": 2,
+        "use_count": 1,
         "days": [
           "Tuesday"
         ],
         "dishes": [
-          "Baja Fish Taco’s",
           "Chicken Fajitas"
         ],
         "dishes_with_days": [
-          "Baja Fish Taco’s (Tue)",
           "Chicken Fajitas (Tue)"
         ],
         "trip": "Mon",
         "icon": "🥬",
         "per_trip": {
           "Mon": {
-            "uses": 2,
+            "uses": 1,
             "days": [
               "Tuesday"
             ],
             "dishes": [
-              "Baja Fish Taco’s",
               "Chicken Fajitas"
             ],
-            "qty_display": "18-20"
+            "qty_display": ""
           },
           "Wed": {
             "uses": 0,
@@ -2360,8 +1995,8 @@
             "qty_display": ""
           }
         },
-        "total_qty_display": "18-20",
-        "math_mode": "single"
+        "total_qty_display": "",
+        "math_mode": "none"
       }
     ],
     "Sam’s Club": [
@@ -2707,12 +2342,12 @@
         "math_mode": "none"
       },
       {
-        "canonical_name": "Juice of 1 lime",
-        "norm": "juice of 1 lime",
+        "canonical_name": "Lime",
+        "norm": "lime",
         "occurrences": [
           {
             "day": "Tuesday",
-            "dish": "Baja Fish Taco’s",
+            "dish": "Guacamole **Make in AM**",
             "qty_str": null,
             "qty_parsed": [
               null,
@@ -2733,10 +2368,10 @@
           "Tuesday"
         ],
         "dishes": [
-          "Baja Fish Taco’s"
+          "Guacamole **Make in AM**"
         ],
         "dishes_with_days": [
-          "Baja Fish Taco’s (Tue)"
+          "Guacamole **Make in AM** (Tue)"
         ],
         "trip": "Mon",
         "icon": "🥬",
@@ -2747,7 +2382,7 @@
               "Tuesday"
             ],
             "dishes": [
-              "Baja Fish Taco’s"
+              "Guacamole **Make in AM**"
             ],
             "qty_display": "1"
           },
@@ -3011,15 +2646,6 @@
               1.0,
               "tsp"
             ]
-          },
-          {
-            "day": "Tuesday",
-            "dish": "Baja Fish Taco’s",
-            "qty_str": "1/2 tsp",
-            "qty_parsed": [
-              0.5,
-              "tsp"
-            ]
           }
         ],
         "stores": [
@@ -3030,31 +2656,28 @@
         "matched_routing": true,
         "is_countable": false,
         "user_routed": true,
-        "use_count": 2,
+        "use_count": 1,
         "days": [
           "Tuesday"
         ],
         "dishes": [
-          "Baja Fish Taco’s",
           "Chicken Fajitas"
         ],
         "dishes_with_days": [
-          "Baja Fish Taco’s (Tue)",
           "Chicken Fajitas (Tue)"
         ],
         "trip": "Mon",
         "icon": "🥬",
         "per_trip": {
           "Mon": {
-            "uses": 2,
+            "uses": 1,
             "days": [
               "Tuesday"
             ],
             "dishes": [
-              "Baja Fish Taco’s",
               "Chicken Fajitas"
             ],
-            "qty_display": "1.5 tsp"
+            "qty_display": "1 tsp"
           },
           "Wed": {
             "uses": 0,
@@ -3063,7 +2686,7 @@
             "qty_display": ""
           }
         },
-        "total_qty_display": "1.5 tsp",
+        "total_qty_display": "1 tsp",
         "math_mode": "summed"
       }
     ]
@@ -4095,6 +3718,59 @@
       "math_mode": "summed"
     },
     {
+      "canonical_name": "Guac seasoning",
+      "norm": "guac seasoning",
+      "occurrences": [
+        {
+          "day": "Tuesday",
+          "dish": "Guacamole **Make in AM**",
+          "qty_str": null,
+          "qty_parsed": [
+            null,
+            null
+          ]
+        }
+      ],
+      "stores": [],
+      "category": "Unknown",
+      "type": "unknown",
+      "matched_routing": false,
+      "is_countable": false,
+      "user_routed": false,
+      "use_count": 1,
+      "days": [
+        "Tuesday"
+      ],
+      "dishes": [
+        "Guacamole **Make in AM**"
+      ],
+      "dishes_with_days": [
+        "Guacamole **Make in AM** (Tue)"
+      ],
+      "trip": "Mon",
+      "icon": "❓",
+      "per_trip": {
+        "Mon": {
+          "uses": 1,
+          "days": [
+            "Tuesday"
+          ],
+          "dishes": [
+            "Guacamole **Make in AM**"
+          ],
+          "qty_display": ""
+        },
+        "Wed": {
+          "uses": 0,
+          "days": [],
+          "dishes": [],
+          "qty_display": ""
+        }
+      },
+      "total_qty_display": "",
+      "math_mode": "none"
+    },
+    {
       "canonical_name": "Kimchi",
       "norm": "kimchi",
       "occurrences": [
@@ -5061,59 +4737,6 @@
       },
       "total_qty_display": "",
       "math_mode": "none"
-    },
-    {
-      "canonical_name": "White fish fillets",
-      "norm": "white fish fillet",
-      "occurrences": [
-        {
-          "day": "Tuesday",
-          "dish": "Baja Fish Taco’s",
-          "qty_str": "1 lb",
-          "qty_parsed": [
-            1.0,
-            "lb"
-          ]
-        }
-      ],
-      "stores": [],
-      "category": "Unknown",
-      "type": "meat",
-      "matched_routing": false,
-      "is_countable": false,
-      "user_routed": false,
-      "use_count": 1,
-      "days": [
-        "Tuesday"
-      ],
-      "dishes": [
-        "Baja Fish Taco’s"
-      ],
-      "dishes_with_days": [
-        "Baja Fish Taco’s (Tue)"
-      ],
-      "trip": "Mon",
-      "icon": "🥩",
-      "per_trip": {
-        "Mon": {
-          "uses": 1,
-          "days": [
-            "Tuesday"
-          ],
-          "dishes": [
-            "Baja Fish Taco’s"
-          ],
-          "qty_display": "1 lb"
-        },
-        "Wed": {
-          "uses": 0,
-          "days": [],
-          "dishes": [],
-          "qty_display": ""
-        }
-      },
-      "total_qty_display": "1 lb",
-      "math_mode": "summed"
     }
   ],
   "skipped_staples": [
@@ -5189,87 +4812,10 @@
     },
     {
       "day": "Tuesday",
-      "dish": "Baja Fish Taco’s",
-      "name": "Tbs olive oil",
-      "quantity": "2",
-      "original": "2 Tbs olive oil"
-    },
-    {
-      "day": "Tuesday",
-      "dish": "Baja Fish Taco’s",
-      "name": "smoked paprika",
-      "quantity": "1 tsp",
-      "original": "1 tsp smoked paprika"
-    },
-    {
-      "day": "Tuesday",
-      "dish": "Baja Fish Taco’s",
-      "name": "garlic powder",
-      "quantity": "1 tsp",
-      "original": "1 tsp garlic powder"
-    },
-    {
-      "day": "Tuesday",
-      "dish": "Baja Fish Taco’s",
-      "name": "cumin",
-      "quantity": "1/2 tsp",
-      "original": "1/2 tsp cumin"
-    },
-    {
-      "day": "Tuesday",
-      "dish": "Baja Fish Taco’s",
+      "dish": "Guacamole **Make in AM**",
       "name": "salt",
-      "quantity": "1/2 tsp",
-      "original": "1/2 tsp salt"
-    },
-    {
-      "day": "Tuesday",
-      "dish": "Baja Fish Taco’s",
-      "name": "black pepper",
-      "quantity": "1/4 tsp",
-      "original": "1/4 tsp black pepper"
-    },
-    {
-      "day": "Tuesday",
-      "dish": "Baja Fish Taco’s",
-      "name": "Tbs olive oil",
-      "quantity": "1",
-      "original": "1 Tbs olive oil"
-    },
-    {
-      "day": "Tuesday",
-      "dish": "Baja Fish Taco’s",
-      "name": "smoked paprika",
-      "quantity": "1/2 tsp",
-      "original": "1/2 tsp smoked paprika"
-    },
-    {
-      "day": "Tuesday",
-      "dish": "Baja Fish Taco’s",
-      "name": "garlic powder",
-      "quantity": "1/2 tsp",
-      "original": "1/2 tsp garlic powder"
-    },
-    {
-      "day": "Tuesday",
-      "dish": "Baja Fish Taco’s",
-      "name": "cumin",
-      "quantity": "1/2 tsp",
-      "original": "1/2 tsp cumin"
-    },
-    {
-      "day": "Tuesday",
-      "dish": "Baja Fish Taco’s",
-      "name": "Salt and pepper to taste",
       "quantity": null,
-      "original": "Salt and pepper to taste"
-    },
-    {
-      "day": "Tuesday",
-      "dish": "Baja Fish Taco’s",
-      "name": "sprinkle sugar",
-      "quantity": "1",
-      "original": "1 sprinkle sugar"
+      "original": "salt"
     },
     {
       "day": "Wednesday",
@@ -5620,34 +5166,6 @@
       "name": "Salt and pepper to taste",
       "quantity": null,
       "original": "Salt and pepper to taste"
-    },
-    {
-      "day": "Weekend",
-      "dish": "Loaf - Garlic bread",
-      "name": "Tbs unsalted butter",
-      "quantity": "6",
-      "original": "6 Tbs unsalted butter, softened"
-    },
-    {
-      "day": "Weekend",
-      "dish": "Loaf - Garlic bread",
-      "name": "Tbs olive oil",
-      "quantity": "2",
-      "original": "2 Tbs olive oil"
-    },
-    {
-      "day": "Weekend",
-      "dish": "Loaf - Garlic bread",
-      "name": "salt",
-      "quantity": "1/4 tsp",
-      "original": "1/4 tsp salt"
-    },
-    {
-      "day": "Weekend",
-      "dish": "Loaf - Garlic bread",
-      "name": "Optional topping: nutritional yeast",
-      "quantity": null,
-      "original": "Optional topping: nutritional yeast or dairy-free Parmesan (skip regular Parmesan for the family)"
     }
   ],
   "unresolved_variants": [],
