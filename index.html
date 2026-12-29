@@ -185,12 +185,13 @@ function total(ps,name){const b={};for(const p of ps){if(p.n==null)continue;let 
  if(b.oz&&b.lb){b.lb+=b.oz/16;delete b.oz}
  return Object.entries(b).map(([u,n])=>{const j=u.endsWith(' juice')?' juice':'';if(u.startsWith('vol')){const c=n/48,k=n>=12&&/^\d+( \d\/\d)?$|^\d\/\d$/.test(num(c))?'cup':n>=3?'Tbs':'tsp';const v=k==='Tbs'&&n>=12?Math.ceil(n/3):n/VOL[k];return num(v)+' '+k+(k==='cup'&&v>1?'s':'')+j}
   if(u==='clove')return num(n)+(n>1?' cloves':' clove')+(n>9?' (about '+Math.ceil(n/10)+' heads)':'');if(u==='oz')return Math.round(n)+' oz';return num(u?n:Math.ceil(n))+(u?' '+u+(/^(can|box|bunch|pack|block|jar|bag|head|slice|stalk|sprig|sheet|ear|bottle|loaf)$/.test(u)&&n>1?(/x$|ch$/.test(u)?'es':'s'):''):'')}).join(' + ')+(Object.keys(b).length&&ps.some(p=>p.n==null)?' or more':'')}
-const dairy=o=>(o=o.replace(/omit[^)]*/i,''),/\b(cheese|sour cream|mozzarella|parmesan|gouda|cheddar|feta|heavy cream|milk|butter|yogurt)\b/i.test(o)&&!/coconut|dairy.free|\bDF\b|vegan|peanut butter|almond|oat|cashew|plant|ripple|no-cheese|butter lettuce|butternut/i.test(o));
+// Regular butter is always fine, so it is never flagged.
+const dairy=o=>(o=o.replace(/omit[^)]*/i,''),/\b(cheese|sour cream|mozzarella|parmesan|gouda|cheddar|feta|heavy cream|milk|yogurt)\b/i.test(o)&&!/coconut|dairy.free|\bDF\b|vegan|peanut butter|almond|oat|cashew|plant|ripple|no-cheese|butter lettuce|butternut/i.test(o));
 const seed=o=>/\b(vegetable|canola|peanut|sunflower|grapeseed|soybean|corn) oil/i.test(o);
 const never=o=>/\b(endive|radicchio)\b/i.test(o);
 const mayo=o=>/\bmayo(nnaise)?\b/i.test(o)&&!/avocado/i.test(o);
 const sea=o=>(o=o.replace(/\([^)]*\)/g,''),/\b(shrimp|salmon|cod|tuna|mahi|crab|lobster|scallops?|mussels|squid|snapper|halibut|tilapia|fish)\b/i.test(o)&&!/fish sauce/i.test(o));
-const swap=o=>/sour cream/i.test(o)?'dairy-free sour cream':/butter/i.test(o)?'vegan butter':/yogurt/i.test(o)?'coconut yogurt':/milk|cream/i.test(o)?'coconut milk':'dairy-free cheese';
+const swap=o=>/sour cream/i.test(o)?'dairy-free sour cream':/yogurt/i.test(o)?'coconut yogurt':/milk|cream/i.test(o)?'coconut milk':'dairy-free cheese';
 // Most cards with several lists hold parts of one meal (marinade, sauce, toppings), so all of them count. Lists that
 // differ only in size ("3X", "bulk") or in a dairy version are alternatives: use the ticked one, else family size or dairy-free.
 const BIG=/\b\d+\s*x\b|\bbulk\b|\b(double|triple)\b/i,DF=/non.?dairy|dairy.free|\bdf\b/i;
