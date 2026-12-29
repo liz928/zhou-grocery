@@ -68,6 +68,7 @@ section.grp{break-inside:avoid-column;margin-bottom:30px}
 .qt small{display:block;font-weight:400;color:var(--soft);font-size:13px}
 .more{border:0;background:none;padding:0;width:44px;color:var(--soft);display:grid;place-items:center end}
 .more svg{width:18px;transition:transform .15s}.more[aria-expanded=true] svg{transform:rotate(180deg)}
+.tag.new{color:var(--ink);background:var(--tint)}
 .tag{display:inline-block;font-size:13px;font-weight:600;color:var(--red);background:var(--redbg);border-radius:5px;padding:0 7px;margin-left:6px}
 .have .nm strong{text-decoration:line-through;font-weight:500}.have .nm,.have .qt{color:var(--soft)}
 .det{padding:4px 0 16px 44px;font-size:15px}
@@ -142,15 +143,15 @@ const PREF=[
 [/tomato paste/,'Tomato paste','Pantry'],[/crushed tomato/,'Crushed tomatoes (can)','Pantry','Whole Foods'],[/tomato sauce/,'Tomato sauce (can)','Pantry'],[/(diced|canned|can|roasted) tomato|tomatoes can/,'Diced tomatoes (can)','Pantry'],[/marinara|rao/,"Rao's marinara",'Pantry','Costco'],[/kalamata/,'Kalamata olives','Pantry'],[/olives/,'Black olives','Pantry'],[/^pickled/,'Pickled vegetables','Dairy and chilled'],[/pickle/,'Pickles','Dairy and chilled'],[/green chil(e|i)s?\b(?! salsa)/,'Diced green chiles (can)','Pantry'],
 [/chickpea/,'Chickpeas (can)','Pantry'],[/green beans|haricot/,'Green beans','Produce'],[/black beans/,'Black beans (can)','Pantry'],[/kidney beans|red beans/,'Kidney beans (can)','Pantry'],[/white beans|cannellini/,'White beans (can)','Pantry'],[/lentil/,'Lentils','Pantry'],[/quinoa/,'Quinoa','Pantry'],[/couscous/,'Couscous','Pantry'],[/\boats\b/,'Rolled oats','Pantry'],[/egg substitute/,'Egg substitute','Baking'],[/chia/,'Chia seeds','Pantry'],[/flax/,'Ground flax seeds','Pantry'],[/sunflower seed/,'Sunflower seeds','Pantry'],[/panko|bread ?crumb/,'Panko','Pantry'],[/furikake/,'Furikake','Pantry','888'],[/seaweed|seedweed/,'Seaweed','Pantry','888'],[/nori\b/,'Nori sheets','Pantry','888'],[/\bdates\b/,'Dates','Pantry'],[/dried apricot/,'Dried apricots','Pantry'],[/pumpkin puree/,'Pumpkin puree (can)','Baking'],
 [/vermicelli/,'Rice vermicelli noodles','Pantry','888'],[/udon/,'Udon noodles','Frozen','888'],[/ramen noodle/,'Ramen noodles','Pantry','888'],[/pho noodle/,'Fresh pho noodles','Dairy and chilled','888'],[/glass noodle/,'Glass noodles','Pantry','Costco'],[/egg noodle/,'Egg noodles','Pantry'],[/^noodles?$/,'Noodles','Pantry','888'],[/pappardelle/,'Pappardelle','Pantry'],[/macaroni/,'Elbow macaroni','Pantry'],[/pasta|spaghetti|penne|rotini|rigatoni/,'Pasta','Pantry'],
-[/cauliflower rice/,'Cauliflower rice','Frozen'],[/\brice$|^rice\b|steamed rice|(basmati|jasmine|sushi|short.grain|long.grain|japanese) .*rice/,'Rice','Pantry','888'],
+[/cauliflower rice/,'Cauliflower rice','Frozen'],[/rice cake/,'Rice cakes','Dairy and chilled','888'],[/\brice$|^rice\b|steamed rice|(basmati|jasmine|sushi|short.grain|long.grain|japanese) .*rice/,'Rice','Pantry','888'],
 [/taco shell/,'Taco shells','Pantry'],[/burrito/,'Burrito-size tortillas','Bakery'],[/tortilla/,'Mi Rancho organic yellow corn tortillas','Bakery'],[/buns?\b/,'Burger buns','Bakery'],[/pizza dough/,'Pizza dough','Dairy and chilled'],[/garlic bread/,'Garlic bread','Bakery'],[/\bbread|baguette/,'Bread','Bakery'],
 [/green chil[il]i? salsa/,'Green chili salsa','Dairy and chilled'],[/salsa|pico/,'Salsa','Dairy and chilled'],
-[/chicken.*thigh/,'Chicken thighs, boneless','Meat and seafood','Costco'],[/chicken breast/,'Chicken breasts','Meat and seafood'],[/chicken wing/,'Chicken wings','Meat and seafood','Costco'],[/rotisserie/,'Rotisserie chicken','Meat and seafood','Costco'],[/chicken/,'Chicken','Meat and seafood'],[/beef patt|burger patt/,'Beef patties','Meat and seafood'],[/hamburger|ground beef/,'Ground beef','Meat and seafood','Costco'],[/ground pork/,'Ground pork','Meat and seafood'],[/ground turkey/,'Ground turkey','Meat and seafood'],[/short rib/,'Short ribs, bone-in','Meat and seafood'],[/chuck/,'Chuck roast','Meat and seafood'],[/rib roast/,'Bone-in rib roast','Meat and seafood'],[/rib cap/,'Rib cap','Meat and seafood','Costco'],[/tenderloin/,'Beef tenderloin','Meat and seafood'],[/skirt steak/,'Skirt steak','Meat and seafood'],[/flank/,'Flank steak','Meat and seafood'],[/sirloin/,'Sirloin','Meat and seafood'],[/strip steak/,'NY strip steak','Meat and seafood'],[/marrow|oxtail/,'Beef marrow bones','Meat and seafood','888'],[/pork belly/,'Pork belly','Meat and seafood','888'],[/pepperoni/,'Turkey pepperoni','Meat and seafood'],[/chinese sausage|lap cheong/,'Chinese sausage','Meat and seafood','888'],[/bacon/,'Bacon','Meat and seafood'],[/fish fillet|white fish|\bcod\b|mahi|halibut|tilapia/,'White fish','Meat and seafood'],[/salmon/,'Salmon','Meat and seafood'],[/shrimp(?! roll)/,'Shrimp','Meat and seafood'],[/scallop/,'Scallops','Meat and seafood','Costco'],[/fish cake|narutomaki/,'Fish cakes','Frozen','888'],
-[/\beggs?$/,'Eggs','Dairy and chilled','',1],[/tofu/,'Extra-firm tofu','Dairy and chilled','888'],[/edamame/,'Frozen edamame in pods','Frozen'],[/frozen broccoli/,'Frozen broccoli','Frozen'],[/frozen corn/,'Frozen corn','Frozen'],[/\bpeas\b/,'Frozen peas','Frozen'],
+[/chicken.*thigh/,'Chicken thighs, boneless','Meat and seafood','Costco'],[/chicken breast/,'Chicken breasts','Meat and seafood'],[/chicken wing/,'Chicken wings','Meat and seafood','Costco'],[/rotisserie/,'Rotisserie chicken','Meat and seafood','Costco'],[/chicken/,'Chicken','Meat and seafood'],[/beef patt|burger patt/,'Beef patties','Meat and seafood'],[/hamburger|ground beef/,'Ground beef','Meat and seafood','Costco'],[/ground pork/,'Ground pork','Meat and seafood'],[/ground turkey/,'Ground turkey','Meat and seafood'],[/short rib/,'Short ribs, bone-in','Meat and seafood'],[/chuck/,'Chuck roast','Meat and seafood'],[/rib roast/,'Bone-in rib roast','Meat and seafood'],[/rib cap/,'Rib cap','Meat and seafood','Costco'],[/tenderloin/,'Beef tenderloin','Meat and seafood'],[/skirt steak/,'Skirt steak','Meat and seafood'],[/flank/,'Flank steak','Meat and seafood'],[/sirloin/,'Sirloin','Meat and seafood'],[/strip steak/,'NY strip steak','Meat and seafood'],[/marrow|oxtail/,'Beef marrow bones','Meat and seafood','888'],[/pork belly/,'Pork belly','Meat and seafood','888'],[/pepperoni/,'Turkey pepperoni','Meat and seafood'],[/chinese sausage|lap cheong/,'Chinese sausage','Meat and seafood','888'],[/bacon/,'Bacon','Meat and seafood'],[/fish fillet|white fish|\bcod\b|mahi|halibut|tilapia/,'White fish','Meat and seafood'],[/salmon/,'Salmon','Meat and seafood'],[/shrimp(?! roll)/,'Shrimp','Meat and seafood'],[/scallop/,'Scallops','Meat and seafood','Costco'],[/seafood ball/,'Mixed seafood balls','Frozen','888'],[/fish cake|narutomaki/,'Fish cakes','Frozen','888'],
+[/\beggs?$/,'Eggs','Dairy and chilled','',1],[/frozen tofu/,'Frozen tofu','Frozen','888'],[/tofu/,'Extra-firm tofu','Dairy and chilled','888'],[/edamame/,'Frozen edamame in pods','Frozen'],[/frozen broccoli/,'Frozen broccoli','Frozen'],[/frozen corn/,'Frozen corn','Frozen'],[/\bpeas\b/,'Frozen peas','Frozen'],
 [/freeze.dried apple/,'Freeze-dried apples','Pantry','Whole Foods'],[/pineapple/,'Pineapple','Produce'],[/pecan/,'Pecans','Pantry'],[/\bnuts\b/,'Nuts','Pantry','Whole Foods'],[/apples?\b/,'Fuji apples','Produce'],[/pomegranate/,'Pomegranate seeds','Produce'],[/banana/,'Bananas','Produce'],[/orange pepper|yellow pepper|red pepper|bell pepper/,'Bell peppers, red','Produce'],[/oranges?\b/,'Oranges','Produce'],
 [/^(store.bought )?guacamole( \(?tubs?\)?)?$/,'Guacamole','Produce'],[/avocado|avacado|guacamole/,'Avocados','Produce'],[/cherry tomato|grape tomato/,'Cherry tomatoes','Produce'],[/tomato/,'Tomatoes','Produce'],
 [/scallion pancake/,'Scallion pancakes','Frozen','888'],[/green onion|scallion/,'Green onions','Produce'],[/red onion/,'Red onions','Produce'],[/shallot/,'Shallots','Produce'],[/onion/,'Onions','Produce'],[/garlic/,'Garlic','Produce'],[/ginger/,'Ginger','Produce','',1],[/jalape/,'Jalapeños','Produce'],[/thai chil[il]|red chil[il]/,'Thai chilies','Produce','888'],
-[/lime/,'Limes','Produce'],[/lemon ?grass/,'Lemongrass','Produce','888'],[/lemon/,'Lemons','Produce'],[/cilantro/,'Cilantro','Produce'],[/parsley/,'Parsley','Produce'],[/basil/,'Basil','Produce'],[/\bmint\b/,'Fresh mint','Produce'],[/cucumber/,'Mini cucumbers','Produce'],[/carrot/,'Carrots','Produce'],[/parsnip/,'Parsnips','Produce'],[/celery/,'Celery','Produce'],[/daikon/,'Daikon radish','Produce','888'],[/broccolini/,'Broccolini','Produce'],[/gai lan|chinese broccoli/,'Chinese broccoli','Produce','888'],[/broccoli/,'Broccoli','Produce'],[/kimchi/,'Kimchi','Dairy and chilled','888'],[/^fruit/,'Fruit','Produce'],[/brussels/,'Brussels sprouts','Produce'],[/cauliflower/,'Cauliflower','Produce'],[/bok choy/,'Baby bok choy','Produce','888'],[/napa|chinese cabbage/,'Napa cabbage','Produce','888'],[/(purple|red) cabbage/,'Purple cabbage','Produce'],[/cabbage/,'Green cabbage','Produce'],[/bean sprout/,'Bean sprouts','Produce','888'],[/wood ear/,'Dried wood ear mushrooms','Pantry','888'],[/king mushroom|king oyster/,'King oyster mushrooms','Produce','888'],[/shiitake/,'Shiitake mushrooms','Produce'],[/mushroom/,'Mushrooms','Produce'],[/eggplant/,'Japanese eggplant','Produce','888'],[/zucchini|yellow squash/,'Zucchini','Produce'],[/okra/,'Okra','Produce'],[/asparagus/,'Asparagus','Produce'],[/kale/,'Kale','Produce'],[/chard/,'Swiss chard','Produce'],[/spinach/,'Spinach','Produce'],[/lettuce cup|boston/,'Boston lettuce','Produce'],[/(mixed|baby|leafy|crisp|salad) greens/,'Mixed greens','Produce'],[/lettuce|romaine/,'Lettuce','Produce'],[/endive|radicchio/,'Endive or radicchio','Produce'],[/potato starch/,'Potato starch','Baking','',1],[/sweet potato/,'Sweet potatoes','Produce'],[/potato/,'Potatoes','Produce'],[/^(ears? of )?corn\b/,'Corn','Produce'],
+[/lime/,'Limes','Produce'],[/lemon ?grass/,'Lemongrass','Produce','888'],[/lemon/,'Lemons','Produce'],[/cilantro/,'Cilantro','Produce'],[/parsley/,'Parsley','Produce'],[/basil/,'Basil','Produce'],[/\bmint\b/,'Fresh mint','Produce'],[/cucumber/,'Mini cucumbers','Produce'],[/carrot/,'Carrots','Produce'],[/parsnip/,'Parsnips','Produce'],[/celery/,'Celery','Produce'],[/daikon/,'Daikon radish','Produce','888'],[/broccolini/,'Broccolini','Produce'],[/gai lan|chinese broccoli/,'Chinese broccoli','Produce','888'],[/broccoli/,'Broccoli','Produce'],[/kimchi/,'Kimchi','Dairy and chilled','888'],[/^fruit/,'Fruit','Produce'],[/brussels/,'Brussels sprouts','Produce'],[/cauliflower/,'Cauliflower','Produce'],[/bok choy/,'Baby bok choy','Produce','888'],[/napa|chinese cabbage/,'Napa cabbage','Produce','888'],[/(purple|red) cabbage/,'Purple cabbage','Produce'],[/cabbage/,'Green cabbage','Produce'],[/bean sprout/,'Bean sprouts','Produce','888'],[/wood ear/,'Dried wood ear mushrooms','Pantry','888'],[/king mushroom|king oyster/,'King oyster mushrooms','Produce','888'],[/shiitake/,'Shiitake mushrooms','Produce'],[/oyster mushroom/,'Oyster mushrooms','Produce'],[/mushroom/,'Mushrooms','Produce'],[/watercress/,'Watercress','Produce'],[/kabocha/,'Kabocha squash','Produce'],[/eggplant/,'Japanese eggplant','Produce','888'],[/zucchini|yellow squash/,'Zucchini','Produce'],[/okra/,'Okra','Produce'],[/asparagus/,'Asparagus','Produce'],[/kale/,'Kale','Produce'],[/chard/,'Swiss chard','Produce'],[/spinach/,'Spinach','Produce'],[/lettuce cup|boston/,'Boston lettuce','Produce'],[/(mixed|baby|leafy|crisp|salad) greens/,'Mixed greens','Produce'],[/lettuce|romaine/,'Lettuce','Produce'],[/endive|radicchio/,'Endive or radicchio','Produce'],[/potato starch/,'Potato starch','Baking','',1],[/sweet potato/,'Sweet potatoes','Produce'],[/potato/,'Potatoes','Produce'],[/^(ears? of )?corn\b/,'Corn','Produce'],
 [/gouda/,'Gouda slices','Dairy and chilled'],[/mozzarella/,'Mozzarella','Dairy and chilled'],[/parmesan/,'Parmesan','Dairy and chilled'],[/feta/,'Feta','Dairy and chilled'],[/cream cheese/,'Cream cheese','Dairy and chilled'],[/cheddar/,'Cheddar','Dairy and chilled'],[/cheese/,'Cheese','Dairy and chilled'],[/sour cream/,'Sour cream','Dairy and chilled'],[/vegan butter|(dairy.free|df) butter/,'Vegan butter','Dairy and chilled'],[/butter\b/,'Butter','Dairy and chilled'],[/yogurt/,'Yogurt','Dairy and chilled'],[/oat milk/,'Oat milk','Dairy and chilled'],[/(plant|almond|ripple|soy).*milk/,'Plant milk','Dairy and chilled'],[/\bmilk\b/,'Milk','Dairy and chilled']];
 // Where Liz buys things, copied from the Notion "Shopping" database on 2026-12-28. If Notion changes, update this list.
 // name in this file: [stores in Notion's order, usual brand or type]
@@ -323,7 +324,7 @@ const dairy=o=>(o=o.replace(/omit[^)]*/i,''),/\b(cheese|sour cream|mozzarella|pa
 const seed=o=>/\b(vegetable|canola|peanut|sunflower|grapeseed|soybean|corn) oil/i.test(o);
 const never=o=>/\b(endive|radicchio)\b/i.test(o);
 const mayo=o=>/\bmayo(nnaise)?\b/i.test(o)&&!/avocado/i.test(o);
-const sea=o=>(o=o.replace(/\([^)]*\)/g,''),/\b(shrimp|salmon|cod|tuna|mahi|crab|lobster|scallops?|mussels|squid|snapper|halibut|tilapia|fish)\b/i.test(o)&&!/fish sauce|fish balls?/i.test(o));
+const sea=o=>(o=o.replace(/\([^)]*\)/g,''),/\b(shrimp|salmon|cod|tuna|mahi|crab|lobster|scallops?|mussels|squid|snapper|halibut|tilapia|fish)\b/i.test(o)&&!/fish sauce|fish balls?|fish cakes?/i.test(o));
 const swap=o=>/sour cream/i.test(o)?'dairy-free sour cream':/yogurt/i.test(o)?'coconut yogurt':/milk|cream/i.test(o)?'coconut milk':'dairy-free cheese';
 // Most cards with several lists hold parts of one meal (marinade, sauce, toppings), so all of them count. Lists that
 // differ only in size ("3X", "bulk") or in a dairy version are alternatives: use the ticked one, else family size or dairy-free.
@@ -354,39 +355,45 @@ function build(meals,shop){
    for(const g of V.use){const p=parse(g.original);if(p.skip){left.push(g.original);continue}
     const i=items[p.name]??={name:p.name,aisle:p.aisle,hint:p.hint,uses:[],staple:false,force:false};if(/\bextras?\b/i.test(D.name))i.force=true;
     if(p.staple||(p.aisle==='Other'&&staples.has(g.original)))i.staple=true;
-    i.uses.push({day,dish:D.name,orig:g.original,n:p.n,u:p.u,opt:p.opt,late:/^(Fri|Weekend)/.test(day),trip:/^(Fri|Weekend)/.test(day)&&(i.aisle==='Produce'&&SOFT.test(i.name)||i.aisle==='Meat and seafood'&&(QUICK.test(i.name)||sea(i.name)))?'Wed':'Mon',dairy:dairy(g.original),seed:seed(g.original),never:never(g.original),mayo:mayo(g.original),sea:day!=='Friday'&&sea(i.name)})}}}
+    i.uses.push({day,dish:D.name,orig:g.original,n:p.n,u:p.u,opt:p.opt,late:/^(Fri|Weekend)/.test(day),trip:/^(Fri|Weekend)/.test(day)&&(i.aisle==='Produce'&&SOFT.test(i.name)||i.aisle==='Meat and seafood'&&(QUICK.test(i.name)||sea(i.name)))?'Wed':'Mon',dairy:dairy(g.original),seed:seed(g.original),never:never(g.original),mayo:mayo(g.original),sea:day!=='Friday'&&!/hot ?pot/i.test(D.name)&&sea(i.name)})}}}
  for(const i of Object.values(items)){if(i.force)i.staple=false;const L=LIKES[i.name],s=L?L.s:(st[nk(FROM[i.name]||i.name)]||st[nk(i.name)]||[]).map(full);i.stores=s;i.brand=L?.b||'';i.liked=!!L;i.guess=!L;i.store=s.find(x=>x==='Whole Foods'||x==='888 Market / Pan Asia')||s[0]||full(i.hint||(i.aisle==='Other'||i.name==='Andes mints'?'':'Whole Foods'));i.trips=[...new Set(i.uses.map(u=>u.trip))]}
  return{items:Object.values(items),left,empty,picked,stop,lack:lack.filter(l=>!Object.values(items).some(i=>i.aisle==='Meat and seafood'&&i.name.toLowerCase().includes(l.p)&&i.uses.some(u=>u.day===l.day)))}}
 // ONE WEEK ONLY. Liz's approved menu and list for December 28, 2026, used while the Trello board can't be updated.
 // It steps aside once Trello has this week's dinners, the hot pot card and an extras card, or on Sunday, January 3 at 7 PM. Safe to delete after that.
 // name|name in this file|amount|days and dishes|note|store this week. Kept to Whole Foods, unless it ends in 8 for 888 Market. NF in a note stands for the label reminder.
-const ONCE={week:'2026-12-28',end:()=>new Date(2027,0,3,19),
+const ONCE={week:'2026-12-28',at:'Tuesday 2:39 AM',end:()=>new Date(2027,0,3,19),
 dinners:[['Tuesday',/fajita/i],['Wednesday',/beef.*broccoli/i],['Thursday',/hot ?pot/i],['Friday',/miso salmon/i],['Weekend',/soboro/i],['Weekend',/noodle soup/i]],
 menu:{Tuesday:['Chicken Fajitas','Mexican Rice','Homemade Guacamole'],Wednesday:['Beef and Broccoli','Egg with Tomato','Smashed Cucumber','Baby Bok Choy','White Rice'],Thursday:['New Year\'s Eve Hot Pot, 6 PM','Mild and Spicy Broth','Sauce Bar','Midnight: fruit, fruit bars or sorbet, sparkling cider'],Friday:['Miso Salmon','White Rice','Glazed Carrots','Gai Lan','Lunch: Beef Noodle Soup'],Saturday:['Soboro Donburi','Lunch: Pasta with Rao\'s'],Sunday:['Chicken Noodle Soup','Garlic Bread','Mashed Potatoes']},
 Mon:`Boneless chicken thighs|Chicken thighs, boneless|3 lb|Tue Chicken Fajitas
 Bell peppers|Bell peppers, red|6|Tue Chicken Fajitas
 Red onions||3|Tue Chicken Fajitas, Tue Homemade Guacamole|Includes 1 for guacamole.
 Yellow onions|Onions|7|Tue Mexican Rice, Wed Beef and Broccoli, Sat Pasta lunch, Sun Chicken Noodle Soup
-Garlic||6 heads|Tue Mexican Rice, Wed Dinner, Wed Double batch of chili oil, Thu Hot Pot, Fri Dinner, Sat Soboro Donburi, Sun Dinner
+Garlic||6 heads|Tue Mexican Rice, Wed Dinner, Wed Double batch of chili oil, Thu Hot Pot, Fri Dinner, Sat Soboro Donburi, Sun Dinner|Includes 6 cloves for the spicy broth.
 Cilantro||3 bunches|Tue Chicken Fajitas, Tue Mexican Rice, Tue Homemade Guacamole, Thu Hot Pot
 Limes||7|Tue Chicken Fajitas, Tue Homemade Guacamole|Includes 4 for guacamole.
 Jalapeños||2|Tue Homemade Guacamole
 Avocados||10|Tue Chicken Fajitas, Tue Homemade Guacamole|Includes 8 for guacamole. Pick ripe ones.
-Tomatoes||11|Tue Chicken Fajitas, Tue Homemade Guacamole, Wed Egg with Tomato, Thu Hot Pot|Includes 3 for guacamole and 4 for hot pot.
+Tomatoes||9|Tue Chicken Fajitas, Tue Homemade Guacamole, Wed Egg with Tomato, Thu Hot Pot|Includes 3 for guacamole and 2 for hot pot.
 Corn tortillas|Mi Rancho organic yellow corn tortillas|2 packs|Tue Chicken Fajitas
 Salsa||1|Tue Chicken Fajitas
 Black olives||1|Tue Chicken Fajitas
 Petit diced tomatoes|Diced tomatoes (can)|2 cans, 14.5 oz each|Tue Mexican Rice
 Diced green chiles (can)||2 cans, 4 oz each|Tue Mexican Rice
-Chicken broth||8 cartons, 32 oz each|Tue Mexican Rice, Thu Hot Pot, Fri Beef noodle soup lunch, Sun Chicken Noodle Soup|NF 4 are for hot pot and 1 for Friday lunch.
+Chicken broth||8 cartons, 32 oz each|Tue Mexican Rice, Thu Hot Pot, Fri Beef noodle soup lunch, Sun Chicken Noodle Soup|NF Low-sodium. 4 are for hot pot and 1 for Friday lunch.
 Ground beef||3 lb|Wed Beef and Broccoli, Sat Pasta lunch|Freeze 1 lb for Saturday. Move it to the fridge Friday morning.
-Chicken breast for slicing|Chicken breasts|1 1/2 lb|Thu Hot Pot|Boneless. Freeze it, then slice it thin while partly frozen.
+Chicken breast for slicing|Chicken breasts|3/4 lb|Thu Hot Pot|Boneless. Freeze it, then slice it thin while partly frozen.
+Boneless sirloin|Sirloin|1 lb|Thu Hot Pot|Freeze it, then slice it thin while partly frozen. Or ask the meat counter to slice it thin.
 Chicken breasts||4|Sun Chicken Noodle Soup|Freeze them. Move them to the fridge Saturday morning.
 Bacon||1 pack|Sun Lunch
 Eggs||2 dozen|Wed Egg with Tomato, Sat Soboro Donburi, Sun Lunch
-Napa cabbage||1 large head|Thu Hot Pot, Fri Beef noodle soup lunch
-Sweet potatoes||3 medium|Thu Hot Pot
-Corn on the cob|Corn|4 ears|Thu Hot Pot
+Napa cabbage||1 medium head|Thu Hot Pot, Fri Beef noodle soup lunch
+Spinach||1 small box, 5 oz|Thu Hot Pot
+Watercress||1 bunch|Thu Hot Pot
+Kabocha squash||1 small|Thu Hot Pot
+Oyster mushrooms||1 small pack|Thu Hot Pot
+Shiitake mushrooms||1 small pack|Thu Hot Pot
+Sweet potatoes||1 large|Thu Hot Pot
+Corn on the cob|Corn|2 ears|Thu Hot Pot
 Green onions||5 bunches|Wed Egg with Tomato, Wed Double batch of chili oil, Thu Hot Pot, Fri Dinner, Sat Soboro Donburi
 Firm tofu|Extra-firm tofu|2 blocks, 14 to 16 oz each|Sat Soboro Donburi
 Mini cucumbers||8|Wed Smashed Cucumber
@@ -407,23 +414,30 @@ Soup noodles|Noodles|1 lb|Sun Chicken Noodle Soup
 Dairy-free fruit bars or sorbet|Fruit bars or sorbet|Enough for 8|Thu Midnight treat|NF
 Sparkling cider||3 bottles|Thu Midnight treat|NF
 Dairy-free sweet snacks|Sweet snacks|4 small|Thu Countdown bags|NF
-Baby bok choy||5 packs|Wed Baby Bok Choy, Thu Hot Pot, Fri Beef noodle soup lunch|2 are for Wednesday.|8
+Baby bok choy||4 packs|Wed Baby Bok Choy, Thu Hot Pot, Fri Beef noodle soup lunch|2 are for Wednesday.|8
 Gai lan|Chinese broccoli|20 oz|Fri Gai Lan||8
 Ginger||2 large pieces|Wed Beef and Broccoli, Wed Double batch of chili oil, Thu Hot Pot, Fri Gai Lan, Sat Soboro Donburi||8
-Thin-sliced hot pot beef||3 lb|Thu Hot Pot, Fri Beef noodle soup lunch|Freezer case. Keep it frozen. None there? Add boneless ribeye under Check staples.|8
-Fish balls||2 packs|Thu Hot Pot|NF Frozen.|8
-Silken tofu||3 blocks|Thu Hot Pot|NF|8
+Thin-sliced hot pot beef||1 1/2 lb|Thu Hot Pot, Fri Beef noodle soup lunch|Freezer case. Keep it frozen. 1/2 lb is for Friday lunch. None there? Add boneless ribeye under Check staples.|8
+Fish balls||1 pack|Thu Hot Pot|NF Frozen.|8
+Mixed seafood balls||1 pack|Thu Hot Pot|NF Frozen.|8
+Fish cake|Fish cakes|1 pack|Thu Hot Pot|NF Frozen.|8
+Silken tofu||2 blocks|Thu Hot Pot|NF|8
+Frozen tofu||1 pack|Thu Hot Pot|NF None there? Freeze 1 extra block of firm tofu overnight.|8
 Tofu skin||1 pack|Thu Hot Pot|NF|8
-Enoki mushrooms||2 packs|Thu Hot Pot||8
+Enoki mushrooms||1 pack|Thu Hot Pot||8
 King oyster mushrooms||1 pack|Thu Hot Pot||8
-Udon|Udon noodles|Enough for 8, plus Friday lunch|Thu Hot Pot, Fri Beef noodle soup lunch|NF|8
+Dried wood ear mushrooms||1 small pack|Thu Hot Pot|NF Jayone.|8
+Udon|Udon noodles|10 single portions|Thu Hot Pot, Fri Beef noodle soup lunch|NF 6 for hot pot and 4 for Friday lunch.|8
+Glass noodles||1 small pack|Thu Hot Pot|NF Lungkow.|8
+Rice cakes||1 pack, about 1 lb|Thu Hot Pot|NF Sliced.|8
+Doubanjiang||1 small jar|Thu Hot Pot|NF Sichuan chili bean paste for the spicy broth. Check for seed oils too.|8
 Dried red chilies||1 small bag|Thu Hot Pot|NF For the spicy broth.|8
 Kimchi||1 jar|Sat Soboro Donburi||8
-Avocado oil||4 cups, one 1 liter bottle|Wed Double batch of chili oil|NF
+Avocado oil||2 bottles, 1 liter each|Wed Double batch of chili oil, Thu Hot Pot|NF You need 4 cups plus 3 Tbs. One bottle is enough if you have some open at home.
 Gochugaru||1 cup|Wed Double batch of chili oil|NF|8
-Star anise||4|Wed Double batch of chili oil|NF|8
+Star anise||5|Wed Double batch of chili oil, Thu Hot Pot|NF|8
 Whole cloves|Ground cloves|1/2 tsp|Wed Double batch of chili oil|NF
-Sichuan peppercorns||2 tsp, plus a little for hot pot|Wed Double batch of chili oil, Thu Hot Pot|NF|8
+Sichuan peppercorns||5 tsp|Wed Double batch of chili oil, Thu Hot Pot|NF|8
 Black peppercorns||2 tsp|Wed Double batch of chili oil|NF
 Cinnamon sticks||2|Wed Double batch of chili oil|NF
 Cardamom pods||8|Wed Double batch of chili oil|NF
@@ -432,6 +446,7 @@ White sesame seeds|Sesame seeds|2 Tbs|Wed Double batch of chili oil|NF|8
 Himalayan pink salt||4 tsp|Wed Double batch of chili oil
 Black vinegar|Chinese vinegar|2 splashes for chili oil|Wed Smashed Cucumber, Wed Double batch of chili oil, Thu Hot Pot|NF|8`,
 Wed:`Salmon||2 1/2 lb|Fri Miso Salmon
+Firm white fish fillets|White fish|3/4 lb|Thu Hot Pot|Cod or halibut, boneless and skinless.
 Avocados||3|Sun Lunch|Pick firm ones.
 Zucchini||3|Sat Soboro Donburi
 Mushrooms||4 oz|Sat Soboro Donburi
@@ -445,25 +460,33 @@ Soy sauce|||Wed Dinner, Fri Dinner||8
 Tamari|||Thu Hot Pot, Sat Soboro Donburi|NF
 Oyster sauce|||Wed Baby Bok Choy, Fri Gai Lan||8
 Rice vinegar|||Thu Hot Pot, Fri Miso Salmon|NF|8
-Toasted sesame oil|||Thu Hot Pot, Fri Miso Salmon|NF|8
+Toasted sesame oil|||Fri Miso Salmon||8
 Brown sugar|Sugar||Fri Glazed Carrots
 Maple syrup|||Sat Soboro Donburi
 Chicken bouillon|Better Than Bouillon||Sun Dinner|NF
 Bread for toast|||All Breakfasts and lunches
 Glow sticks|||Thu Countdown bags`,
-homeWed:`Boneless ribeye|Ribeye|3 lb|Thu Hot Pot, Fri Beef noodle soup lunch|Partly freeze it, then slice it thin.`};
+homeWed:`Boneless ribeye|Ribeye|1 1/2 lb|Thu Hot Pot, Fri Beef noodle soup lunch|Partly freeze it, then slice it thin.`};
 const onceItems=()=>{const D={Tue:'Tuesday',Wed:'Wednesday',Thu:'Thursday',Fri:'Friday',Sat:'Saturday',Sun:'Sunday',All:'the week'},I={};
  for(const t of['Mon','Wed','home','homeWed'])for(const l of ONCE[t].split('\n')){const[name,a,amt,uses,note,hint]=l.split('|'),as=a||name,L=LIKES[as],s=L?L.s:[],trip=t==='home'?'Mon':t==='homeWed'?'Wed':t;
   const i=I[name]??={name,as,aisle:(PREF.find(p=>p[1]===as)||[])[2]||'Pantry',fix:{},note:{},uses:[],staple:/^home/.test(t),stores:s,brand:L?.b||'',liked:!!L,guess:!L,store:hint==='8'?'888 Market / Pan Asia':'Whole Foods'};
   i.fix[trip]=amt||'';i.note[trip]=(note||'').replace(/^NF/,'Nut-free: check label.');for(const u of uses.split(', '))i.uses.push({day:D[u.slice(0,3)],dish:u.slice(4),orig:(amt?amt+' in all':name),trip})}
  return Object.values(I)};
-// When an amount changes after it was pushed, only the difference is left to buy. Nothing is sent twice.
+// After a push, only what changed goes to Skylight. S.sent holds what this browser has pushed, as name::amount::trip.
 const amount=x=>{const m=/^(\d+(?!\/))?(?:\s*(\d+)\/(\d+))?/.exec(x);return(+m[1]||0)+(m[2]?m[2]/m[3]:0)};
-const owed=(items,sent)=>{for(const i of items)for(const t of Object.keys(i.fix)){const need=amount(i.fix[t]),pre=i.name+'::',end='::'+t;if(!need)continue;
- const got=Object.keys(sent).filter(k=>k.startsWith(pre)&&k.endsWith(end)).reduce((n,k)=>n+amount(k.slice(pre.length)),0);if(!got)continue;
- const d=need-got;if(d<=0)sent[pre+i.fix[t]+end]=1;else i.fix[t]=((Math.floor(d)||'')+(d%1?(d>1?' ':'')+({0.5:'1/2',0.25:'1/4',0.75:'3/4'}[d%1]||d%1):''))+(/ lb/.test(i.fix[t])?' lb':'')+' more'}return items};
-// Two items changed shopping day. Their ticks and pushes move with them.
-const moved=S=>{for(const[n,a,b]of[['Chicken breasts','::Wed','::Mon'],['Sturdy bread loaf','::Mon','::Wed']])for(const g of['have','gone','sent'])for(const k of Object.keys(S[g]||{}))if(k.startsWith(n+'::')&&k.endsWith(a)){S[g][k.slice(0,-a.length)+b]=S[g][k];delete S[g][k]}};
+const frac=d=>(Math.floor(d)||'')+(d%1?(d>1?' ':'')+({0.5:'1/2',0.25:'1/4',0.75:'3/4'}[d%1]||Math.round(d%1*100)/100):'');
+const unit=q=>q.split(',')[0].replace(/^[\d\/ ]+/,'').replace(/ for .*/,'').trim(),one=u=>u.replace(/(ch|sh)es$|s$/,'$1'),kind=u=>one(u.replace(/\b(small|medium|large) ?/g,'').trim());
+const RENAMED={'Cinnamon sticks':'Cinnamon stick','White sesame seeds':'Sesame seeds'};
+// An item that moved to the other day keeps what was pushed for its old day.
+const sentKeys=(i,trip,sent)=>{const ts=['Mon','Wed'].filter(t=>t===trip||!(t in i.fix));return Object.keys(sent).filter(k=>[i.name,RENAMED[i.name]].some(n=>n&&ts.some(t=>k.startsWith(n+'::')&&k.endsWith('::'+t)&&k.split('::').length===3)))};
+const left=(i,trip,sent)=>{const qty=i.fix[trip],ks=sentKeys(i,trip,sent);if(!ks.length)return{s:'new',q:qty};
+ let n=0,had=[];for(const t of['Mon','Wed']){let base,more=0;for(const k of ks)if(k.endsWith('::'+t)){const q=k.split('::')[1];if(/^[\d\/ ]+( lb)? more\b/.test(q))more+=amount(q);else if(base===undefined||amount(q)>amount(base))base=q}if(base!==undefined)had.push(base);n+=amount(base||'')+more}
+ const need=amount(qty),was=unit(had[0]||''),u=one(was),same=kind(was)===kind(unit(qty)),words=had.some(Boolean),d=need-n;had=n&&same?frac(n)+' '+(n>1?was:u):had.join(' and ');had=had.trim();
+ if(ks.some(k=>k===i.name+'::'+qty+'::'+trip)&&d<=0||!words||!need&&!qty)return{s:'done',had,less:same&&d<0};
+ if(!need||!same)return{s:'total',q:'in all: '+qty,had};
+ return d>0?{s:'more',q:(frac(d)+' more '+(d>1?unit(qty):one(unit(qty)))).trim(),had}:{s:'done',had,less:d<0}};
+// Two items changed shopping day. Their ticks move with them. What was pushed is handled in left().
+const moved=S=>{for(const[n,a,b]of[['Chicken breasts','::Wed','::Mon'],['Sturdy bread loaf','::Mon','::Wed']])for(const g of['have','gone'])for(const k of Object.keys(S[g]||{}))if(k.startsWith(n+'::')&&k.endsWith(a)){S[g][k.slice(0,-a.length)+b]=S[g][k];delete S[g][k]}};
 // Trello has this week's menu when most dinners are on their days. The list is complete once the hot pot card and an extras card are there too.
 const onBoard=m=>{const has=(d,r)=>(m.days?.[d]?.dishes||[]).some(x=>r.test(x.name));return{menu:ONCE.dinners.filter(([d,r])=>has(d,r)).length>3,extras:has('Thursday',/hot ?pot/i)&&Object.keys(m.days||{}).some(d=>!/^next/i.test(d)&&has(d,/\bextras?\b/i))}};
 /*END*/
@@ -483,7 +506,7 @@ const get=(k,d)=>{try{return JSON.parse(localStorage.getItem(k))??d}catch{return
 const USED={'korean beef stew|rice simple|taco|pico|guacamole|and mint cooki|gooey butter cooki':'2026-12-14'};
 let P=get(BASE+':prefs',{}),W=monday(),S,M,D,day='',open=new Set();
 P={stores:{},by:'store',top:false,hide:false,seen:{},...P};
-const fresh=()=>({have:{},freezer:{},gone:{},need:{},extra:[],sent:{}});
+const fresh=()=>({have:{},freezer:{},gone:{},need:{},extra:[],sent:{},at:{}});
 S={...fresh(),...get(BASE+':'+W,{})};
 let trip=P.top?'Mon':'all';
 const save=()=>{put(BASE+':prefs',P);put(BASE+':'+W,S)};
@@ -496,17 +519,25 @@ function rows(){
  for(const i of D.items){if(i.staple&&!S.need[i.name]||gone(i))continue;
   const uses=i.uses.filter(u=>(trip==='all'||u.trip===trip)&&!S.gone[i.name+'::'+u.trip]&&(!day||u.day===day||u.day==='the week'));if(!uses.length)continue;
   const keys=[...new Set(uses.map(u=>u.trip))].map(t=>i.name+'::'+t);
-  r.push({id:i.name,name:i.name,aisle:i.aisle,store:storeOf(i),guess:i.guess&&storeOf(i)===i.store&&!P.stores[i.name]&&!!i.store,note:i.note?.[trip]||(W===ONCE.week&&checkLabel.has(i.name)?'Nut-free: check label.':''),meat:i.aisle==='Meat and seafood',uses,keys,qty:i.fix?i.fix[trip]:total(uses,i.name),trips:[trip==='Wed'?'Wed':'Mon'],ice1:i.aisle==='Meat and seafood'&&uses.every(u=>u.late)&&(QUICK.test(i.name)||sea(i.name))?uses[0].day:'',likes:i.liked?'You like to buy this at '+i.stores.join(' or ')+'.'+(once&&!i.stores.includes(i.store)?' This week it is with '+i.store+' to keep to two stores.':'')+(i.brand?' Usual choice: '+i.brand+'.':''):'',dairy:uses.some(u=>u.dairy),seed:uses.some(u=>u.seed)})}
+  r.push({left:once&&i.fix?left(i,trip,S.sent):null,id:i.name,name:i.name,aisle:i.aisle,store:storeOf(i),guess:i.guess&&storeOf(i)===i.store&&!P.stores[i.name]&&!!i.store,note:i.note?.[trip]||(W===ONCE.week&&checkLabel.has(i.name)?'Nut-free: check label.':''),meat:i.aisle==='Meat and seafood',uses,keys,qty:i.fix?i.fix[trip]:total(uses,i.name),trips:[trip==='Wed'?'Wed':'Mon'],ice1:i.aisle==='Meat and seafood'&&uses.every(u=>u.late)&&(QUICK.test(i.name)||sea(i.name))?uses[0].day:'',likes:i.liked?'You like to buy this at '+i.stores.join(' or ')+'.'+(once&&!i.stores.includes(i.store)?' This week it is with '+i.store+' to keep to two stores.':'')+(i.brand?' Usual choice: '+i.brand+'.':''):'',dairy:uses.some(u=>u.dairy),seed:uses.some(u=>u.seed)})}
  if(!day)for(const e of S.extra)if(trip==='all'||e.trip===trip)r.push({id:e.id,name:e.name,aisle:'Other',store:e.store,uses:[],keys:[e.id],qty:e.qty,trips:[e.trip],extra:true});
  for(const x of r){x.have=x.keys.every(k=>S.have[k]);x.ice=!!S.freezer[fz(x.name)];x.buy=!x.have&&!x.ice}
  return r}
+// What the last push from this browser left on Skylight, compared with the list as it is now.
+const tab=()=>trip==='Wed'?'Wed':'Mon',pushed=()=>Object.keys(S.sent).some(k=>!k.startsWith('once::')&&k.endsWith('::'+tab()));
+function since(){const t=tab(),now=rows().filter(x=>x.buy&&x.left),names=new Set(D.items.flatMap(i=>[i.name,RENAMED[i.name]])),off=new Set;
+ for(const k of Object.keys(S.sent)){const[n,,d]=k.split('::');if(k.startsWith('once::')||d!==t||/^x\d{10}/.test(n))continue;if(!names.has(n))off.add(n)}
+ return{add:now.filter(x=>x.left.s==='new'),more:now.filter(x=>/more|total/.test(x.left.s)),less:now.filter(x=>x.left.less),off:[...off]}}
+function sinceText(brief){const c=since(),li=(h,a)=>a.length?'<p><b>'+h+':</b> '+esc(a.join(', '))+'.</p>':'';
+ return(brief?'':li('New',c.add.map(x=>x.name))+li('Amount went up',c.more.map(x=>x.name+' ('+x.left.q+')')))+li('Need less than you pushed',c.less.map(x=>x.name+' ('+x.qty+' now, '+x.left.had+' pushed)'))+li('On Skylight but not on this list now, so skip or delete there',c.off)}
+const when=t=>new Date(t).toLocaleString('en-US',{weekday:'long',hour:'numeric',minute:'2-digit'});
 const opts=(sel,first)=>'<option value="">'+first+'</option>'+STORES.map(s=>'<option'+(s===sel?' selected':'')+'>'+esc(s)+'</option>').join('');
 // The label reminder goes along to Skylight and the copied list, where it is needed at the shelf.
 const checkLabel=new Set(onceItems().filter(i=>/^Nut-free/.test(i.note.Mon||'')).map(i=>i.as));
 const shelf=x=>[x.qty,/^Nut-free/.test(x.note||'')?'nut-free: check label':''].filter(Boolean).join(', ');
 const short=d=>d==='Weekend'?'weekend':d==='the week'?'all week':d.slice(0,3);
 function row(r){const o=open.has(r.id),ds=[...new Set(r.uses.map(u=>u.dish+' ('+short(u.day)+')'))].join(', ');
- return'<div class="row'+(r.buy?'':' have')+'" data-id="'+esc(r.id)+'"><div class="main"><label><input type="checkbox" class="hv"'+(r.have?' checked':'')+' aria-label="We have '+esc(r.name)+'"></label><div class="nm"><strong>'+esc(r.name)+'</strong>'+(r.dairy?'<span class="tag">Dairy</span>':'')+(r.seed?'<span class="tag">Seed oil</span>':'')+'<small>'+esc(r.extra?'Added by you':ds)+(r.note?'<br>'+esc(r.note):'')+(r.guess?'<br>Store is a guess':'')+(r.ice1&&!r.ice?'<br>Freeze it when you get home. Not needed until '+(r.ice1==='Weekend'?'the weekend':esc(r.ice1))+'.':'')+'</small>'+(r.meat?'<span class="ff"><button data-ice="" aria-pressed="'+!r.ice+'">Buy fresh</button><button data-ice="1" aria-pressed="'+r.ice+'">Use freezer</button></span>':'')+'</div><div class="qt">'+esc(r.qty||'')+'</div><button class="more" aria-expanded="'+o+'" aria-label="Details for '+esc(r.name)+'"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7l6 6 6-6"/></svg></button></div>'+
+ return'<div class="row'+(r.buy?'':' have')+'" data-id="'+esc(r.id)+'"><div class="main"><label><input type="checkbox" class="hv"'+(r.have?' checked':'')+' aria-label="We have '+esc(r.name)+'"></label><div class="nm"><strong>'+esc(r.name)+'</strong>'+(r.left&&pushed()&&r.left.s!=='done'?'<span class="tag new">'+(r.left.s==='new'?'New':'Changed')+'</span>':'')+(r.dairy?'<span class="tag">Dairy</span>':'')+(r.seed?'<span class="tag">Seed oil</span>':'')+'<small>'+esc(r.extra?'Added by you':ds)+(r.note?'<br>'+esc(r.note):'')+(r.left&&/more|total/.test(r.left.s)?'<br>Already pushed: '+esc(r.left.had||'no amount')+'. Next push sends '+esc(r.left.q)+'.':'')+(r.guess?'<br>Store is a guess':'')+(r.ice1&&!r.ice?'<br>Freeze it when you get home. Not needed until '+(r.ice1==='Weekend'?'the weekend':esc(r.ice1))+'.':'')+'</small>'+(r.meat?'<span class="ff"><button data-ice="" aria-pressed="'+!r.ice+'">Buy fresh</button><button data-ice="1" aria-pressed="'+r.ice+'">Use freezer</button></span>':'')+'</div><div class="qt">'+esc(r.qty||'')+'</div><button class="more" aria-expanded="'+o+'" aria-label="Details for '+esc(r.name)+'"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7l6 6 6-6"/></svg></button></div>'+
  (o?'<div class="det">'+(r.likes?'<p style="margin:0 0 8px">'+esc(r.likes)+'</p>':'')+(r.uses.length?'<ul>'+r.uses.map(u=>'<li>'+esc(u.orig)+' for '+esc(u.dish)+'</li>').join('')+'</ul>':'')+'<div class="f"><select class="st" aria-label="Store for '+esc(r.name)+'">'+opts(r.store,'Choose a store')+'</select>'+'<button class="rm">Remove</button></div></div>':'')+'</div>'}
 function issues(){const a=[];const live=D.items.filter(i=>(!i.staple||S.need[i.name])&&!gone(i));
  for(const i of live)if(!storeOf(i))a.push({h:'Choose a store for '+esc(i.name),s:'It cannot go to Skylight until it has one.',n:i.name});
@@ -524,7 +555,7 @@ function draw(){
   return'<button '+(n?'class="next" disabled':'aria-pressed="'+(day===d)+'" data-d="'+d+'"')+'><b>'+(n?'Next Monday':d)+'</b><strong>'+esc(x[0]?.name||'Nothing planned')+'</strong>'+(x.length>1||x[0]?.note?'<span>'+esc(x.map((k,i)=>(i?k.name:'')+(k.note?' ('+k.note.toLowerCase().replace('am','AM')+')':'')).filter(Boolean).join(', '))+'</span>':'')+'</button>'}).join('');
  const lt=D.items.filter(i=>(!i.staple||S.need[i.name])&&!gone(i)&&i.uses.some(u=>u.trip==='Wed')&&!S.have[i.name+'::Wed']).map(i=>i.name);
  $('trip').hidden=!split();$('trip').innerHTML=(once?[['Mon','Tuesday'],['Wed','Wednesday']]:[['Mon','Big shop'],['Wed','Fresh top-up']]).map(([v,t])=>'<button data-v="'+v+'" aria-pressed="'+(trip===v)+'">'+t+'</button>').join('');
- $('late').hidden=!split()&&!lt.length;$('late').innerHTML=once?'<p><b>Your approved list for this week.</b> Tuesday: Whole Foods first, with everything marked Tue home before 4 PM. 888 Market can wait until later that day. Wednesday morning: a small Whole Foods stop. Push each day from its own tab.'+(half?' Trello has most of this week\'s meals but not both the hot pot and extras cards yet, so its list would come up short.':'')+'</p>'+(half?'<button id="useT">Use Trello\'s list anyway</button>':''):P.top?'<p>The top-up is optional. It holds the fresh produce, fish, poultry and ground meat for Friday and the weekend.</p><button id="two">Back to one shop</button>':'<p><b>One big shop.</b> Everything is on this list. For fresher food late in the week, you could leave '+(lt.length===1?'this':'these '+lt.length)+' for a quick top-up: '+esc(lt.join(', ').toLowerCase())+'.</p><button id="two">Make a top-up list</button>';
+ $('late').hidden=!split()&&!lt.length;$('late').innerHTML=once?'<p><b>Your approved list for this week.</b> Tuesday: Whole Foods first, with everything marked Tue home before 4 PM. 888 Market can wait until later that day. Wednesday morning: a small Whole Foods stop. Push each day from its own tab.'+(half?' Trello has most of this week\'s meals but not both the hot pot and extras cards yet, so its list would come up short.':'')+'</p>'+(pushed()?'<div><p><b>You already pushed this list'+(S.at?.[tab()]?' '+esc(when(S.at[tab()])):'')+'.</b> '+(n=>n?'The next push sends only the '+n+' new or changed '+(n>1?'items':'item')+', marked below.':'Nothing new to push.')(r.filter(x=>x.buy&&!doneBefore(x)).length)+'</p>'+sinceText(true)+'</div>':'')+(half?'<button id="useT">Use Trello\'s list anyway</button>':''):P.top?'<p>The top-up is optional. It holds the fresh produce, fish, poultry and ground meat for Friday and the weekend.</p><button id="two">Back to one shop</button>':'<p><b>One big shop.</b> Everything is on this list. For fresher food late in the week, you could leave '+(lt.length===1?'this':'these '+lt.length)+' for a quick top-up: '+esc(lt.join(', ').toLowerCase())+'.</p><button id="two">Make a top-up list</button>';
  for(const b of $('by').children)b.setAttribute('aria-pressed',P.by===b.dataset.v);
  $('hide').checked=P.hide;
  const v=r.filter(x=>(!P.hide||x.buy)&&(!q||(x.name+' '+x.uses.map(u=>u.dish).join(' ')).toLowerCase().includes(q)));
@@ -535,28 +566,30 @@ function draw(){
  $('pan').innerHTML=D.items.filter(i=>i.staple).sort((a,b)=>a.name.localeCompare(b.name)).map(i=>'<button data-s="'+esc(i.name)+'" aria-pressed="'+!!S.need[i.name]+'">'+esc(i.name)+(i.fix?.Mon?' ('+esc(i.fix.Mon.toLowerCase())+')':i.fix?.Wed?' (Wednesday, only if 888 had no sliced beef)':'')+'</button>').join('');
  const st=D.items.filter(i=>i.staple&&!i.fix?.Wed);$('home').hidden=!st.length;$('home').firstChild.textContent=st.length+' staples aren\'t on the list because we assume you have them.';
  const b=r.filter(x=>x.buy).length,h=r.filter(x=>x.have).length,ic=r.filter(x=>x.ice&&!x.have).length;
- $('sum').innerHTML='<b>'+b+' to buy</b><small>'+(day?day+' only':h+' at home'+(ic?', '+ic+' from the freezer':''))+'</small>';$('send').disabled=!b;
+ $('sum').innerHTML='<b>'+b+' to buy</b><small>'+(day?day+' only':h+' at home'+(ic?', '+ic+' from the freezer':''))+(once&&pushed()?'<br>'+r.filter(x=>x.buy&&!doneBefore(x)).length+' new or changed':'')+'</small>';$('send').disabled=!b;
 }
 const pick=()=>{const r=rows().filter(x=>x.buy);return{ok:r.filter(x=>x.store&&x.store!==ONLINE),no:r.filter(x=>!x.store),web:r.filter(x=>x.store===ONLINE)}};
 function text(){const{ok,no,web}=pick(),g={};for(const x of[...ok,...web])(g[x.store]??=[]).push(x);if(no.length)g['No store yet']=no;return Object.entries(g).map(([s,a])=>s+'\n'+a.map(x=>'- '+x.name+(shelf(x)?', '+shelf(x):'')).join('\n')).join('\n\n')}
-function dlg(h){const d=$('dlg');d.innerHTML=h;if(!d.open)d.showModal();d.querySelectorAll('[data-close]').forEach(b=>b.onclick=()=>d.close());return d}
+function dlg(h){const d=$('dlg');d.innerHTML=h;if(!d.open)d.showModal();d.querySelectorAll('[data-close]').forEach(b=>b.onclick=()=>d.close());const t=d.querySelector('h2');if(t&&!d.querySelector('input,textarea')){t.tabIndex=-1;t.style.outline='none';t.focus()}d.scrollTop=0;return d}
 const close='<button data-close>Close</button>';
 async function post(path,body){let k='';try{k=localStorage.getItem(KEY)||''}catch{}
  if(!k)k=await new Promise((ok,no)=>{const d=dlg('<h2>Connect this device</h2><p>Enter your push key once. It stays in this browser only.</p><input id="pk" type="password" autocomplete="off" aria-label="Push key"><div class="end">'+close+'<button class="go" id="pks">Save</button></div>');$('pks').onclick=()=>{const v=$('pk').value.trim();if(v){try{localStorage.setItem(KEY,v)}catch{}ok(v)}};d.addEventListener('close',()=>no(Error('No push key was entered.')),{once:true})});
  dlg('<h2>Working on it</h2><p>Talking to the Mac mini. This can take up to a minute.</p>');
- let r;try{r=await fetch(API+path,{method:'POST',headers:{'Content-Type':'application/json','X-API-Key':k},body:JSON.stringify(body),signal:AbortSignal.timeout(90000)})}catch{throw Error('The Mac mini did not answer. It may be asleep or offline.')}
+ let r;try{r=await fetch(API+path,{method:'POST',headers:{'Content-Type':'application/json','X-API-Key':k},body:JSON.stringify(body),signal:AbortSignal.timeout(90000)})}catch(e){if(e.name==='TimeoutError')throw Object.assign(Error('The Mac mini took too long to answer. The items may have arrived anyway.'),{maybe:1});throw Error('The Mac mini did not answer. It may be asleep or offline.')}
  if(r.status===401){try{localStorage.removeItem(KEY)}catch{}throw Error('The push key was not accepted. Try again to enter it.')}
  let j;try{j=await r.json()}catch{throw Error('The Mac mini sent an answer this page could not read (code '+r.status+').')}
  if(!r.ok||j.error)throw Error(j.error||'The Mac mini reported a problem (code '+r.status+').');return j}
 const fail=(e,what)=>dlg('<h2>'+what+'</h2><p>'+esc(e.message)+'</p><p>Your ticks and changes are still here.</p><div class="end"><button id="fc">Copy list instead</button>'+close+'</div>').querySelector('#fc').onclick=copy;
 async function copy(){try{await navigator.clipboard.writeText(text());toast('List copied')}catch{dlg('<h2>Copy this list</h2><textarea readonly style="width:100%;height:46vh;font:inherit">'+esc(text())+'</textarea><div class="end">'+close+'</div>').querySelector('textarea').select()}}
 const pv='<p><b>This is a preview.</b> Sending turns on once it replaces your current dashboard.</p>';
-function send(again){const{ok,no,web}=pick(),key=x=>x.id+'::'+x.qty+'::'+x.trips.join(),todo=again?ok:ok.filter(x=>!S.sent[key(x)]&&!S.sent[x.id+'::'+x.qty+'::Mon']&&!(!once&&x.keys.every(k=>S.sent['once::'+k]))),g={};for(const x of todo)(g[x.store]??=[]).push(x);
- dlg('<h2>Push '+todo.length+(todo.length===1?' item':' items')+' to Skylight</h2>'+(once?'<p>From the '+(trip==='Wed'?'Wednesday':'Tuesday')+' list'+(day?', '+esc(day)+' only':'')+'. Items you ticked are left out.</p>':'')+(LIVE?'':pv)+(stale?'<p style="color:var(--red)">'+esc(stale)+'</p>':'')+'<ul>'+Object.entries(g).map(([s,a])=>'<li>'+esc(s)+': '+a.length+'</li>').join('')+'</ul>'+(no.length?'<p style="color:var(--red)">Not included, because they have no store: '+esc(no.map(x=>x.name).join(', '))+'.</p>':'')+(web.length?'<p>For your Thrive Market order, not sent: '+esc(web.map(x=>x.name).join(', '))+'.</p>':'')+(ok.length>todo.length?'<p>'+(ok.length-todo.length)+' were already sent and will be skipped. <button class="link" id="ag">Push everything again</button></p>':'')+'<div class="end">'+close+'<button class="go" id="gg"'+(LIVE&&todo.length?'':' disabled')+'>Push'+(todo.length?' '+todo.length+(todo.length===1?' item':' items'):'')+'</button></div>');
+const doneBefore=x=>x.left?x.left.s==='done':S.sent[x.id+'::'+x.qty+'::'+x.trips.join()]||S.sent[x.id+'::'+x.qty+'::Mon']||!once&&x.keys.every(k=>S.sent['once::'+k]);
+function send(again){S.sent={...get(BASE+':'+W,{}).sent,...S.sent};const{ok,no,web}=pick(),todo=again?ok:ok.filter(x=>!doneBefore(x)),q=x=>shelf({...x,qty:!again&&x.left?.q||x.qty}),g={},was=once&&pushed();for(const x of todo)(g[x.store]??=[]).push(x);
+ dlg('<h2>Push '+todo.length+(todo.length===1?' item':' items')+' to Skylight</h2>'+(once?'<p>From the '+(trip==='Wed'?'Wednesday':'Tuesday')+' list'+(day?', '+esc(day)+' only':'')+'. Items you ticked are left out.</p>':'')+(LIVE?'':pv)+(stale?'<p style="color:var(--red)">'+esc(stale)+'</p>':'')+(again?'<p style="color:var(--red)">This sends the whole list again. Anything already on Skylight may show up twice.</p>':once&&!Object.keys(S.sent).some(k=>!k.startsWith('once::'))?'<p style="color:var(--red)"><b>This browser has no record of an earlier push.</b> If you already pushed this list, stop here and open the page the same way you did then. Otherwise everything may show up twice.</p>':'')+'<ul>'+Object.entries(g).map(([s,a])=>'<li>'+esc(s)+': '+a.length+'</li>').join('')+'</ul>'+(was&&!again?sinceText():'')+(no.length?'<p style="color:var(--red)">Not included, because they have no store: '+esc(no.map(x=>x.name).join(', '))+'.</p>':'')+(web.length?'<p>For your Thrive Market order, not sent: '+esc(web.map(x=>x.name).join(', '))+'.</p>':'')+(ok.length>todo.length?'<p>'+(ok.length-todo.length)+' were already sent and will be skipped. <button class="link" id="ag">Push everything again</button></p>':'')+'<div class="end">'+close+'<button class="go" id="gg"'+(LIVE&&todo.length?'':' disabled')+'>Push'+(todo.length?' '+todo.length+(todo.length===1?' item':' items'):'')+'</button></div>');
  if($('ag'))$('ag').onclick=()=>send(true);
- $('gg').onclick=async()=>{try{const j=await post('/api/push-to-skylight',{items:todo.map(x=>({name:x.name,store:x.store,quantity:shelf(x),trip:x.trips[0]})),includeExtras:false});
-  const bad=[...(j.failed||[]),...(j.skipped||[])].map(x=>x.name||x);for(const x of todo)if(!bad.includes(x.name)){S.sent[key(x)]=1;if(once)S.sent['once::'+(D.items.find(i=>i.name===x.name)?.as||x.id)+'::'+x.trips[0]]=1}save();
-  dlg('<h2>'+esc(j.added??todo.length-bad.length)+' items are on Skylight</h2>'+(bad.length?'<p style="color:var(--red)">These did not go through: '+esc(bad.join(', '))+'.</p>':'')+'<div class="end">'+close+'</div>')}catch(e){fail(e,'The list was not sent')}}}
+ $('gg').onclick=async()=>{try{const j=await post('/api/push-to-skylight',{items:todo.map(x=>({name:x.name,store:x.store,quantity:q(x),trip:x.trips[0]})),includeExtras:false});
+  const bad=[...(j.failed||[]),...(j.skipped||[])].map(x=>x.name||x);for(const x of todo)if(!bad.includes(x.name)){const i=x.left&&D.items.find(i=>i.name===x.name);if(i)for(const k of sentKeys(i,x.trips[0],S.sent))delete S.sent[k];S.sent[x.id+'::'+x.qty+'::'+x.trips.join()]=1;if(once)S.sent['once::'+(i?.as||x.id)+'::'+x.trips[0]]=1}
+  if(bad.length<todo.length)S.at={...S.at,[tab()]:Date.now()};save();draw();
+  dlg('<h2>'+esc(j.added??todo.length-bad.length)+' items are on Skylight</h2>'+(bad.length?'<p style="color:var(--red)">These did not go through: '+esc(bad.join(', '))+'.</p>':'')+'<div class="end">'+close+'</div>')}catch(e){fail(e,e.maybe?'Check Skylight before you push again':'The list was not sent')}}}
 $('send').onclick=()=>send();$('copy').onclick=copy;
 $('meals').onclick=()=>{if(once)return dlg('<h2>Not yet for meals</h2><p>Skylight gets its meals from Trello, and the board doesn\'t have this week\'s dinners yet. Your shopping list can still go: use Push to Skylight at the bottom.</p><div class="end">'+close+'</div>');dlg('<h2>Push meals to Skylight</h2>'+(LIVE?'':pv)+(stale?'<p style="color:var(--red)">'+esc(stale)+'</p>':'')+'<p>This week and next week go to the Meals tab and replace what is there.</p><div class="end">'+close+'<button class="go" id="gg"'+(LIVE?'':' disabled')+'>Push meals</button></div>');$('gg').onclick=async()=>{try{const j=await post('/api/push-meal-calendar',{week:'both'});dlg('<h2>'+esc(j.created??'')+' dinners are on Skylight</h2>'+(j.failed?'<p style="color:var(--red)">'+esc(j.failed)+' did not go through.</p>':'')+'<div class="end">'+close+'</div>')}catch(e){fail(e,'The dinners were not sent')}}};
 $('refresh').onclick=()=>{dlg('<h2>Get this week\'s meals</h2>'+(LIVE?'':pv)+'<p>This rebuilds the list from the 2 Week Meal Plan board. It takes about a minute.'+(once?' Your approved list stays here until the board has this week\'s cards.':'')+'</p><div class="end">'+close+'<button class="go" id="gg"'+(LIVE?'':' disabled')+'>Get meals</button></div>');$('gg').onclick=async()=>{const was=M.generated_at;try{await post('/api/rebuild-dashboard',{});const t=Date.now();while(Date.now()-t<180000){await new Promise(r=>setTimeout(r,5000));const n=await load().catch(()=>null);if(n&&n[0].generated_at!==was){$('dlg').close();start(n);toast(once?'Trello doesn\'t have all of this week\'s cards yet. Your approved list is still here.':'Updated from Trello');return}}throw Error('Trello was read, but the new list is not published yet. Reload this page in a few minutes.')}catch(e){fail(e,'The list was not updated')}}};
@@ -565,7 +598,7 @@ $('trip').onclick=e=>{const b=e.target.closest('button');if(b){trip=b.dataset.v;
 $('by').onclick=e=>{const b=e.target.closest('button');if(b){P.by=b.dataset.v;save();draw()}};
 $('q').oninput=()=>draw();$('hide').onchange=e=>{P.hide=e.target.checked;save();draw()};
 $('togo').onclick=()=>$('stbox').scrollIntoView({behavior:'smooth'});$('late').onclick=e=>{if(e.target.id==='useT'){P.trello=ONCE.week;save();start(T);toast('Now using Trello\'s list')}if(e.target.id!=='two')return;P.top=!P.top;trip=P.top?'Mon':'all';save();draw();$('two')?.focus({preventScroll:true})};
-$('reset').onclick=()=>{const b=S;S=fresh();save();draw();toast('This week is cleared. Store choices are kept.',()=>S=b)};
+$('reset').onclick=()=>{const b=S;S={...fresh(),sent:S.sent,at:S.at,once:S.once};save();draw();toast('This week is cleared. Store choices and the record of what you pushed are kept.',()=>S=b)};
 const drop=(n,k=n)=>{const e=S.extra.find(x=>x.id===n);if(e){S.extra=S.extra.filter(x=>x!==e);toast(e.name+' removed',()=>S.extra.push(e))}else{S.gone[k]=1;toast(n+' removed',()=>delete S.gone[k])}save();draw()};
 $('list').onclick=e=>{const w=e.target.closest('.row');if(!w)return;const id=w.dataset.id;if(e.target.closest('.more')){open.has(id)?open.delete(id):open.add(id);draw();[...document.querySelectorAll('.row')].find(x=>x.dataset.id===id)?.querySelector('.more').focus({preventScroll:true})}else if(e.target.closest('.rm'))drop(id,trip==='all'?id:id+'::'+trip);else{const b=e.target.closest('[data-ice]');if(b){b.dataset.ice?S.freezer[fz(id)]=1:delete S.freezer[fz(id)];save();draw();[...document.querySelectorAll('.row')].find(x=>x.dataset.id===id)?.querySelector('[data-ice][aria-pressed=true]').focus({preventScroll:true})}}};
 $('list').onchange=e=>{const id=e.target.closest('.row').dataset.id,r=rows().find(x=>x.id===id),c=e.target;if(c.className==='hv'){for(const k of r.keys)c.checked?S.have[k]=1:delete S.have[k]}else if(r.extra)S.extra.find(x=>x.id===id).store=c.value;else c.value?P.stores[id]=c.value:delete P.stores[id];save();draw();[...document.querySelectorAll('.row')].find(x=>x.dataset.id===id)?.querySelector('.'+c.className)?.focus({preventScroll:true})};
@@ -584,7 +617,7 @@ function carry(){const g={};for(const i of onceItems())for(const t of new Set(i.
 async function load(){const t='?t='+Date.now();return Promise.all(['meals','shopping'].map(async f=>{const r=await fetch('data/'+f+'.json'+(LIVE?t:''));if(!r.ok)throw Error(f+' '+r.status);return r.json()}))}
 function start([m,s]){T=[m,s];const b=onBoard(m),now=new Date();half=b.menu&&!b.extras;
  const was=once;once=W===ONCE.week&&now<ONCE.end()&&S.once!==2&&!(b.menu&&b.extras)&&P.trello!==ONCE.week;
- if(once){if(!was)trip='Mon';S.once=1;save();stale='';$('stale').hidden=true;M={days:Object.fromEntries(Object.entries(ONCE.menu).map(([d,a])=>[d,{dishes:a.map(name=>({name}))}])),generated_at:m.generated_at};moved(S);const I=owed(onceItems(),S.sent);D={items:I,left:[],empty:[],picked:[],stop:[],lack:[]};$('when').textContent='Your approved menu, December 29 to January 3';return draw()}
+ if(once){if(!was)trip='Mon';S.once=1;save();stale='';$('stale').hidden=true;M={days:Object.fromEntries(Object.entries(ONCE.menu).map(([d,a])=>[d,{dishes:a.map(name=>({name}))}])),generated_at:m.generated_at};moved(S);const I=onceItems();D={items:I,left:[],empty:[],picked:[],stop:[],lack:[]};$('when').textContent='Your approved menu, December 29 to January 3. List updated '+ONCE.at+'.';return draw()}
  if(S.once===1){carry();day=''}M=m;D=build(m,s);
  const sig=DAYS.slice(0,2).flatMap(d=>(m.days?.[d]?.dishes||[]).map(x=>nk(dish(x.name).name))).join('|'),all=DAYS.flatMap(d=>(m.days?.[d]?.dishes||[]).map(x=>nk(dish(x.name).name))).join('|');
  const we=new Date(),nx=new Date(we.getFullYear(),we.getMonth(),we.getDate()+7),first=P.seen[all]||USED[sig]||((we.getDay()+6)%7>3?monday(nx):W);P.seen={...Object.fromEntries(Object.entries(P.seen).slice(-8)),[all]:first};save();
