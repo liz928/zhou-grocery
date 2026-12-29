@@ -108,6 +108,7 @@ dialog ul{margin:0 0 14px;padding-left:20px}
 <div id="look" hidden></div>
 <div class="bar">
 <div class="late" id="late"></div>
+<div class="late" id="home" hidden><p></p><button id="togo">Check staples</button></div>
 <div class="seg" id="trip" role="group" aria-label="Shopping trip"></div>
 <div class="seg" id="by" role="group" aria-label="Group list by"><button data-v="store">By store</button><button data-v="aisle">By aisle</button></div>
 <input id="q" type="search" placeholder="Search the list" aria-label="Search the list">
@@ -117,7 +118,7 @@ dialog ul{margin:0 0 14px;padding-left:20px}
 <div class="two">
 <div class="box"><h2>Add something else</h2><p>For staples that ran out or one-off items.</p>
 <form id="add"><input id="an" placeholder="Item" aria-label="Item" autocomplete="off"><input id="aq" placeholder="Amount" aria-label="Amount" autocomplete="off"><select id="as" aria-label="Store"></select><button class="go">Add</button></form></div>
-<div class="box"><h2>Pantry staples in this week's recipes</h2><p>Assumed to be at home, including eggs, vinegars and spices. Tap one to add it to the list.</p><div class="pan" id="pan"></div></div>
+<div class="box" id="stbox"><h2>Staples to check at home</h2><p>This week's recipes use these, and we assume you have them. Tap any you're out of to add it to the list.</p><div class="pan" id="pan"></div></div>
 </div>
 <p style="margin-top:28px"><button class="link" id="reset">Start this week over</button></p>
 </main>
@@ -140,20 +141,149 @@ const PREF=[
 [/tomato paste/,'Tomato paste','Pantry'],[/crushed tomato/,'Crushed tomatoes (can)','Pantry','Whole Foods'],[/tomato sauce/,'Tomato sauce (can)','Pantry'],[/(diced|canned|can|roasted) tomato|tomatoes can/,'Diced tomatoes (can)','Pantry'],[/marinara|rao/,"Rao's marinara",'Pantry','Costco'],[/kalamata/,'Kalamata olives','Pantry'],[/olives/,'Black olives','Pantry'],[/^pickled/,'Pickled vegetables','Dairy and chilled'],[/pickle/,'Pickles','Dairy and chilled'],[/green chil(e|i)s?\b(?! salsa)/,'Diced green chiles (can)','Pantry'],
 [/chickpea/,'Chickpeas (can)','Pantry'],[/green beans|haricot/,'Green beans','Produce'],[/black beans/,'Black beans (can)','Pantry'],[/kidney beans|red beans/,'Kidney beans (can)','Pantry'],[/white beans|cannellini/,'White beans (can)','Pantry'],[/lentil/,'Lentils','Pantry'],[/quinoa/,'Quinoa','Pantry'],[/couscous/,'Couscous','Pantry'],[/\boats\b/,'Rolled oats','Pantry'],[/egg substitute/,'Egg substitute','Baking'],[/chia/,'Chia seeds','Pantry'],[/flax/,'Ground flax seeds','Pantry'],[/sunflower seed/,'Sunflower seeds','Pantry'],[/panko|bread ?crumb/,'Panko','Pantry'],[/furikake/,'Furikake','Pantry','888'],[/seaweed|seedweed/,'Seaweed','Pantry','888'],[/nori\b/,'Nori sheets','Pantry','888'],[/\bdates\b/,'Dates','Pantry'],[/dried apricot/,'Dried apricots','Pantry'],[/pumpkin puree/,'Pumpkin puree (can)','Baking'],
 [/vermicelli/,'Rice vermicelli noodles','Pantry','888'],[/udon/,'Udon noodles','Frozen','888'],[/ramen noodle/,'Ramen noodles','Pantry','888'],[/pho noodle/,'Fresh pho noodles','Dairy and chilled','888'],[/glass noodle/,'Glass noodles','Pantry','Costco'],[/egg noodle/,'Egg noodles','Pantry'],[/^noodles?$/,'Noodles','Pantry','888'],[/pappardelle/,'Pappardelle','Pantry'],[/macaroni/,'Elbow macaroni','Pantry'],[/pasta|spaghetti|penne|rotini|rigatoni/,'Pasta','Pantry'],
-[/cauliflower rice/,'Cauliflower rice','Frozen'],[/basmati/,'Basmati rice','Pantry','888'],[/(sushi|short.grain|japanese) .*rice/,'Short-grain rice','Pantry','888'],[/long.grain/,'Long-grain rice','Pantry'],[/\brice$|^rice\b|steamed rice/,'Rice','Pantry'],
-[/taco shell/,'Taco shells','Pantry'],[/tortilla/,'Mi Rancho organic yellow corn tortillas','Bakery'],[/buns?\b/,'Burger buns','Bakery'],[/pizza dough/,'Pizza dough','Dairy and chilled'],[/garlic bread/,'Garlic bread','Bakery'],[/\bbread|baguette/,'Bread','Bakery'],
+[/cauliflower rice/,'Cauliflower rice','Frozen'],[/\brice$|^rice\b|steamed rice|(basmati|jasmine|sushi|short.grain|long.grain|japanese) .*rice/,'Rice','Pantry','888'],
+[/taco shell/,'Taco shells','Pantry'],[/burrito/,'Burrito-size tortillas','Bakery'],[/tortilla/,'Mi Rancho organic yellow corn tortillas','Bakery'],[/buns?\b/,'Burger buns','Bakery'],[/pizza dough/,'Pizza dough','Dairy and chilled'],[/garlic bread/,'Garlic bread','Bakery'],[/\bbread|baguette/,'Bread','Bakery'],
 [/green chil[il]i? salsa/,'Green chili salsa','Dairy and chilled'],[/salsa|pico/,'Salsa','Dairy and chilled'],
 [/chicken.*thigh/,'Chicken thighs, boneless','Meat and seafood','Costco'],[/chicken breast/,'Chicken breasts','Meat and seafood'],[/chicken wing/,'Chicken wings','Meat and seafood','Costco'],[/rotisserie/,'Rotisserie chicken','Meat and seafood','Costco'],[/chicken/,'Chicken','Meat and seafood'],[/beef patt|burger patt/,'Beef patties','Meat and seafood'],[/hamburger|ground beef/,'Ground beef','Meat and seafood','Costco'],[/ground pork/,'Ground pork','Meat and seafood'],[/ground turkey/,'Ground turkey','Meat and seafood'],[/short rib/,'Short ribs, bone-in','Meat and seafood'],[/chuck/,'Chuck roast','Meat and seafood'],[/rib roast/,'Bone-in rib roast','Meat and seafood'],[/rib cap/,'Rib cap','Meat and seafood','Costco'],[/tenderloin/,'Beef tenderloin','Meat and seafood'],[/skirt steak/,'Skirt steak','Meat and seafood'],[/flank/,'Flank steak','Meat and seafood'],[/sirloin/,'Sirloin','Meat and seafood'],[/strip steak/,'NY strip steak','Meat and seafood'],[/marrow|oxtail/,'Beef marrow bones','Meat and seafood','888'],[/pork belly/,'Pork belly','Meat and seafood','888'],[/pepperoni/,'Turkey pepperoni','Meat and seafood'],[/chinese sausage|lap cheong/,'Chinese sausage','Meat and seafood','888'],[/bacon/,'Bacon','Meat and seafood'],[/fish fillet|white fish|\bcod\b|mahi|halibut|tilapia/,'White fish','Meat and seafood'],[/salmon/,'Salmon','Meat and seafood'],[/shrimp(?! roll)/,'Shrimp','Meat and seafood'],[/scallop/,'Scallops','Meat and seafood','Costco'],[/fish cake|narutomaki/,'Fish cakes','Frozen','888'],
 [/\beggs?$/,'Eggs','Dairy and chilled','',1],[/tofu/,'Extra-firm tofu','Dairy and chilled','888'],[/edamame/,'Frozen edamame in pods','Frozen'],[/frozen broccoli/,'Frozen broccoli','Frozen'],[/frozen corn/,'Frozen corn','Frozen'],[/\bpeas\b/,'Frozen peas','Frozen'],
 [/freeze.dried apple/,'Freeze-dried apples','Pantry','Whole Foods'],[/pineapple/,'Pineapple','Produce'],[/pecan/,'Pecans','Pantry'],[/\bnuts\b/,'Nuts','Pantry','Whole Foods'],[/apples?\b/,'Fuji apples','Produce'],[/pomegranate/,'Pomegranate seeds','Produce'],[/banana/,'Bananas','Produce'],[/orange pepper|yellow pepper|red pepper|bell pepper/,'Bell peppers, red','Produce'],[/oranges?\b/,'Oranges','Produce'],
-[/avocado|avacado|guacamole/,'Avocados','Produce'],[/cherry tomato|grape tomato/,'Cherry tomatoes','Produce'],[/tomato/,'Tomatoes','Produce'],
+[/^(store.bought )?guacamole( \(?tubs?\)?)?$/,'Guacamole','Produce'],[/avocado|avacado|guacamole/,'Avocados','Produce'],[/cherry tomato|grape tomato/,'Cherry tomatoes','Produce'],[/tomato/,'Tomatoes','Produce'],
 [/scallion pancake/,'Scallion pancakes','Frozen','888'],[/green onion|scallion/,'Green onions','Produce'],[/red onion/,'Red onions','Produce'],[/shallot/,'Shallots','Produce'],[/onion/,'Onions','Produce'],[/garlic/,'Garlic','Produce'],[/ginger/,'Ginger','Produce','',1],[/jalape/,'Jalapeños','Produce'],[/thai chil[il]|red chil[il]/,'Thai chilies','Produce','888'],
-[/lime/,'Limes','Produce'],[/lemon ?grass/,'Lemongrass','Produce','888'],[/lemon/,'Lemons','Produce'],[/cilantro/,'Cilantro','Produce'],[/parsley/,'Parsley','Produce'],[/basil/,'Basil','Produce'],[/\bmint\b/,'Fresh mint','Produce'],[/cucumber/,'Mini cucumbers','Produce'],[/carrot/,'Carrots','Produce'],[/parsnip/,'Parsnips','Produce'],[/celery/,'Celery','Produce'],[/daikon/,'Daikon radish','Produce','888'],[/broccolini/,'Broccolini','Produce'],[/gai lan|chinese broccoli/,'Chinese broccoli','Produce','888'],[/broccoli/,'Broccoli','Produce'],[/brussels/,'Brussels sprouts','Produce'],[/cauliflower/,'Cauliflower','Produce'],[/bok choy/,'Baby bok choy','Produce','888'],[/napa|chinese cabbage/,'Napa cabbage','Produce','888'],[/(purple|red) cabbage/,'Purple cabbage','Produce'],[/cabbage/,'Green cabbage','Produce'],[/bean sprout/,'Bean sprouts','Produce','888'],[/wood ear/,'Dried wood ear mushrooms','Pantry','888'],[/king mushroom|king oyster/,'King oyster mushrooms','Produce','888'],[/shiitake/,'Shiitake mushrooms','Produce'],[/mushroom/,'Mushrooms','Produce'],[/eggplant/,'Japanese eggplant','Produce','888'],[/zucchini|yellow squash/,'Zucchini','Produce'],[/okra/,'Okra','Produce'],[/asparagus/,'Asparagus','Produce'],[/kale/,'Kale','Produce'],[/chard/,'Swiss chard','Produce'],[/spinach/,'Spinach','Produce'],[/lettuce cup|boston/,'Boston lettuce','Produce'],[/(mixed|baby|leafy|crisp|salad) greens/,'Mixed greens','Produce'],[/lettuce|romaine/,'Lettuce','Produce'],[/endive|radicchio/,'Endive or radicchio','Produce'],[/potato starch/,'Potato starch','Baking','',1],[/sweet potato/,'Sweet potatoes','Produce'],[/potato/,'Potatoes','Produce'],[/^(ears? of )?corn\b/,'Corn','Produce'],
+[/lime/,'Limes','Produce'],[/lemon ?grass/,'Lemongrass','Produce','888'],[/lemon/,'Lemons','Produce'],[/cilantro/,'Cilantro','Produce'],[/parsley/,'Parsley','Produce'],[/basil/,'Basil','Produce'],[/\bmint\b/,'Fresh mint','Produce'],[/cucumber/,'Mini cucumbers','Produce'],[/carrot/,'Carrots','Produce'],[/parsnip/,'Parsnips','Produce'],[/celery/,'Celery','Produce'],[/daikon/,'Daikon radish','Produce','888'],[/broccolini/,'Broccolini','Produce'],[/gai lan|chinese broccoli/,'Chinese broccoli','Produce','888'],[/broccoli/,'Broccoli','Produce'],[/kimchi/,'Kimchi','Dairy and chilled','888'],[/^fruit/,'Fruit','Produce'],[/brussels/,'Brussels sprouts','Produce'],[/cauliflower/,'Cauliflower','Produce'],[/bok choy/,'Baby bok choy','Produce','888'],[/napa|chinese cabbage/,'Napa cabbage','Produce','888'],[/(purple|red) cabbage/,'Purple cabbage','Produce'],[/cabbage/,'Green cabbage','Produce'],[/bean sprout/,'Bean sprouts','Produce','888'],[/wood ear/,'Dried wood ear mushrooms','Pantry','888'],[/king mushroom|king oyster/,'King oyster mushrooms','Produce','888'],[/shiitake/,'Shiitake mushrooms','Produce'],[/mushroom/,'Mushrooms','Produce'],[/eggplant/,'Japanese eggplant','Produce','888'],[/zucchini|yellow squash/,'Zucchini','Produce'],[/okra/,'Okra','Produce'],[/asparagus/,'Asparagus','Produce'],[/kale/,'Kale','Produce'],[/chard/,'Swiss chard','Produce'],[/spinach/,'Spinach','Produce'],[/lettuce cup|boston/,'Boston lettuce','Produce'],[/(mixed|baby|leafy|crisp|salad) greens/,'Mixed greens','Produce'],[/lettuce|romaine/,'Lettuce','Produce'],[/endive|radicchio/,'Endive or radicchio','Produce'],[/potato starch/,'Potato starch','Baking','',1],[/sweet potato/,'Sweet potatoes','Produce'],[/potato/,'Potatoes','Produce'],[/^(ears? of )?corn\b/,'Corn','Produce'],
 [/gouda/,'Gouda slices','Dairy and chilled'],[/mozzarella/,'Mozzarella','Dairy and chilled'],[/parmesan/,'Parmesan','Dairy and chilled'],[/feta/,'Feta','Dairy and chilled'],[/cream cheese/,'Cream cheese','Dairy and chilled'],[/cheddar/,'Cheddar','Dairy and chilled'],[/cheese/,'Cheese','Dairy and chilled'],[/sour cream/,'Sour cream','Dairy and chilled'],[/vegan butter|(dairy.free|df) butter/,'Vegan butter','Dairy and chilled'],[/butter\b/,'Butter','Dairy and chilled'],[/yogurt/,'Yogurt','Dairy and chilled'],[/oat milk/,'Oat milk','Dairy and chilled'],[/(plant|almond|ripple|soy).*milk/,'Plant milk','Dairy and chilled'],[/\bmilk\b/,'Milk','Dairy and chilled']];
+// Where Liz buys things, copied from the Notion "Shopping" database on 2026-12-28. If Notion changes, update this list.
+// name in this file: [stores in Notion's order, usual brand or type]
+const LIKES={};
+(`Rice|888|Nishiki
+Soy sauce|888|Lee Kum Kee, less sodium
+Dark soy sauce|888|Pearl River Bridge
+Cheese|WF|Sargento or Tillamook
+Cheddar|WF|Sargento or Tillamook
+Salt|WM|Morton
+Red pepper flakes|WM|Great Value
+Dried dill|WM|Great Value
+Ground cumin|WM|McCormick, organic
+Garlic salt|WM|Great Value
+Dried rosemary|WM|McCormick
+Bay leaves|WM|McCormick
+Dried thyme|WM|McCormick
+Ground cloves|WM|Great Value
+Curry powder|WM|Great Value
+Ground coriander|WM|Great Value
+Ground ginger|WM|Great Value
+Ground turmeric|WM,WF|Great Value or Frontier Co-op
+Garam masala|WF,WM|Simply Organic
+Paprika|WF|Simply Organic
+Onion powder|WF|365
+Dried oregano|WF|
+Gochugaru|HV,NG|Frontier Co-op
+Coconut oil|NG|Nature's Way, liquid
+Avocado oil|CO|
+Fish sauce|888|Viet Huong
+Gochujang|WF|Lucky
+White miso paste|WF|
+Mirin|888|Kikkoman
+Rice vinegar|888|Kong Yen
+Chinese vinegar|888|Dragonfly Chinkiang
+Toasted sesame oil|888|Wang Korea
+Seaweed|888|
+Nori sheets|888|
+Diced tomatoes (can)|CO|Kirkland
+Tomato sauce (can)|WF|365
+Rao's marinara|CO|Rao's
+Diced green chiles (can)|CO|505 Southwestern, flame roasted
+Pumpkin puree (can)|WF,WM|Organic
+Better Than Bouillon|CO|Better Than Bouillon
+Couscous|WF|Rice Select, pearl
+Pasta|WF|
+Elbow macaroni|CO|
+Pappardelle|WF|
+Fresh pho noodles|888|
+Rice vermicelli noodles|888|Deer Brand
+Ramen noodles|888|
+Glass noodles|888|Lungkow
+Udon noodles|888|Naka
+Noodles|888|Noodles House
+Scallion pancakes|888|
+Salsa|WF|Jalapa Jar
+Extra-firm tofu|WF|Hodo, firm
+Chicken|CO|Kirkland Signature Organic
+Chicken breasts|CO|Kirkland Signature Organic
+Chicken thighs, boneless|CO|Kirkland Signature Organic
+Chicken wings|CO|Kirkland Signature Organic
+Ground beef|CO|
+Short ribs, bone-in|CO|
+Chuck roast|CO|Wagyu or Prime
+Rib cap|CO|Wagyu or Prime
+Beef tenderloin|CO|Wagyu or Prime
+Beef marrow bones|CO|Wagyu or Prime oxtail
+NY strip steak|CO|Wagyu or Prime
+Bacon|CO|
+Shrimp|CO|
+Scallops|CO|
+White fish|CO|
+Salmon|CO|Kirkland Signature fresh farmed Atlantic fillet
+Dried wood ear mushrooms|888|Jayone
+Frozen edamame in pods|WF,CO|Organic
+Frozen peas|WF|Organic
+Frozen corn|WF|Organic
+Frozen broccoli|SC|Organic
+Ginger|WF|Organic
+Thai chilies|888|
+Jalapeños|WF|Organic
+Fresh thyme|WF|
+Fresh rosemary|WF|
+Fresh dill|WF|
+Fresh mint|WF|
+Basil|WF|
+Parsley|WF|
+Cilantro|WF|Organic
+Swiss chard|WF|Organic
+Kale|WF|Organic
+Spinach|WF,CO|Organic
+Mixed greens|WF|Organic spring mix
+Lettuce|WF|Organic
+Boston lettuce|CO,WF|Organic butter lettuce
+Mushrooms|WF|Organic
+King oyster mushrooms|CO,888|
+Japanese eggplant|WF,888|Organic
+Celery|WF|Organic
+Asparagus|WF|Organic
+Green beans|WF,CO|Organic
+Sugar snap peas|WF|Organic
+Corn|WF|Organic
+Okra|WF|Organic
+Zucchini|CO,WF|Organic
+Mini cucumbers|WF|Organic
+Bell peppers, red|WF|Organic
+Tomatoes|WF|Organic
+Red onions|WF|Organic
+Onions|WF|Organic
+Green onions|WF|Organic
+Garlic|WF|Organic, peeled
+Parsnips|WF|Organic
+Sweet potatoes|WF|Organic
+Potatoes|WF|Organic
+Carrots|CO,SC|Organic, never baby carrots
+Brussels sprouts|WF|Organic
+Baby bok choy|888,WF|Shanghai first, short if not
+Chinese broccoli|888|Organic
+Broccoli|CO,WF|Organic
+Purple cabbage|WF|Organic
+Green cabbage|WF|Organic
+Napa cabbage|WF|Organic
+Cauliflower|WF|Organic
+Avocados|WF|Organic, large
+Daikon radish|888|
+Limes|SC,WF|Organic
+Lemons|SC,WF|Organic
+Pineapple|WF|Organic
+Bananas|CO,SC|Organic
+Fuji apples|SC,WF,CO|Organic Fuji`).split('\n').forEach(l=>{const[n,s,b]=l.split('|');LIKES[n]={s:s.split(',').map(x=>({WF:'Whole Foods',CO:'Costco',SC:'Sam\u2019s Club',WM:'Walmart',HV:'Hy-vee',NG:'Natural Grocer','888':'888 Market / Pan Asia'})[x]),b}});
 const FROM={'Pecans':'Toasted pecans','Pomegranate seeds':'Pomegranate arils','Cauliflower':'Cauliflower florets','Garlic':'Garlic cloves','Boston lettuce':'Boston lettuce cups','Limes':'Lime','Lemons':'Lemon juice','Jalapeños':'Jalapeño','Bell peppers, red':'Red bell pepper','Short ribs, bone-in':'Bone-in short ribs','Ground beef':'Hamburger','Chicken breasts':'Chicken breast','Chicken thighs, boneless':'Chicken','Mi Rancho organic yellow corn tortillas':'Mi Rancho Organic Yellow Corn Tortilla','Eggs':'2 egg','Lettuce':'Lettuce leaves','Gouda slices':'Gouda cheese slices'};
 const SHELF=['Pantry','Spices','Baking','Frozen'];
 const NUM='(?:\\d+\\s+\\d+/\\d+|\\d+/\\d+|\\d*\\.\\d+|\\d+)';
-const UNIT={lb:'lb',lbs:'lb',pound:'lb',pounds:'lb',oz:'oz',ounce:'oz',ounces:'oz',g:'g',kg:'kg',cup:'cup',cups:'cup',c:'cup',tbs:'Tbs',tbsp:'Tbs',tsp:'tsp',can:'can',cans:'can',bunch:'bunch',box:'box',block:'block',clove:'clove',cloves:'clove',pieces:'clove',stick:'',sticks:'',inch:'inch',pack:'pack',packs:'pack',package:'pack',packages:'pack',pckg:'pack',pkg:'pack',tablespoon:'Tbs',tablespoons:'Tbs',teaspoon:'tsp',teaspoons:'tsp',gram:'g',grams:'g',ml:'ml',jar:'jar',jars:'jar',bag:'bag',bags:'bag',head:'head',heads:'head',slice:'slice',slices:'slice',stalk:'stalk',stalks:'stalk',ribs:'stalk',sprig:'sprig',sprigs:'sprig',sheet:'sheet',sheets:'sheet',ear:'ear',ears:'ear',loaf:'loaf',bottle:'bottle',scoops:''};
+const UNIT={lb:'lb',lbs:'lb',pound:'lb',pounds:'lb',oz:'oz',ounce:'oz',ounces:'oz',g:'g',kg:'kg',cup:'cup',cups:'cup',c:'cup',tbs:'Tbs',tbsp:'Tbs',tsp:'tsp',can:'can',cans:'can',bunch:'bunch',box:'box',block:'block',clove:'clove',cloves:'clove',pieces:'clove',stick:'',sticks:'',inch:'inch',pack:'pack',packs:'pack',package:'pack',packages:'pack',pckg:'pack',pkg:'pack',tablespoon:'Tbs',tablespoons:'Tbs',teaspoon:'tsp',teaspoons:'tsp',gram:'g',grams:'g',ml:'ml',jar:'jar',jars:'jar',bag:'bag',bags:'bag',head:'head',heads:'head',slice:'slice',slices:'slice',stalk:'stalk',stalks:'stalk',ribs:'stalk',sprig:'sprig',sprigs:'sprig',sheet:'sheet',sheets:'sheet',ear:'ear',ears:'ear',loaf:'loaf',bottle:'bottle',tub:'tub',tubs:'tub',carton:'carton',cartons:'carton',scoop:'scoop',scoops:'scoop'};
 const val=s=>s.trim().split(/\s+/).reduce((t,p)=>{const[a,b]=p.split('/');return t+(b?a/b:+a)},0);
 const QRE=new RegExp('^(?:about\\s+)?('+NUM+')(?:\\s*(?:-|–|to)\\s*('+NUM+'))?\\s*-?\\s*(?:('+Object.keys(UNIT).sort((a,b)=>b.length-a.length).join('|')+')\\b\\.?)?\\s*(?:of\\s+)?','i');
 function qty(s){const m=QRE.exec(s);return m?{n:val(m[2]||m[1]),u:m[3]?UNIT[m[3].toLowerCase()]:'',rest:s.slice(m[0].length)}:{n:null,u:'',rest:s}}
@@ -174,7 +304,7 @@ function parse(orig){
  const t1=t.split(/,|\s+or\s+|\s+\+\s+/)[0].trim(),hit=PREF.find(e=>e[0].test(t1))||PREF.find(e=>e[0].test(t));
  if(hit){let e=hit;if(e[1]==='Chicken')e=PREF.find(e=>e[0].test(t));if(e[1]==='Diced tomatoes (can)'&&!q.u&&!/\bcan/i.test(s))e=PREF.find(e=>e[1]==='Tomatoes');
   if(!e[1])return{skip:true};
-  let u=q.u;if(u==='clove'&&e[1]!=='Garlic')u='';if(e[1]==='Garlic'&&q.n!=null&&!u)u='clove';if(/^(Lime|Lemon)s$/.test(e[1])&&/juice/.test(t)&&u)u+=' juice';
+  let u=q.u;if(u==='scoop'){u='cup';q.n/=2}if(e[1]==='Rice'&&u==='cup'&&!/\b(dry|uncooked)\b/i.test(String(orig))&&/cups? (steamed |of )?cooked\b|\(cooked\)/i.test(String(orig)))q.n/=3;if(u==='clove'&&e[1]!=='Garlic')u='';if(e[1]==='Garlic'&&q.n!=null&&!u)u='clove';if(/^(Lime|Lemon)s$/.test(e[1])&&/juice/.test(t)&&u)u+=' juice';
   return{name:e[1],aisle:e[2],hint:e[3]||'',staple:!!e[4],n:q.n,u,opt}}
  let name=q.rest.replace(/^heads?\s+(of\s+)?/i,'').split(/\s+\+\s+|\s+or\s+/)[0].split(',')[0].replace(/^(fresh|raw|small|medium|large|shredded|diced|sliced|cooked|ready to eat)\s+/i,'').trim();
  return name?{name:cap(name),aisle:'Other',hint:'',staple:false,n:q.n,u:q.u,opt}:{skip:true}}
@@ -184,7 +314,7 @@ function num(n){const i=Math.floor(n+.01),f=n-i;if(f<.04)return''+i;const b=FR.f
 function total(ps,name){const b={};for(const p of ps){if(p.n==null)continue;let u=p.u,n=p.n;const j=/ juice$/.test(u)?' juice':'';const k=u.replace(' juice','');if(VOL[k]){n*=VOL[k];u='vol'+j}else if(u==='g'){n/=28.35;u='oz'}else if(u==='ml'){n/=4.93;u='vol'+j}else if(u==='kg'){n*=2.2;u='lb'}b[u]=(b[u]||0)+n}
  if(b.oz&&b.lb){b.lb+=b.oz/16;delete b.oz}
  return Object.entries(b).map(([u,n])=>{const j=u.endsWith(' juice')?' juice':'';if(u.startsWith('vol')){const c=n/48,k=n>=12&&/^\d+( \d\/\d)?$|^\d\/\d$/.test(num(c))?'cup':n>=3?'Tbs':'tsp';const v=k==='Tbs'&&n>=12?Math.ceil(n/3):n/VOL[k];return num(v)+' '+k+(k==='cup'&&v>1?'s':'')+j}
-  if(u==='clove')return num(n)+(n>1?' cloves':' clove')+(n>9?' (about '+Math.ceil(n/10)+' heads)':'');if(u==='oz')return Math.round(n)+' oz';return num(u?n:Math.ceil(n))+(u?' '+u+(/^(can|box|bunch|pack|block|jar|bag|head|slice|stalk|sprig|sheet|ear|bottle|loaf)$/.test(u)&&n>1?(/x$|ch$/.test(u)?'es':'s'):''):'')}).join(' + ')+(Object.keys(b).length&&ps.some(p=>p.n==null)?' or more':'')}
+  if(u==='clove')return num(n)+(n>1?' cloves':' clove')+(n>9?' (about '+Math.ceil(n/10)+' heads)':'');if(u==='oz')return Math.round(n)+' oz';return num(u?n:Math.ceil(n))+(u?' '+u+(/^(can|box|bunch|pack|block|jar|bag|head|slice|stalk|sprig|sheet|ear|bottle|loaf|tub|carton)$/.test(u)&&n>1?(/x$|ch$/.test(u)?'es':'s'):''):'')}).join(' + ')+(Object.keys(b).length&&ps.some(p=>p.n==null)?' or more':'')}
 // Regular butter is always fine, so it is never flagged.
 const dairy=o=>(o=o.replace(/omit[^)]*/i,''),/\b(cheese|sour cream|mozzarella|parmesan|gouda|cheddar|feta|heavy cream|milk|yogurt)\b/i.test(o)&&!/coconut|dairy.free|\bDF\b|vegan|peanut butter|almond|oat|cashew|plant|ripple|no-cheese|butter lettuce|butternut/i.test(o));
 const seed=o=>/\b(vegetable|canola|peanut|sunflower|grapeseed|soybean|corn) oil/i.test(o);
@@ -200,10 +330,11 @@ function version(ings){const g={};for(const i of ings)(g[(i.checklist||'').trim(
  const on=[],drop=[];for(const v of Object.values(b)){const w=v.length<2?v[0]:v.find(x=>g[x].every(i=>i.checked))||v.find(x=>DF.test(x))||v.find(x=>!BIG.test(x))||v[0];on.push(w);drop.push(...v.filter(x=>x!==w))}
  return{use:on.flatMap(x=>g[x]||[]),drop,on}}
 // The Mac mini puts some cards' lists under "variants" instead. Their "Helper Task" lists are steps, not food.
-const lines=x=>x.ingredients?.length?x.ingredients:(x.variants||[]).filter(v=>!/helper|task|steps|instruction|direction|to.?do/i.test(v.name)).flatMap(v=>v.ingredients.map(i=>({...i,checklist:v.name})));
+const TASK=/helper|task|steps|instruction|direction|to.?do/i;
+const lines=x=>x.ingredients?.length?x.ingredients.filter(i=>!TASK.test(i.checklist||'')):(x.variants||[]).filter(v=>!TASK.test(v.name)).flatMap(v=>v.ingredients.map(i=>({...i,checklist:v.name})));
 const NOTE=/^(ready by|abby|zoo\b|eat out|leftover|food truck|meal plan)|^\d{1,2}:\d\d/i;
-// Produce that is past its best after about three days. For Thursday or later it can go on the optional top-up.
-const SOFT=/greens|lettuce|spinach|arugula|kale|chard|bok choy|cilantro|parsley|basil|^fresh |avocado|broccolini|asparagus|mushroom|berries|bean sprouts/i;
+// Produce that is past its best after about three days. For Friday or later it can go on the optional top-up, with fresh fish, poultry and ground meat.
+const SOFT=/greens|lettuce|spinach|arugula|kale|chard|bok choy|cilantro|basil|^fresh |zucchini|avocado|broccolini|asparagus|mushroom|berries|bean sprouts/i;
 // Raw meat that keeps only a day or two in the fridge.
 const QUICK=/chicken|turkey(?! pepperoni)|ground|burger|patt|scallop|white fish/i;
 const nk=s=>String(s).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9 ]/g,'').replace(/(\w{3,}?)(es|s)\b/g,'$1').trim();
@@ -218,11 +349,11 @@ function build(meals,shop){
  for(const[day,d]of Object.entries(meals.days||{})){if(/^next/i.test(day))continue;
   for(const x of d.dishes||[]){const D=dish(x.name);const L=lines(x);if(!L.length&&!NOTE.test(D.name))empty.push({day,dish:D.name});if(/do not make/i.test(x.name))stop.push({day,dish:D.name});const V=version(L);const pr=L.length&&/salmon|shrimp|chicken|beef|steak|pork|turkey|tofu/i.exec(D.name.replace(/sauce|broth/gi,''));if(pr&&!L.some(i=>/salmon|shrimp|chicken(?! (broth|stock|bouillon))|beef(?! (broth|stock))|steak(?! rub)|pork|turkey|tofu|ribs?\b|roast|sirloin|loin|chuck|fish(?! sauce)/i.test(i.original)))lack.push({day,dish:D.name,p:pr[0].toLowerCase()});if(V.drop.length)picked.push({day,dish:D.name,on:V.on,drop:V.drop});
    for(const g of V.use){const p=parse(g.original);if(p.skip){left.push(g.original);continue}
-    const i=items[p.name]??={name:p.name,aisle:p.aisle,hint:p.hint,uses:[],staple:false};
+    const i=items[p.name]??={name:p.name,aisle:p.aisle,hint:p.hint,uses:[],staple:false,force:false};if(/\bextras?\b/i.test(D.name))i.force=true;
     if(p.staple||(p.aisle==='Other'&&staples.has(g.original)))i.staple=true;
-    i.uses.push({day,dish:D.name,orig:g.original,n:p.n,u:p.u,opt:p.opt,late:!/^(Mon|Tue|Wed)/.test(day),trip:!/^(Mon|Tue|Wed)/.test(day)&&(i.aisle==='Produce'||i.aisle==='Other')&&SOFT.test(i.name)?'Wed':'Mon',dairy:dairy(g.original),seed:seed(g.original),never:never(g.original),mayo:mayo(g.original),sea:day!=='Friday'&&sea(i.name)})}}}
- for(const i of Object.values(items)){const s=(st[nk(FROM[i.name]||i.name)]||st[nk(i.name)]||[]).map(full);i.stores=s;i.guess=!s.length||s.length>1;i.store=s.find(x=>x==='Whole Foods'||x==='888 Market / Pan Asia')||s[0]||full(i.hint||(i.aisle==='Other'||i.name==='Andes mints'?'':'Whole Foods'));i.trips=[...new Set(i.uses.map(u=>u.trip))]}
- return{items:Object.values(items),left,empty,picked,stop,lack}}
+    i.uses.push({day,dish:D.name,orig:g.original,n:p.n,u:p.u,opt:p.opt,late:/^(Fri|Weekend)/.test(day),trip:/^(Fri|Weekend)/.test(day)&&(i.aisle==='Produce'&&SOFT.test(i.name)||i.aisle==='Meat and seafood'&&(QUICK.test(i.name)||sea(i.name)))?'Wed':'Mon',dairy:dairy(g.original),seed:seed(g.original),never:never(g.original),mayo:mayo(g.original),sea:day!=='Friday'&&sea(i.name)})}}}
+ for(const i of Object.values(items)){if(i.force)i.staple=false;const L=LIKES[i.name],s=L?L.s:(st[nk(FROM[i.name]||i.name)]||st[nk(i.name)]||[]).map(full);i.stores=s;i.brand=L?.b||'';i.liked=!!L;i.guess=!L;i.store=s.find(x=>x==='Whole Foods'||x==='888 Market / Pan Asia')||s[0]||full(i.hint||(i.aisle==='Other'||i.name==='Andes mints'?'':'Whole Foods'));i.trips=[...new Set(i.uses.map(u=>u.trip))]}
+ return{items:Object.values(items),left,empty,picked,stop,lack:lack.filter(l=>!Object.values(items).some(i=>i.aisle==='Meat and seafood'&&i.name.toLowerCase().includes(l.p)&&i.uses.some(u=>u.day===l.day)))}}
 /*END*/
 {
 const $=id=>document.getElementById(id),esc=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
@@ -250,15 +381,15 @@ function rows(){
  for(const i of D.items){if(i.staple&&!S.need[i.name]||S.gone[i.name])continue;
   const uses=i.uses.filter(u=>(trip==='all'||u.trip===trip)&&(!day||u.day===day));if(!uses.length)continue;
   const keys=[...new Set(uses.map(u=>u.trip))].map(t=>i.name+'::'+t);
-  r.push({id:i.name,name:i.name,aisle:i.aisle,store:storeOf(i),guess:i.guess&&!P.stores[i.name]&&!!i.store,meat:i.aisle==='Meat and seafood',uses,keys,qty:total(uses,i.name),trips:[trip==='Wed'?'Wed':'Mon'],ice1:i.aisle==='Meat and seafood'&&uses.every(u=>u.late)&&(QUICK.test(i.name)||sea(i.name))?uses[0].day:'',dairy:uses.some(u=>u.dairy),seed:uses.some(u=>u.seed)})}
+  r.push({id:i.name,name:i.name,aisle:i.aisle,store:storeOf(i),guess:i.guess&&!P.stores[i.name]&&!!i.store,meat:i.aisle==='Meat and seafood',uses,keys,qty:total(uses,i.name),trips:[trip==='Wed'?'Wed':'Mon'],ice1:i.aisle==='Meat and seafood'&&uses.every(u=>u.late)&&(QUICK.test(i.name)||sea(i.name))?uses[0].day:'',likes:i.liked?'You like to buy this at '+i.stores.join(' or ')+'.'+(i.brand?' Usual choice: '+i.brand+'.':''):'',dairy:uses.some(u=>u.dairy),seed:uses.some(u=>u.seed)})}
  if(!day)for(const e of S.extra)if(trip==='all'||e.trip===trip)r.push({id:e.id,name:e.name,aisle:'Other',store:e.store,uses:[],keys:[e.id],qty:e.qty,trips:[e.trip],extra:true});
  for(const x of r){x.have=x.keys.every(k=>S.have[k]);x.ice=!!S.freezer[x.name];x.buy=!x.have&&!x.ice}
  return r}
 const opts=(sel,first)=>'<option value="">'+first+'</option>'+STORES.map(s=>'<option'+(s===sel?' selected':'')+'>'+esc(s)+'</option>').join('');
 const short=d=>d==='Weekend'?'weekend':d.slice(0,3);
 function row(r){const o=open.has(r.id),ds=[...new Set(r.uses.map(u=>u.dish+' ('+short(u.day)+')'))].join(', ');
- return'<div class="row'+(r.buy?'':' have')+'" data-id="'+esc(r.id)+'"><div class="main"><label><input type="checkbox" class="hv"'+(r.have?' checked':'')+' aria-label="We have '+esc(r.name)+'"></label><div class="nm"><strong>'+esc(r.name)+'</strong>'+(r.dairy?'<span class="tag">Dairy</span>':'')+(r.seed?'<span class="tag">Seed oil</span>':'')+'<small>'+esc(r.extra?'Added by you':ds)+(r.guess?'<br>Suggested store':'')+(r.ice1&&!r.ice?'<br>Freeze it when you get home. Not needed until '+(r.ice1==='Weekend'?'the weekend':esc(r.ice1))+'.':'')+'</small>'+(r.meat?'<span class="ff"><button data-ice="" aria-pressed="'+!r.ice+'">Buy fresh</button><button data-ice="1" aria-pressed="'+r.ice+'">Use freezer</button></span>':'')+'</div><div class="qt">'+esc(r.qty||'')+'</div><button class="more" aria-expanded="'+o+'" aria-label="Details for '+esc(r.name)+'"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7l6 6 6-6"/></svg></button></div>'+
- (o?'<div class="det">'+(r.uses.length?'<ul>'+r.uses.map(u=>'<li>'+esc(u.orig)+' for '+esc(u.dish)+'</li>').join('')+'</ul>':'')+'<div class="f"><select class="st" aria-label="Store for '+esc(r.name)+'">'+opts(r.store,'Choose a store')+'</select>'+'<button class="rm">Remove</button></div></div>':'')+'</div>'}
+ return'<div class="row'+(r.buy?'':' have')+'" data-id="'+esc(r.id)+'"><div class="main"><label><input type="checkbox" class="hv"'+(r.have?' checked':'')+' aria-label="We have '+esc(r.name)+'"></label><div class="nm"><strong>'+esc(r.name)+'</strong>'+(r.dairy?'<span class="tag">Dairy</span>':'')+(r.seed?'<span class="tag">Seed oil</span>':'')+'<small>'+esc(r.extra?'Added by you':ds)+(r.guess?'<br>Store is a guess':'')+(r.ice1&&!r.ice?'<br>Freeze it when you get home. Not needed until '+(r.ice1==='Weekend'?'the weekend':esc(r.ice1))+'.':'')+'</small>'+(r.meat?'<span class="ff"><button data-ice="" aria-pressed="'+!r.ice+'">Buy fresh</button><button data-ice="1" aria-pressed="'+r.ice+'">Use freezer</button></span>':'')+'</div><div class="qt">'+esc(r.qty||'')+'</div><button class="more" aria-expanded="'+o+'" aria-label="Details for '+esc(r.name)+'"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7l6 6 6-6"/></svg></button></div>'+
+ (o?'<div class="det">'+(r.likes?'<p style="margin:0 0 8px">'+esc(r.likes)+'</p>':'')+(r.uses.length?'<ul>'+r.uses.map(u=>'<li>'+esc(u.orig)+' for '+esc(u.dish)+'</li>').join('')+'</ul>':'')+'<div class="f"><select class="st" aria-label="Store for '+esc(r.name)+'">'+opts(r.store,'Choose a store')+'</select>'+'<button class="rm">Remove</button></div></div>':'')+'</div>'}
 function issues(){const a=[];const live=D.items.filter(i=>(!i.staple||S.need[i.name])&&!S.gone[i.name]);
  for(const i of live)if(!storeOf(i))a.push({h:'Choose a store for '+esc(i.name),s:'It cannot go to Skylight until it has one.',n:i.name});
  for(const e of D.empty)a.push({h:esc(e.dish)+' has no ingredients on its Trello card',s:esc(e.day)+'. Nothing for it is on this list.'});
@@ -275,7 +406,7 @@ function draw(){
   return'<button '+(n?'class="next" disabled':'aria-pressed="'+(day===d)+'" data-d="'+d+'"')+'><b>'+(n?'Next Monday':d)+'</b><strong>'+esc(x[0]?.name||'Nothing planned')+'</strong>'+(x.length>1||x[0]?.note?'<span>'+esc(x.map((k,i)=>(i?k.name:'')+(k.note?' ('+k.note.toLowerCase().replace('am','AM')+')':'')).filter(Boolean).join(', '))+'</span>':'')+'</button>'}).join('');
  const lt=D.items.filter(i=>(!i.staple||S.need[i.name])&&!S.gone[i.name]&&i.uses.some(u=>u.trip==='Wed')&&!S.have[i.name+'::Wed']).map(i=>i.name);
  $('trip').hidden=!P.top;$('trip').innerHTML=[['Mon','Big shop'],['Wed','Fresh top-up']].map(([v,t])=>'<button data-v="'+v+'" aria-pressed="'+(trip===v)+'">'+t+'</button>').join('');
- $('late').hidden=!P.top&&!lt.length;$('late').innerHTML=P.top?'<p>The top-up is optional. It holds the produce for Thursday to the weekend that keeps least well.</p><button id="two">Back to one shop</button>':'<p><b>One big shop.</b> Everything is on this list. For fresher produce late in the week, you could leave '+(lt.length===1?'this':'these '+lt.length)+' for a quick top-up: '+esc(lt.join(', ').toLowerCase())+'.</p><button id="two">Make a top-up list</button>';
+ $('late').hidden=!P.top&&!lt.length;$('late').innerHTML=P.top?'<p>The top-up is optional. It holds the fresh produce, fish, poultry and ground meat for Friday and the weekend.</p><button id="two">Back to one shop</button>':'<p><b>One big shop.</b> Everything is on this list. For fresher food late in the week, you could leave '+(lt.length===1?'this':'these '+lt.length)+' for a quick top-up: '+esc(lt.join(', ').toLowerCase())+'.</p><button id="two">Make a top-up list</button>';
  for(const b of $('by').children)b.setAttribute('aria-pressed',P.by===b.dataset.v);
  $('hide').checked=P.hide;
  const v=r.filter(x=>(!P.hide||x.buy)&&(!q||(x.name+' '+x.uses.map(u=>u.dish).join(' ')).toLowerCase().includes(q)));
@@ -284,6 +415,7 @@ function draw(){
  $('list').innerHTML=ord.map(k=>'<section class="grp"><h2>'+esc(k)+'<span>'+g[k].filter(x=>x.buy).length+' to buy</span></h2>'+g[k].sort((a,b)=>AISLES.indexOf(a.aisle)-AISLES.indexOf(b.aisle)||a.name.localeCompare(b.name)).map(row).join('')+'</section>').join('')||'<p>'+(q?'Nothing on the list matches that search.':'Nothing to buy here.')+'</p>';
  const a=issues();$('look').hidden=!a.length;$('look').innerHTML='<h2>'+a.length+(a.length>1?' things':' thing')+' to check before you shop</h2><ul>'+a.map(x=>'<li><div>'+x.h+'<small>'+x.s+'</small></div>'+(x.n?'<select data-n="'+esc(x.n)+'" aria-label="Store for '+esc(x.n)+'">'+opts('','Choose a store')+'</select>':x.x?'<button data-x="'+esc(x.x)+'">Remove</button>':'')+'</li>').join('')+'</ul>';
  $('pan').innerHTML=D.items.filter(i=>i.staple).sort((a,b)=>a.name.localeCompare(b.name)).map(i=>'<button data-s="'+esc(i.name)+'" aria-pressed="'+!!S.need[i.name]+'">'+esc(i.name)+'</button>').join('');
+ const st=D.items.filter(i=>i.staple);$('home').hidden=!st.length;$('home').firstChild.textContent=st.length+' staples aren\'t on the list because we assume you have them.';
  const b=r.filter(x=>x.buy).length,h=r.filter(x=>x.have).length,ic=r.filter(x=>x.ice&&!x.have).length;
  $('sum').innerHTML='<b>'+b+' to buy</b><small>'+(day?day+' only':h+' at home'+(ic?', '+ic+' from the freezer':''))+'</small>';$('send').disabled=!b;
 }
@@ -314,7 +446,7 @@ $('menu').onclick=e=>{const b=e.target.closest('[data-d]');if(b){day=day===b.dat
 $('trip').onclick=e=>{const b=e.target.closest('button');if(b){trip=b.dataset.v;draw()}};
 $('by').onclick=e=>{const b=e.target.closest('button');if(b){P.by=b.dataset.v;save();draw()}};
 $('q').oninput=()=>draw();$('hide').onchange=e=>{P.hide=e.target.checked;save();draw()};
-$('late').onclick=e=>{if(e.target.id!=='two')return;P.top=!P.top;trip=P.top?'Mon':'all';save();draw();$('two')?.focus({preventScroll:true})};
+$('togo').onclick=()=>$('stbox').scrollIntoView({behavior:'smooth'});$('late').onclick=e=>{if(e.target.id!=='two')return;P.top=!P.top;trip=P.top?'Mon':'all';save();draw();$('two')?.focus({preventScroll:true})};
 $('reset').onclick=()=>{const b=S;S=fresh();save();draw();toast('This week is cleared. Store choices are kept.',()=>S=b)};
 const drop=n=>{const e=S.extra.find(x=>x.id===n);if(e){S.extra=S.extra.filter(x=>x!==e);toast(e.name+' removed',()=>S.extra.push(e))}else{S.gone[n]=1;toast(n+' removed',()=>delete S.gone[n])}save();draw()};
 $('list').onclick=e=>{const w=e.target.closest('.row');if(!w)return;const id=w.dataset.id;if(e.target.closest('.more')){open.has(id)?open.delete(id):open.add(id);draw();[...document.querySelectorAll('.row')].find(x=>x.dataset.id===id)?.querySelector('.more').focus({preventScroll:true})}else if(e.target.closest('.rm'))drop(id);else{const b=e.target.closest('[data-ice]');if(b){b.dataset.ice?S.freezer[id]=1:delete S.freezer[id];save();draw();[...document.querySelectorAll('.row')].find(x=>x.dataset.id===id)?.querySelector('[data-ice][aria-pressed=true]').focus({preventScroll:true})}}};
