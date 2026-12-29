@@ -129,7 +129,7 @@ dialog ul{margin:0 0 14px;padding-left:20px}
 /*PARSER*/
 const PREF=[
 // [pattern, name, aisle, suggested store, pantry staple]. The first match wins, so specific names come first.
-[/silken tofu/,'Silken tofu','Dairy and chilled','888'],[/tofu skin|yuba/,'Tofu skin','Dairy and chilled','888'],[/fish ?balls?/,'Fish balls','Frozen','888'],[/dried (red )?chil[il]i?(es|s)?\b/,'Dried red chilies','Spices','888'],[/fruit bars|sorbet/,'Fruit bars or sorbet','Frozen'],[/sparkling cider/,'Sparkling cider','Other','Whole Foods'],[/sweet snacks/,'Sweet snacks','Other','Whole Foods'],[/glow ?sticks/,'Glow sticks','Other','',1],[/cardamom/,'Cardamom pods','Spices','',1],[/enoki/,'Enoki mushrooms','Produce','888'],[/^(boneless |bone.in )?rib.?eyes?( steaks?)?$/,'Ribeye','Meat and seafood','Costco'],[/(hot ?pot|sliced) beef|beef.*hot ?pot/,'Thin-sliced hot pot beef','Meat and seafood','888'],
+[/silken tofu/,'Silken tofu','Dairy and chilled','888'],[/tofu skin|yuba/,'Tofu skin','Dairy and chilled','888'],[/fish ?balls?/,'Fish balls','Frozen','888'],[/dried (red )?chil[il]i?(es|s)?\b/,'Dried red chilies','Spices','888'],[/fruit bars|sorbet/,'Fruit bars or sorbet','Frozen'],[/sparkling cider/,'Sparkling cider','Other','Whole Foods'],[/sweet snacks/,'Sweet snacks','Other','Whole Foods'],[/glow ?sticks/,'Glow sticks','Other','',1],[/black peppercorn/,'Black peppercorns','Spices','',1],[/cinnamon stick/,'Cinnamon sticks','Spices','',1],[/himalayan|pink salt/,'Himalayan pink salt','Spices','',1],[/cardamom/,'Cardamom pods','Spices','',1],[/enoki/,'Enoki mushrooms','Produce','888'],[/^(boneless |bone.in )?rib.?eyes?( steaks?)?$/,'Ribeye','Meat and seafood','Costco'],[/(hot ?pot|sliced) beef|beef.*hot ?pot/,'Thin-sliced hot pot beef','Meat and seafood','888'],
 [/^((warm|boiling|cold|hot|ml|reserved|pasta) )*water\b|^ingredients?\b|^parchment|^shortcut|^foil|^buying\b|^reserved\b/,null],
 [/skewers/,'Skewers','Other','',1],
 [/andes/,'Andes mints','Baking'],[/cake mix/,'Cake mix','Baking'],[/chocolate chip/,'Chocolate chips','Baking'],[/flour tortilla/,'Flour tortillas','Bakery'],[/cornmeal/,'Cornmeal','Baking'],[/corn ?starch/,'Cornstarch','Baking','',1],[/arrowroot/,'Arrowroot powder','Baking','',1],[/gf flour|gluten.free flour|1:1/,'Gluten-free flour blend','Baking'],[/flour\b/,'All-purpose flour','Baking'],[/nutritional yeast/,'Nutritional yeast','Pantry'],[/yeast/,'Active dry yeast','Baking'],[/baking soda/,'Baking soda','Baking','',1],[/baking powder/,'Baking powder','Baking','',1],[/vanilla/,'Vanilla extract','Baking','',1],
@@ -367,7 +367,7 @@ Mon:`Boneless chicken thighs|Chicken thighs, boneless|3 lb|Tue Chicken Fajitas
 Bell peppers|Bell peppers, red|6|Tue Chicken Fajitas
 Red onions||3|Tue Chicken Fajitas, Tue Homemade Guacamole|Includes 1 for guacamole.
 Yellow onions|Onions|7|Tue Mexican Rice, Wed Beef and Broccoli, Sat Pasta lunch, Sun Chicken Noodle Soup
-Garlic||5 heads|Tue Mexican Rice, Wed Dinner, Thu Hot Pot, Fri Dinner, Sat Soboro Donburi, Sun Dinner
+Garlic||6 heads|Tue Mexican Rice, Wed Dinner, Wed Double batch of chili oil, Thu Hot Pot, Fri Dinner, Sat Soboro Donburi, Sun Dinner
 Cilantro||3 bunches|Tue Chicken Fajitas, Tue Mexican Rice, Tue Homemade Guacamole, Thu Hot Pot
 Limes||7|Tue Chicken Fajitas, Tue Homemade Guacamole|Includes 4 for guacamole.
 Jalapeños||2|Tue Homemade Guacamole
@@ -387,7 +387,7 @@ Eggs||2 dozen|Wed Egg with Tomato, Sat Soboro Donburi, Sun Lunch
 Napa cabbage||1 large head|Thu Hot Pot, Fri Beef noodle soup lunch
 Sweet potatoes||3 medium|Thu Hot Pot
 Corn on the cob|Corn|4 ears|Thu Hot Pot
-Green onions||4 bunches|Wed Egg with Tomato, Wed Chili oil, Thu Hot Pot, Fri Dinner, Sat Soboro Donburi
+Green onions||5 bunches|Wed Egg with Tomato, Wed Double batch of chili oil, Thu Hot Pot, Fri Dinner, Sat Soboro Donburi
 Firm tofu|Extra-firm tofu|2 blocks, 14 to 16 oz each|Sat Soboro Donburi
 Mini cucumbers||8|Wed Smashed Cucumber
 Carrots||4 lb|Fri Glazed Carrots, Sun Chicken Noodle Soup
@@ -409,7 +409,7 @@ Sparkling cider||3 bottles|Thu Midnight treat|NF
 Dairy-free sweet snacks|Sweet snacks|4 small|Thu Countdown bags|NF
 Baby bok choy||5 packs|Wed Baby Bok Choy, Thu Hot Pot, Fri Beef noodle soup lunch|2 are for Wednesday.|8
 Gai lan|Chinese broccoli|20 oz|Fri Gai Lan||8
-Ginger||1 large piece|Wed Beef and Broccoli, Thu Hot Pot, Fri Gai Lan, Sat Soboro Donburi||8
+Ginger||2 large pieces|Wed Beef and Broccoli, Wed Double batch of chili oil, Thu Hot Pot, Fri Gai Lan, Sat Soboro Donburi||8
 Thin-sliced hot pot beef||3 lb|Thu Hot Pot, Fri Beef noodle soup lunch|Freezer case. Keep it frozen. None there? Add boneless ribeye under Check staples.|8
 Fish balls||2 packs|Thu Hot Pot|NF Frozen.|8
 Silken tofu||3 blocks|Thu Hot Pot|NF|8
@@ -418,7 +418,19 @@ Enoki mushrooms||2 packs|Thu Hot Pot||8
 King oyster mushrooms||1 pack|Thu Hot Pot||8
 Udon|Udon noodles|Enough for 8, plus Friday lunch|Thu Hot Pot, Fri Beef noodle soup lunch|NF|8
 Dried red chilies||1 small bag|Thu Hot Pot|NF For the spicy broth.|8
-Kimchi||1 jar|Sat Soboro Donburi||8`,
+Kimchi||1 jar|Sat Soboro Donburi||8
+Avocado oil||4 cups, one 1 liter bottle|Wed Double batch of chili oil|NF
+Gochugaru||1 cup|Wed Double batch of chili oil|NF|8
+Star anise||4|Wed Double batch of chili oil|NF|8
+Whole cloves|Ground cloves|1/2 tsp|Wed Double batch of chili oil|NF
+Sichuan peppercorns||2 tsp, plus a little for hot pot|Wed Double batch of chili oil, Thu Hot Pot|NF|8
+Black peppercorns||2 tsp|Wed Double batch of chili oil|NF
+Cinnamon sticks||2|Wed Double batch of chili oil|NF
+Cardamom pods||8|Wed Double batch of chili oil|NF
+Bay leaves||4|Wed Double batch of chili oil|NF
+White sesame seeds|Sesame seeds|2 Tbs|Wed Double batch of chili oil|NF|8
+Himalayan pink salt||4 tsp|Wed Double batch of chili oil
+Black vinegar|Chinese vinegar|2 splashes for chili oil|Wed Smashed Cucumber, Wed Double batch of chili oil, Thu Hot Pot|NF|8`,
 Wed:`Salmon||2 1/2 lb|Fri Miso Salmon
 Avocados||3|Sun Lunch|Pick firm ones.
 Zucchini||3|Sat Soboro Donburi
@@ -432,23 +444,12 @@ Honey|||Fri Miso Salmon
 Soy sauce|||Wed Dinner, Fri Dinner||8
 Tamari|||Thu Hot Pot, Sat Soboro Donburi|NF
 Oyster sauce|||Wed Baby Bok Choy, Fri Gai Lan||8
-Black vinegar|Chinese vinegar||Wed Smashed Cucumber, Thu Hot Pot|NF|8
 Rice vinegar|||Thu Hot Pot, Fri Miso Salmon|NF|8
 Toasted sesame oil|||Thu Hot Pot, Fri Miso Salmon|NF|8
 Brown sugar|Sugar||Fri Glazed Carrots
 Maple syrup|||Sat Soboro Donburi
 Chicken bouillon|Better Than Bouillon||Sun Dinner|NF
 Bread for toast|||All Breakfasts and lunches
-Avocado oil||2 cups for chili oil|Wed Chili oil|NF
-Gochugaru||1/2 cup for chili oil|Wed Chili oil|NF|8
-Sichuan peppercorns|||Wed Chili oil, Thu Hot Pot|NF|8
-Black peppercorns|||Wed Chili oil|NF
-Star anise|||Wed Chili oil|NF|8
-Whole cloves|||Wed Chili oil|NF
-Cinnamon stick|||Wed Chili oil|NF
-Cardamom pods|||Wed Chili oil|NF
-Bay leaves|||Wed Chili oil|NF
-Sesame seeds|||Wed Chili oil|NF|8
 Glow sticks|||Thu Countdown bags`,
 homeWed:`Boneless ribeye|Ribeye|3 lb|Thu Hot Pot, Fri Beef noodle soup lunch|Partly freeze it, then slice it thin.`};
 const onceItems=()=>{const D={Tue:'Tuesday',Wed:'Wednesday',Thu:'Thursday',Fri:'Friday',Sat:'Saturday',Sun:'Sunday',All:'the week'},I={};
