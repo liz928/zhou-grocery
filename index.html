@@ -359,20 +359,21 @@ function build(meals,shop){
 // name|name in this file|amount|days and dishes|note|suggested store when Notion has none
 const ONCE={week:'2026-12-28',end:()=>new Date(2027,0,3,19),
 dinners:[['Tuesday',/fajita/i],['Wednesday',/beef.*broccoli/i],['Thursday',/skirt steak/i],['Friday',/miso salmon/i],['Weekend',/soboro/i],['Weekend',/noodle soup/i]],
-menu:{Tuesday:['Chicken Fajitas','Mexican Rice','Guacamole (store-bought)'],Wednesday:['Beef and Broccoli','Egg with Tomato','Smashed Cucumber','Baby Bok Choy','White Rice'],Thursday:['Skirt Steak','Chimichurri','Smashed Potatoes','Garlicky Green Beans'],Friday:['Miso Salmon','White Rice','Glazed Carrots','Gai Lan'],Saturday:['Soboro Donburi','Lunch: Pasta with Rao\'s'],Sunday:['Chicken Noodle Soup','Garlic Bread','Mashed Potatoes']},
+menu:{Tuesday:['Chicken Fajitas','Mexican Rice','Homemade Guacamole'],Wednesday:['Beef and Broccoli','Egg with Tomato','Smashed Cucumber','Baby Bok Choy','White Rice'],Thursday:['Skirt Steak','Chimichurri','Smashed Potatoes','Garlicky Green Beans'],Friday:['Miso Salmon','White Rice','Glazed Carrots','Gai Lan'],Saturday:['Soboro Donburi','Lunch: Pasta with Rao\'s'],Sunday:['Chicken Noodle Soup','Garlic Bread','Mashed Potatoes']},
 Mon:`Boneless chicken thighs|Chicken thighs, boneless|3 lb|Tue Chicken Fajitas
 Ground beef||2 lb|Wed Beef and Broccoli
 Skirt steak||3 lb|Thu Skirt Steak||Costco
 Bacon||1 pack|Sun Lunch
 Eggs||2 dozen|Tue Lunch, Wed Egg with Tomato, Sat Soboro Donburi, Sun Lunch
 Bell peppers|Bell peppers, red|6|Tue Chicken Fajitas
-Red onions||2|Tue Chicken Fajitas
+Red onions||3|Tue Chicken Fajitas, Tue Homemade Guacamole|Includes 1 for guacamole.
 Yellow onions|Onions|7|Tue Mexican Rice, Wed Beef and Broccoli, Sat Pasta lunch, Sun Chicken Noodle Soup
 Garlic||5 heads|Tue Mexican Rice, Wed Dinner, Thu Dinner, Fri Dinner, Sat Soboro Donburi, Sun Dinner
-Cilantro||2 bunches|Tue Chicken Fajitas, Tue Mexican Rice
-Limes||3|Tue Chicken Fajitas
-Avocados||2|Tue Chicken Fajitas
-Tomatoes||4|Tue Chicken Fajitas, Wed Egg with Tomato
+Cilantro||2 bunches|Tue Chicken Fajitas, Tue Mexican Rice, Tue Homemade Guacamole
+Limes||7|Tue Chicken Fajitas, Tue Homemade Guacamole|Includes 4 for guacamole.
+Jalapeños||2|Tue Homemade Guacamole
+Avocados||10|Tue Chicken Fajitas, Tue Homemade Guacamole|Includes 8 for guacamole. Pick ripe ones.
+Tomatoes||7|Tue Chicken Fajitas, Tue Homemade Guacamole, Wed Egg with Tomato|Includes 3 for guacamole.
 Mini cucumbers||8|Wed Smashed Cucumber
 Green beans||1 1/2 lb|Thu Garlicky Green Beans
 Baby potatoes|Potatoes|3 lb|Thu Smashed Potatoes
@@ -383,7 +384,6 @@ Carrots||4 lb|Fri Glazed Carrots, Sun Chicken Noodle Soup
 Celery||1 bunch|Sun Chicken Noodle Soup
 Russet or Yukon gold potatoes|Potatoes|10 medium|Sun Mashed Potatoes
 Fruit||Your pick|All Lunches
-Guacamole||2 tubs, 8 oz each|Tue Dinner
 Frozen broccoli||4 bags|Wed Beef and Broccoli
 Butter||1 lb|Fri Glazed Carrots, Sun Dinner
 Ripple milk|Plant milk|1 small|Sun Mashed Potatoes
@@ -412,7 +412,8 @@ Chicken breasts||4|Sun Chicken Noodle Soup|Pick a use-by date of Sunday or later
 Avocados||3|Sun Lunch
 Zucchini||3|Sat Soboro Donburi
 Mushrooms||4 oz|Sat Soboro Donburi`,
-home:`Rice||About 14 cups dry this week|Tue Mexican Rice, Wed White Rice, Fri White Rice, Sat Soboro Donburi
+home:`Guacamole seasoning|||Tue Homemade Guacamole
+Rice||About 14 cups dry this week|Tue Mexican Rice, Wed White Rice, Fri White Rice, Sat Soboro Donburi
 White miso paste|||Fri Miso Salmon
 Mirin|||Wed Smashed Cucumber, Fri Miso Salmon
 Honey|||Fri Miso Salmon
@@ -432,6 +433,8 @@ const onceItems=()=>{const D={Tue:'Tuesday',Wed:'Wednesday',Thu:'Thursday',Fri:'
   const i=I[name]??={name,as,aisle:(PREF.find(p=>p[1]===as)||[])[2]||'Pantry',fix:{},note:{},uses:[],staple:t==='home',stores:s,brand:L?.b||'',liked:!!L,guess:!L,store:s.find(x=>x==='Whole Foods'||x==='888 Market / Pan Asia')||s[0]||hint||'Whole Foods'};
   i.fix[trip]=amt||'';i.note[trip]=note||'';for(const u of uses.split(', '))i.uses.push({day:D[u.slice(0,3)],dish:u.slice(4),orig:(amt?amt+' in all':name),trip})}
  return Object.values(I)};
+// Amounts that went up when Tuesday's guacamole became homemade. If the first amount was already pushed, only the rest is left to buy.
+const MORE={'Red onions':['2','1 more'],Limes:['3','4 more'],Avocados:['2','8 more'],Tomatoes:['4','3 more']};
 // Trello has this week's menu when most dinners are on their days. The list is complete once an extras card is there too.
 const onBoard=m=>{const has=(d,r)=>(m.days?.[d]?.dishes||[]).some(x=>r.test(x.name));return{menu:ONCE.dinners.filter(([d,r])=>has(d,r)).length>3,extras:Object.keys(m.days||{}).some(d=>!/^next/i.test(d)&&has(d,/\bextras?\b/i))}};
 /*END*/
@@ -548,7 +551,7 @@ function carry(){const g={};for(const i of onceItems())for(const t of new Set(i.
 async function load(){const t='?t='+Date.now();return Promise.all(['meals','shopping'].map(async f=>{const r=await fetch('data/'+f+'.json'+(LIVE?t:''));if(!r.ok)throw Error(f+' '+r.status);return r.json()}))}
 function start([m,s]){T=[m,s];const b=onBoard(m),now=new Date();half=b.menu&&!b.extras;
  const was=once;once=W===ONCE.week&&now<ONCE.end()&&S.once!==2&&!(b.menu&&b.extras)&&P.trello!==ONCE.week;
- if(once){if(!was)trip='Mon';S.once=1;save();stale='';$('stale').hidden=true;M={days:Object.fromEntries(Object.entries(ONCE.menu).map(([d,a])=>[d,{dishes:a.map(name=>({name}))}])),generated_at:m.generated_at};D={items:onceItems(),left:[],empty:[],picked:[],stop:[],lack:[]};$('when').textContent='Your approved menu, December 29 to January 3';return draw()}
+ if(once){if(!was)trip='Mon';S.once=1;save();stale='';$('stale').hidden=true;M={days:Object.fromEntries(Object.entries(ONCE.menu).map(([d,a])=>[d,{dishes:a.map(name=>({name}))}])),generated_at:m.generated_at};const I=onceItems();for(const i of I){const m=MORE[i.name];if(m&&S.sent[i.name+'::'+m[0]+'::Mon'])i.fix.Mon=m[1]}D={items:I,left:[],empty:[],picked:[],stop:[],lack:[]};$('when').textContent='Your approved menu, December 29 to January 3';return draw()}
  if(S.once===1){carry();day=''}M=m;D=build(m,s);
  const sig=DAYS.slice(0,2).flatMap(d=>(m.days?.[d]?.dishes||[]).map(x=>nk(dish(x.name).name))).join('|'),all=DAYS.flatMap(d=>(m.days?.[d]?.dishes||[]).map(x=>nk(dish(x.name).name))).join('|');
  const we=new Date(),nx=new Date(we.getFullYear(),we.getMonth(),we.getDate()+7),first=P.seen[all]||USED[sig]||((we.getDay()+6)%7>3?monday(nx):W);P.seen={...Object.fromEntries(Object.entries(P.seen).slice(-8)),[all]:first};save();
