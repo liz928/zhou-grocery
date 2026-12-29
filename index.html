@@ -129,6 +129,7 @@ dialog ul{margin:0 0 14px;padding-left:20px}
 /*PARSER*/
 const PREF=[
 // [pattern, name, aisle, suggested store, pantry staple]. The first match wins, so specific names come first.
+[/enoki/,'Enoki mushrooms','Produce','888'],[/^(boneless |bone.in )?rib.?eyes?( steaks?)?$/,'Ribeye','Meat and seafood','Costco'],[/(hot ?pot|sliced) beef|beef.*hot ?pot/,'Thin-sliced hot pot beef','Meat and seafood','888'],
 [/^((warm|boiling|cold|hot|ml|reserved|pasta) )*water\b|^ingredients?\b|^parchment|^shortcut|^foil|^buying\b|^reserved\b/,null],
 [/skewers/,'Skewers','Other','',1],
 [/andes/,'Andes mints','Baking'],[/cake mix/,'Cake mix','Baking'],[/chocolate chip/,'Chocolate chips','Baking'],[/flour tortilla/,'Flour tortillas','Bakery'],[/cornmeal/,'Cornmeal','Baking'],[/corn ?starch/,'Cornstarch','Baking','',1],[/arrowroot/,'Arrowroot powder','Baking','',1],[/gf flour|gluten.free flour|1:1/,'Gluten-free flour blend','Baking'],[/flour\b/,'All-purpose flour','Baking'],[/nutritional yeast/,'Nutritional yeast','Pantry'],[/yeast/,'Active dry yeast','Baking'],[/baking soda/,'Baking soda','Baking','',1],[/baking powder/,'Baking powder','Baking','',1],[/vanilla/,'Vanilla extract','Baking','',1],
@@ -214,6 +215,7 @@ Chicken wings|CO|Kirkland Signature Organic
 Ground beef|CO|
 Short ribs, bone-in|CO|
 Chuck roast|CO|Wagyu or Prime
+Ribeye|CO|
 Rib cap|CO|Wagyu or Prime
 Beef tenderloin|CO|Wagyu or Prime
 Beef marrow bones|CO|Wagyu or Prime oxtail
@@ -244,6 +246,7 @@ Spinach|WF,CO|Organic
 Mixed greens|WF|Organic spring mix
 Lettuce|WF|Organic
 Boston lettuce|CO,WF|Organic butter lettuce
+Enoki mushrooms|888|
 Mushrooms|WF|Organic
 King oyster mushrooms|CO,888|
 Japanese eggplant|WF,888|Organic
@@ -355,31 +358,26 @@ function build(meals,shop){
  for(const i of Object.values(items)){if(i.force)i.staple=false;const L=LIKES[i.name],s=L?L.s:(st[nk(FROM[i.name]||i.name)]||st[nk(i.name)]||[]).map(full);i.stores=s;i.brand=L?.b||'';i.liked=!!L;i.guess=!L;i.store=s.find(x=>x==='Whole Foods'||x==='888 Market / Pan Asia')||s[0]||full(i.hint||(i.aisle==='Other'||i.name==='Andes mints'?'':'Whole Foods'));i.trips=[...new Set(i.uses.map(u=>u.trip))]}
  return{items:Object.values(items),left,empty,picked,stop,lack:lack.filter(l=>!Object.values(items).some(i=>i.aisle==='Meat and seafood'&&i.name.toLowerCase().includes(l.p)&&i.uses.some(u=>u.day===l.day)))}}
 // ONE WEEK ONLY. Liz's approved menu and list for December 28, 2026, used while the Trello board can't be updated.
-// It steps aside once Trello has this week's dinners and an extras card, or on Sunday, January 3 at 7 PM. Safe to delete after that.
+// It steps aside once Trello has this week's dinners, the hot pot card and an extras card, or on Sunday, January 3 at 7 PM. Safe to delete after that.
 // name|name in this file|amount|days and dishes|note|suggested store when Notion has none
 const ONCE={week:'2026-12-28',end:()=>new Date(2027,0,3,19),
-dinners:[['Tuesday',/fajita/i],['Wednesday',/beef.*broccoli/i],['Thursday',/skirt steak/i],['Friday',/miso salmon/i],['Weekend',/soboro/i],['Weekend',/noodle soup/i]],
-menu:{Tuesday:['Chicken Fajitas','Mexican Rice','Homemade Guacamole'],Wednesday:['Beef and Broccoli','Egg with Tomato','Smashed Cucumber','Baby Bok Choy','White Rice'],Thursday:['Skirt Steak','Chimichurri','Smashed Potatoes','Garlicky Green Beans'],Friday:['Miso Salmon','White Rice','Glazed Carrots','Gai Lan'],Saturday:['Soboro Donburi','Lunch: Pasta with Rao\'s'],Sunday:['Chicken Noodle Soup','Garlic Bread','Mashed Potatoes']},
+dinners:[['Tuesday',/fajita/i],['Wednesday',/beef.*broccoli/i],['Thursday',/hot ?pot/i],['Friday',/miso salmon/i],['Weekend',/soboro/i],['Weekend',/noodle soup/i]],
+menu:{Tuesday:['Chicken Fajitas','Mexican Rice','Homemade Guacamole'],Wednesday:['Beef and Broccoli','Egg with Tomato','Smashed Cucumber','Baby Bok Choy','White Rice'],Thursday:['New Year\'s Eve Hot Pot','Peanut Sauce','Soy and Black Vinegar Sauce'],Friday:['Miso Salmon','White Rice','Glazed Carrots','Gai Lan','Lunch: Beef Noodle Soup'],Saturday:['Soboro Donburi','Lunch: Pasta with Rao\'s'],Sunday:['Chicken Noodle Soup','Garlic Bread','Mashed Potatoes']},
 Mon:`Boneless chicken thighs|Chicken thighs, boneless|3 lb|Tue Chicken Fajitas
 Ground beef||2 lb|Wed Beef and Broccoli
-Skirt steak||3 lb|Thu Skirt Steak||Costco
 Bacon||1 pack|Sun Lunch
 Eggs||2 dozen|Tue Lunch, Wed Egg with Tomato, Sat Soboro Donburi, Sun Lunch
 Bell peppers|Bell peppers, red|6|Tue Chicken Fajitas
 Red onions||3|Tue Chicken Fajitas, Tue Homemade Guacamole|Includes 1 for guacamole.
 Yellow onions|Onions|7|Tue Mexican Rice, Wed Beef and Broccoli, Sat Pasta lunch, Sun Chicken Noodle Soup
-Garlic||5 heads|Tue Mexican Rice, Wed Dinner, Thu Dinner, Fri Dinner, Sat Soboro Donburi, Sun Dinner
+Garlic||5 heads|Tue Mexican Rice, Wed Dinner, Thu Hot Pot, Fri Dinner, Sat Soboro Donburi, Sun Dinner
 Cilantro||2 bunches|Tue Chicken Fajitas, Tue Mexican Rice, Tue Homemade Guacamole
-Limes||7|Tue Chicken Fajitas, Tue Homemade Guacamole|Includes 4 for guacamole.
+Limes||8|Tue Chicken Fajitas, Tue Homemade Guacamole, Thu Hot Pot|Includes 4 for guacamole.
 Jalapeños||2|Tue Homemade Guacamole
 Avocados||10|Tue Chicken Fajitas, Tue Homemade Guacamole|Includes 8 for guacamole. Pick ripe ones.
 Tomatoes||7|Tue Chicken Fajitas, Tue Homemade Guacamole, Wed Egg with Tomato|Includes 3 for guacamole.
 Mini cucumbers||8|Wed Smashed Cucumber
-Green beans||1 1/2 lb|Thu Garlicky Green Beans
-Baby potatoes|Potatoes|3 lb|Thu Smashed Potatoes
-Parsley||2 bunches|Thu Chimichurri, Thu Smashed Potatoes, Fri Glazed Carrots, Sun Garlic Bread
-Fresh oregano||1 pack|Thu Chimichurri
-Shallots||1|Thu Chimichurri
+Parsley||1 bunch|Fri Glazed Carrots, Sun Garlic Bread
 Carrots||4 lb|Fri Glazed Carrots, Sun Chicken Noodle Soup
 Celery||1 bunch|Sun Chicken Noodle Soup
 Russet or Yukon gold potatoes|Potatoes|10 medium|Sun Mashed Potatoes
@@ -389,12 +387,12 @@ Butter||1 lb|Fri Glazed Carrots, Sun Dinner
 Ripple milk|Plant milk|1 small|Sun Mashed Potatoes
 Forager plain cashew yogurt|Coconut yogurt|1 small|Sun Mashed Potatoes
 Corn tortillas|Mi Rancho organic yellow corn tortillas|2 packs|Tue Chicken Fajitas||Walmart
-Large tortillas|Burrito-size tortillas|1 pack|Fri Lunch, Sun Lunch
+Large tortillas|Burrito-size tortillas|1 pack|Sun Lunch
 Salsa||1|Tue Chicken Fajitas
 Black olives||1|Tue Chicken Fajitas||Sam\u2019s Club
 Petit diced tomatoes|Diced tomatoes (can)|2 cans, 14.5 oz each|Tue Mexican Rice
 Diced green chiles (can)||2 cans, 4 oz each|Tue Mexican Rice
-Chicken broth||3 cartons, 32 oz each|Tue Mexican Rice, Sun Chicken Noodle Soup||Costco
+Chicken broth||7 cartons, 32 oz each|Tue Mexican Rice, Thu Hot Pot, Fri Beef noodle soup lunch, Sun Chicken Noodle Soup|3 are for hot pot and 1 for Friday lunch.|Costco
 Teriyaki sauce||1 bottle|Wed Beef and Broccoli||Costco
 Rao's marinara||1 jar|Sat Pasta lunch
 Pasta||1 lb|Sat Pasta lunch
@@ -402,11 +400,19 @@ Soup noodles|Noodles|1 lb|Sun Chicken Noodle Soup
 Sturdy bread loaf|Bread|1|Sun Garlic Bread
 Baby bok choy||2 packs|Wed Baby Bok Choy
 Gai lan|Chinese broccoli|20 oz|Fri Gai Lan
-Green onions||2 bunches|Wed Egg with Tomato, Fri Dinner, Sat Soboro Donburi
-Ginger||1 large piece|Wed Beef and Broccoli, Fri Gai Lan, Sat Soboro Donburi
-Firm tofu|Extra-firm tofu|2 blocks, 14 to 16 oz each|Sat Soboro Donburi
-Kimchi||1 jar|Sat Soboro Donburi||888 Market / Pan Asia`,
-Wed:`Salmon||2 1/2 lb|Fri Miso Salmon
+Green onions||3 bunches|Wed Egg with Tomato, Thu Hot Pot, Fri Dinner, Sat Soboro Donburi
+Ginger||1 large piece|Wed Beef and Broccoli, Thu Hot Pot, Fri Gai Lan, Sat Soboro Donburi
+Firm tofu|Extra-firm tofu|3 blocks, 14 to 16 oz each|Thu Hot Pot, Sat Soboro Donburi
+Kimchi||1 jar|Sat Soboro Donburi||888 Market / Pan Asia
+Napa cabbage||1 large head|Thu Hot Pot, Fri Beef noodle soup lunch
+Corn on the cob|Corn|3 ears|Thu Hot Pot
+Thin-sliced hot pot beef||2 1/2 lb|Thu Hot Pot, Fri Beef noodle soup lunch|Freezer case. Keep it frozen. None there? Add boneless ribeye under Check staples.|888 Market / Pan Asia
+Daikon|Daikon radish|1|Thu Hot Pot
+Enoki mushrooms||1 small pack|Thu Hot Pot
+Glass noodles||1 pack|Thu Hot Pot
+Udon|Udon noodles|1 pack|Thu Hot Pot, Fri Beef noodle soup lunch`,
+Wed:`Baby spinach|Spinach|1 large box, about 10 oz|Thu Hot Pot, Fri Beef noodle soup lunch
+Salmon||2 1/2 lb|Fri Miso Salmon
 Ground beef||1 lb|Sat Pasta lunch
 Chicken breasts||4|Sun Chicken Noodle Soup|Pick a use-by date of Sunday or later.
 Avocados||3|Sun Lunch
@@ -417,26 +423,30 @@ Rice||About 14 cups dry this week|Tue Mexican Rice, Wed White Rice, Fri White Ri
 White miso paste|||Fri Miso Salmon
 Mirin|||Wed Smashed Cucumber, Fri Miso Salmon
 Honey|||Fri Miso Salmon
-Soy sauce|||Wed Dinner, Fri Dinner
+Soy sauce|||Wed Dinner, Thu Hot Pot, Fri Dinner
 Tamari|||Sat Soboro Donburi
 Oyster sauce|||Wed Baby Bok Choy, Fri Gai Lan||888 Market / Pan Asia
-Black vinegar|Chinese vinegar||Wed Smashed Cucumber
+Black vinegar|Chinese vinegar||Wed Smashed Cucumber, Thu Hot Pot
 Rice vinegar|||Fri Miso Salmon
-Toasted sesame oil|||Fri Miso Salmon
-Red wine vinegar|||Thu Chimichurri
+Toasted sesame oil|||Thu Hot Pot, Fri Miso Salmon
+Hoisin sauce|||Thu Hot Pot||888 Market / Pan Asia
+Peanut butter|||Thu Hot Pot
 Brown sugar|Sugar||Fri Glazed Carrots
 Maple syrup|||Sat Soboro Donburi
 Chicken bouillon|Better Than Bouillon||Sun Dinner
-Bread for toast|||All Breakfasts and lunches`};
+Bread for toast|||All Breakfasts and lunches`,
+homeWed:`Boneless ribeye|Ribeye|2 1/2 lb|Thu Hot Pot, Fri Beef noodle soup lunch|Partly freeze it, then slice it thin.`};
 const onceItems=()=>{const D={Tue:'Tuesday',Wed:'Wednesday',Thu:'Thursday',Fri:'Friday',Sat:'Saturday',Sun:'Sunday',All:'the week'},I={};
- for(const t of['Mon','Wed','home'])for(const l of ONCE[t].split('\n')){const[name,a,amt,uses,note,hint]=l.split('|'),as=a||name,L=LIKES[as],s=L?L.s:[],trip=t==='home'?'Mon':t;
-  const i=I[name]??={name,as,aisle:(PREF.find(p=>p[1]===as)||[])[2]||'Pantry',fix:{},note:{},uses:[],staple:t==='home',stores:s,brand:L?.b||'',liked:!!L,guess:!L,store:s.find(x=>x==='Whole Foods'||x==='888 Market / Pan Asia')||s[0]||hint||'Whole Foods'};
+ for(const t of['Mon','Wed','home','homeWed'])for(const l of ONCE[t].split('\n')){const[name,a,amt,uses,note,hint]=l.split('|'),as=a||name,L=LIKES[as],s=L?L.s:[],trip=t==='home'?'Mon':t==='homeWed'?'Wed':t;
+  const i=I[name]??={name,as,aisle:(PREF.find(p=>p[1]===as)||[])[2]||'Pantry',fix:{},note:{},uses:[],staple:/^home/.test(t),stores:s,brand:L?.b||'',liked:!!L,guess:!L,store:s.find(x=>x==='Whole Foods'||x==='888 Market / Pan Asia')||s[0]||hint||'Whole Foods'};
   i.fix[trip]=amt||'';i.note[trip]=note||'';for(const u of uses.split(', '))i.uses.push({day:D[u.slice(0,3)],dish:u.slice(4),orig:(amt?amt+' in all':name),trip})}
  return Object.values(I)};
-// Amounts that went up when Tuesday's guacamole became homemade. If the first amount was already pushed, only the rest is left to buy.
-const MORE={'Red onions':['2','1 more'],Limes:['3','4 more'],Avocados:['2','8 more'],Tomatoes:['4','3 more']};
-// Trello has this week's menu when most dinners are on their days. The list is complete once an extras card is there too.
-const onBoard=m=>{const has=(d,r)=>(m.days?.[d]?.dishes||[]).some(x=>r.test(x.name));return{menu:ONCE.dinners.filter(([d,r])=>has(d,r)).length>3,extras:Object.keys(m.days||{}).some(d=>!/^next/i.test(d)&&has(d,/\bextras?\b/i))}};
+// When an amount changes after it was pushed, only the difference is left to buy. Nothing is sent twice.
+const owed=(items,sent)=>{for(const i of items)for(const t of Object.keys(i.fix)){const need=parseFloat(i.fix[t]),pre=i.name+'::',end='::'+t;if(!need)continue;
+ const got=Object.keys(sent).filter(k=>k.startsWith(pre)&&k.endsWith(end)).reduce((n,k)=>n+(parseFloat(k.slice(pre.length))||0),0);if(!got)continue;
+ if(got>=need)sent[pre+i.fix[t]+end]=1;else i.fix[t]=need-got+' more'}return items};
+// Trello has this week's menu when most dinners are on their days. The list is complete once the hot pot card and an extras card are there too.
+const onBoard=m=>{const has=(d,r)=>(m.days?.[d]?.dishes||[]).some(x=>r.test(x.name));return{menu:ONCE.dinners.filter(([d,r])=>has(d,r)).length>3,extras:has('Thursday',/hot ?pot/i)&&Object.keys(m.days||{}).some(d=>!/^next/i.test(d)&&has(d,/\bextras?\b/i))}};
 /*END*/
 {
 const $=id=>document.getElementById(id),esc=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
@@ -492,7 +502,7 @@ function draw(){
   return'<button '+(n?'class="next" disabled':'aria-pressed="'+(day===d)+'" data-d="'+d+'"')+'><b>'+(n?'Next Monday':d)+'</b><strong>'+esc(x[0]?.name||'Nothing planned')+'</strong>'+(x.length>1||x[0]?.note?'<span>'+esc(x.map((k,i)=>(i?k.name:'')+(k.note?' ('+k.note.toLowerCase().replace('am','AM')+')':'')).filter(Boolean).join(', '))+'</span>':'')+'</button>'}).join('');
  const lt=D.items.filter(i=>(!i.staple||S.need[i.name])&&!gone(i)&&i.uses.some(u=>u.trip==='Wed')&&!S.have[i.name+'::Wed']).map(i=>i.name);
  $('trip').hidden=!split();$('trip').innerHTML=(once?[['Mon','Tuesday main shop'],['Wed','Thursday quick stop']]:[['Mon','Big shop'],['Wed','Fresh top-up']]).map(([v,t])=>'<button data-v="'+v+'" aria-pressed="'+(trip===v)+'">'+t+'</button>').join('');
- $('late').hidden=!split()&&!lt.length;$('late').innerHTML=once?'<p><b>Your approved list for this week.</b> Tuesday is the main shop. Thursday is a quick stop for the fresh things you need from Friday on. Each tab is pushed on its own.'+(half?' Trello has this week\'s meals but no extras card yet, so its list would come up short.':'')+'</p>'+(half?'<button id="useT">Use Trello\'s list anyway</button>':''):P.top?'<p>The top-up is optional. It holds the fresh produce, fish, poultry and ground meat for Friday and the weekend.</p><button id="two">Back to one shop</button>':'<p><b>One big shop.</b> Everything is on this list. For fresher food late in the week, you could leave '+(lt.length===1?'this':'these '+lt.length)+' for a quick top-up: '+esc(lt.join(', ').toLowerCase())+'.</p><button id="two">Make a top-up list</button>';
+ $('late').hidden=!split()&&!lt.length;$('late').innerHTML=once?'<p><b>Your approved list for this week.</b> Tuesday is the main shop. Thursday is a quick stop for fresh things. Each tab is pushed on its own.'+(half?' Trello has most of this week\'s meals but not both the hot pot and extras cards yet, so its list would come up short.':'')+'</p>'+(half?'<button id="useT">Use Trello\'s list anyway</button>':''):P.top?'<p>The top-up is optional. It holds the fresh produce, fish, poultry and ground meat for Friday and the weekend.</p><button id="two">Back to one shop</button>':'<p><b>One big shop.</b> Everything is on this list. For fresher food late in the week, you could leave '+(lt.length===1?'this':'these '+lt.length)+' for a quick top-up: '+esc(lt.join(', ').toLowerCase())+'.</p><button id="two">Make a top-up list</button>';
  for(const b of $('by').children)b.setAttribute('aria-pressed',P.by===b.dataset.v);
  $('hide').checked=P.hide;
  const v=r.filter(x=>(!P.hide||x.buy)&&(!q||(x.name+' '+x.uses.map(u=>u.dish).join(' ')).toLowerCase().includes(q)));
@@ -500,8 +510,8 @@ function draw(){
  const ord=Object.keys(g).sort(P.by==='store'?(a,b)=>(a==='No store yet')-(b==='No store yet')||g[b].length-g[a].length:(a,b)=>AISLES.indexOf(a)-AISLES.indexOf(b));
  $('list').innerHTML=ord.map(k=>'<section class="grp"><h2>'+esc(k)+'<span>'+g[k].filter(x=>x.buy).length+' to buy</span></h2>'+g[k].sort((a,b)=>AISLES.indexOf(a.aisle)-AISLES.indexOf(b.aisle)||a.name.localeCompare(b.name)).map(row).join('')+'</section>').join('')||'<p>'+(q?'Nothing on the list matches that search.':'Nothing to buy here.')+'</p>';
  const a=issues();$('look').hidden=!a.length;$('look').innerHTML='<h2>'+a.length+(a.length>1?' things':' thing')+' to check before you shop</h2><ul>'+a.map(x=>'<li><div>'+x.h+'<small>'+x.s+'</small></div>'+(x.n?'<select data-n="'+esc(x.n)+'" aria-label="Store for '+esc(x.n)+'">'+opts('','Choose a store')+'</select>':x.x?'<button data-x="'+esc(x.x)+'">Remove</button>':'')+'</li>').join('')+'</ul>';
- $('pan').innerHTML=D.items.filter(i=>i.staple).sort((a,b)=>a.name.localeCompare(b.name)).map(i=>'<button data-s="'+esc(i.name)+'" aria-pressed="'+!!S.need[i.name]+'">'+esc(i.name)+(i.fix?.Mon?' ('+esc(i.fix.Mon.toLowerCase())+')':'')+'</button>').join('');
- const st=D.items.filter(i=>i.staple);$('home').hidden=!st.length;$('home').firstChild.textContent=st.length+' staples aren\'t on the list because we assume you have them.';
+ $('pan').innerHTML=D.items.filter(i=>i.staple).sort((a,b)=>a.name.localeCompare(b.name)).map(i=>'<button data-s="'+esc(i.name)+'" aria-pressed="'+!!S.need[i.name]+'">'+esc(i.name)+(i.fix?.Mon?' ('+esc(i.fix.Mon.toLowerCase())+')':i.fix?.Wed?' (Thursday, only if 888 had no sliced beef)':'')+'</button>').join('');
+ const st=D.items.filter(i=>i.staple&&!i.fix?.Wed);$('home').hidden=!st.length;$('home').firstChild.textContent=st.length+' staples aren\'t on the list because we assume you have them.';
  const b=r.filter(x=>x.buy).length,h=r.filter(x=>x.have).length,ic=r.filter(x=>x.ice&&!x.have).length;
  $('sum').innerHTML='<b>'+b+' to buy</b><small>'+(day?day+' only':h+' at home'+(ic?', '+ic+' from the freezer':''))+'</small>';$('send').disabled=!b;
 }
@@ -539,7 +549,7 @@ $('list').onclick=e=>{const w=e.target.closest('.row');if(!w)return;const id=w.d
 $('list').onchange=e=>{const id=e.target.closest('.row').dataset.id,r=rows().find(x=>x.id===id),c=e.target;if(c.className==='hv'){for(const k of r.keys)c.checked?S.have[k]=1:delete S.have[k]}else if(r.extra)S.extra.find(x=>x.id===id).store=c.value;else c.value?P.stores[id]=c.value:delete P.stores[id];save();draw();[...document.querySelectorAll('.row')].find(x=>x.dataset.id===id)?.querySelector('.'+c.className)?.focus({preventScroll:true})};
 $('look').onchange=e=>{const n=e.target.dataset.n;if(n&&e.target.value){P.stores[n]=e.target.value;save();draw();toast(n+' will go to '+e.target.value+' from now on')}};
 $('look').onclick=e=>{const n=e.target.dataset.x;if(n)drop(n)};
-$('pan').onclick=e=>{const n=e.target.dataset.s;if(n){S.need[n]?delete S.need[n]:S.need[n]=1;save();draw()}};
+$('pan').onclick=e=>{const n=e.target.dataset.s;if(n){S.need[n]?delete S.need[n]:S.need[n]=1;save();draw();if(once&&S.need[n]&&trip==='Mon'&&D.items.find(i=>i.name===n)?.fix.Wed)toast(n+' is on the Thursday list')}};
 $('as').innerHTML=opts('','Store');
 for(const f of['an','aq']){$(f).value=P[f]||'';$(f).oninput=e=>{P[f]=e.target.value;save()}}
 $('add').onsubmit=e=>{e.preventDefault();const n=$('an').value.trim();if(!n)return $('an').focus();S.extra.push({id:'x'+Date.now(),name:n,qty:$('aq').value.trim(),store:$('as').value||P.stores[n]||'',trip:trip==='Wed'?'Wed':'Mon'});$('an').value=$('aq').value=P.an=P.aq='';save();draw();toast(n+' added');$('an').focus()};
@@ -551,7 +561,7 @@ function carry(){const g={};for(const i of onceItems())for(const t of new Set(i.
 async function load(){const t='?t='+Date.now();return Promise.all(['meals','shopping'].map(async f=>{const r=await fetch('data/'+f+'.json'+(LIVE?t:''));if(!r.ok)throw Error(f+' '+r.status);return r.json()}))}
 function start([m,s]){T=[m,s];const b=onBoard(m),now=new Date();half=b.menu&&!b.extras;
  const was=once;once=W===ONCE.week&&now<ONCE.end()&&S.once!==2&&!(b.menu&&b.extras)&&P.trello!==ONCE.week;
- if(once){if(!was)trip='Mon';S.once=1;save();stale='';$('stale').hidden=true;M={days:Object.fromEntries(Object.entries(ONCE.menu).map(([d,a])=>[d,{dishes:a.map(name=>({name}))}])),generated_at:m.generated_at};const I=onceItems();for(const i of I){const m=MORE[i.name];if(m&&S.sent[i.name+'::'+m[0]+'::Mon'])i.fix.Mon=m[1]}D={items:I,left:[],empty:[],picked:[],stop:[],lack:[]};$('when').textContent='Your approved menu, December 29 to January 3';return draw()}
+ if(once){if(!was)trip='Mon';S.once=1;save();stale='';$('stale').hidden=true;M={days:Object.fromEntries(Object.entries(ONCE.menu).map(([d,a])=>[d,{dishes:a.map(name=>({name}))}])),generated_at:m.generated_at};const I=owed(onceItems(),S.sent);D={items:I,left:[],empty:[],picked:[],stop:[],lack:[]};$('when').textContent='Your approved menu, December 29 to January 3';return draw()}
  if(S.once===1){carry();day=''}M=m;D=build(m,s);
  const sig=DAYS.slice(0,2).flatMap(d=>(m.days?.[d]?.dishes||[]).map(x=>nk(dish(x.name).name))).join('|'),all=DAYS.flatMap(d=>(m.days?.[d]?.dishes||[]).map(x=>nk(dish(x.name).name))).join('|');
  const we=new Date(),nx=new Date(we.getFullYear(),we.getMonth(),we.getDate()+7),first=P.seen[all]||USED[sig]||((we.getDay()+6)%7>3?monday(nx):W);P.seen={...Object.fromEntries(Object.entries(P.seen).slice(-8)),[all]:first};save();
