@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T10:46:35.822773",
+  "generated_at": "2026-12-30T05:00:06.084897",
   "source": "Trello 2 Week Meal Plan",
   "days": {
     "Tuesday": {
@@ -13,7 +13,7 @@
               "quantity": "1 tsp",
               "name": "chili powder",
               "notes": "",
-              "checked": false,
+              "checked": true,
               "checklist": "Ingredients - Fajitas Seasoning"
             },
             {
@@ -21,7 +21,7 @@
               "quantity": "1 tsp",
               "name": "ground cumin",
               "notes": "",
-              "checked": false,
+              "checked": true,
               "checklist": "Ingredients - Fajitas Seasoning"
             },
             {
@@ -29,7 +29,7 @@
               "quantity": "1 tsp",
               "name": "smoked paprika",
               "notes": "",
-              "checked": false,
+              "checked": true,
               "checklist": "Ingredients - Fajitas Seasoning"
             },
             {
@@ -37,7 +37,7 @@
               "quantity": "1 tsp",
               "name": "dried oregano",
               "notes": "",
-              "checked": false,
+              "checked": true,
               "checklist": "Ingredients - Fajitas Seasoning"
             },
             {
@@ -45,7 +45,7 @@
               "quantity": "1/2 tsp",
               "name": "garlic powder",
               "notes": "",
-              "checked": false,
+              "checked": true,
               "checklist": "Ingredients - Fajitas Seasoning"
             },
             {
@@ -53,7 +53,7 @@
               "quantity": "1/2 tsp",
               "name": "ground black pepper",
               "notes": "",
-              "checked": false,
+              "checked": true,
               "checklist": "Ingredients - Fajitas Seasoning"
             },
             {
@@ -61,7 +61,7 @@
               "quantity": "1 1/2 tsp",
               "name": "fine sea salt",
               "notes": "",
-              "checked": false,
+              "checked": true,
               "checklist": "Ingredients - Fajitas Seasoning"
             },
             {
